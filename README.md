@@ -11,7 +11,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.1.0**, in progress, draft: this is not a release. No version has been released yet.
+**Version 0.1.0**, released 2026-12-03.
 
 ## What is happening now
 
@@ -44,7 +44,9 @@ No claim is derived yet.
 
 ## Recent versions
 
-No version has been released yet.
+| Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.1.0 | 2026-12-03 | [I-0001](iterations/I-0001.md) | Q-0002 Example: does the estimator reproduce its saved table from the seed? | C-0001 is recorded as `computed` and Q-0002 as `answered`. | no | neutral | [v0.1.0](https://github.com/OWNER/REPO/tree/v0.1.0) | [notes](https://github.com/OWNER/REPO/releases/tag/v0.1.0) |
 
 ## What to read
 
