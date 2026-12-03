@@ -271,6 +271,11 @@ def self_test():
         R.write_text(os.path.join(copy, "iterations", "I-9001.md"), ITERATION_RECORD)
         ids = os.path.join(copy, "IDS.txt")
         R.write_text(ids, R.read_text(ids).rstrip("\n") + "\nQ-9001\nI-9001\n")
+        # Start from a version in progress, whatever state this repository is in.
+        log = os.path.join(copy, "CHANGELOG.md")
+        R.write_text(log, re.sub(r"^## \d+\.\d+\.\d+ \(\d{4}-\d{2}-\d{2}\)\n", "", R.read_text(log), flags=re.M))
+        cff = os.path.join(copy, "CITATION.cff")
+        R.write_text(cff, re.sub(r"^date-released:.*\n?", "", R.read_text(cff), flags=re.M))
         git = lambda *a: _git(copy, *a)
         rel = lambda *a, **env: _run(copy, env, "tools/release.py", *a)
         on = lambda branch: {"RESEARCH_BRANCH": branch}

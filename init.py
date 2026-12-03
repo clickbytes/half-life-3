@@ -52,6 +52,15 @@ def rename(name, slug, author, repo):
         R.write_text(R.path(rel), text)
 
 
+def start_version():
+    """A new project starts as 0.1.0 in progress, whatever state the boilerplate it came from was in: the released
+    sections of the boilerplate's changelog are not the project's history, and its entries stay under Unreleased."""
+    import release
+    log = R.read_text(R.path("CHANGELOG.md"))
+    R.write_text(R.path("CHANGELOG.md"), re.sub(r"^## \d+\.\d+\.\d+ \(\d{4}-\d{2}-\d{2}\)\n", "", log, flags=re.M))
+    release.set_version_files("0.1.0")
+
+
 def strip_examples():
     gone = []
     for rec in R.load_all().values():
@@ -146,6 +155,7 @@ def main(argv):
             print("this project is already named; `python init.py` alone sets up a clone")
             return 1
         rename(opts["name"], opts["slug"], opts["author"], opts["repo"])
+        start_version()
         print("named: %s (%s)" % (opts["name"], opts["repo"]))
         if "keep" not in flags:
             print("worked example removed: %s" % ", ".join(sorted(strip_examples())))
