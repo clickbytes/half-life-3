@@ -1,22 +1,22 @@
-## What this changes
+<!-- A pull request from version/0.Y into main is a release. Merge it with a merge commit. -->
 
-<!-- Lead with what was overturned, then what was added. -->
+## What was overturned
 
-## Which way it cut
+<!-- Claims refuted or withdrawn, decisions superseded. "Nothing" is an answer. -->
 
-<!-- For the hypothesis, against it, or neutral. The changelog entries carry the same marks. -->
+## What was decided
 
-## Records
+<!-- The iteration's decision in one sentence, and the question it answers. -->
 
-<!-- The identifiers of the claims, questions, decisions and tasks made or changed. -->
+## Did the formulation change?
+
+<!-- yes/no. If yes, the decision record with `formulation: changed`. Its approval is the author's. -->
+
+## What it opens
+
+<!-- The follow-up questions, and the one recommended next. -->
 
 ## Checks
 
-- [ ] `python build.py --check`
-- [ ] `python build.py --test` (for a version)
-- [ ] Generated files were rebuilt, not joined by hand
-- [ ] What is left undone is a task or a question
-
-## For the author
-
-<!-- Anything that needs a decision, as a choice between stated options. A change to the formulation waits for approval. -->
+- [ ] `python build.py --check` and `python build.py --test` pass
+- [ ] no generated file was edited by hand

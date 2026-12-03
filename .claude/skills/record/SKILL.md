@@ -26,5 +26,6 @@ Records are the source of truth; the tables of the paper, the README and the lis
 
 - `python research.py set ID FIELD VALUE` for one field. It is undone if the validator refuses it.
 - A claim changes status, not statement. If the statement was wrong: status `refuted` or `withdrawn`, and a new claim.
+- A decision that reformulates the hypothesis says `formulation: changed`; every other decision says `unchanged`. `VERSIONS.md` shows the column, so a version that moved the hypothesis without such a decision reads as one that did not.
 - A decision is never edited: make a new one with `supersedes`, and set the old one's `status` to `superseded` and its `superseded_by`.
 - A task is closed with a line under *Where it stands* saying by what, then `set T-NNNN status done`.

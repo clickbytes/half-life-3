@@ -84,6 +84,9 @@ def install_gate():
 
 
 def self_test():
+    if not pristine():
+        print("init: self-test skipped: this project is already named, and the test names a project from the boilerplate")
+        return 0
     tmp = tempfile.mkdtemp(prefix="init-test-")
     try:
         for label, extra in (("with the example removed", []), ("with the example kept", ["--keep-examples"])):

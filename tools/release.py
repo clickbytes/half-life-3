@@ -167,6 +167,66 @@ def close_version(today=None):
           "from version/%s to main: its merge is the release." % (R.version(), minor))
 
 
+QUESTION_RECORD = """---
+id: Q-9001
+kind: question
+title: "A question written by the self-test"
+status: open
+needs: [data]
+blocks: []
+blocked_by: []
+answered_by: []
+introduced: 0.1.0
+---
+
+## The question
+
+A question.
+
+## What would close it
+
+An answer.
+
+## Where it stands
+"""
+
+ITERATION_RECORD = """---
+id: I-9001
+kind: iteration
+title: "An iteration written by the self-test"
+status: closed
+question: Q-9001
+version: 0.1
+opened: 2026-12-03
+closed: 2026-12-03
+---
+
+## Question
+
+A question.
+
+## Prediction, written before the result
+
+A prediction.
+
+## Method
+
+A method.
+
+## Result
+
+A result.
+
+## Decision
+
+A decision.
+
+## What it opens
+
+Nothing.
+"""
+
+
 def _run(copy, env, *args):
     e = dict(os.environ, **env)
     return subprocess.run([sys.executable] + list(args), cwd=copy, capture_output=True, text=True, env=e)
@@ -206,6 +266,11 @@ def self_test():
 
         copy = os.path.join(tmp, "copy")
         shutil.copytree(R.ROOT, copy, ignore=shutil.ignore_patterns(".git", "__pycache__", ".pytest_cache", ".venv"))
+        # The records the cycle needs are written here, so that the test holds in a project whose example is removed.
+        R.write_text(os.path.join(copy, "questions", "Q-9001.md"), QUESTION_RECORD)
+        R.write_text(os.path.join(copy, "iterations", "I-9001.md"), ITERATION_RECORD)
+        ids = os.path.join(copy, "IDS.txt")
+        R.write_text(ids, R.read_text(ids).rstrip("\n") + "\nQ-9001\nI-9001\n")
         git = lambda *a: _git(copy, *a)
         rel = lambda *a, **env: _run(copy, env, "tools/release.py", *a)
         on = lambda branch: {"RESEARCH_BRANCH": branch}
@@ -228,7 +293,7 @@ def self_test():
         assert answer.stdout.strip() == "release v0.1.0", answer.stdout + answer.stderr
         git("tag", "v0.1.0")
 
-        question = next(q["id"] for q in R.load("question") if q["fields"] and q["fields"].get("status") in ("open", "proposed"))
+        question = "Q-9001"
         assert rel("--open", "0.3", "--question", question, **on("main")).returncode != 0, "a number was skipped"
         assert rel("--open", "0.2", "--question", "Q-9999", **on("main")).returncode != 0, "a question that is not there"
         done = rel("--open", "0.2", "--question", question, **on("main"))
