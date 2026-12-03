@@ -1,0 +1,44 @@
+# A draft: every pull request and every push to `next` or a research branch is
+# validated and tested. Nothing is published and nothing is tagged; a release is
+# made only by release.yml, on a push to the main branch that carries a new version.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [next, "research/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Identity for the tests that commit in a scratch repository
+        run: |
+          git config --global user.name "ci"
+          git config --global user.email "ci@users.noreply.github.com"
+
+      # Each on a line of its own and never through a pipe: a pipe returns the
+      # exit code of the filter.
+      - name: Validate, and compare the generated files with the sources
+        run: python build.py --check
+
+      - name: Every test suite
+        run: python build.py --test
+
+      - name: Keep the paper and the brief as a draft
+        uses: actions/upload-artifact@v4
+        with:
+          name: draft
+          path: |
+            build/paper.md
+            build/BRIEF.md
