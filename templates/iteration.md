@@ -4,6 +4,7 @@ kind: iteration
 title: "{{title}}"
 status: planned
 question: REPLACE-WITH-A-QUESTION-ID
+version: {{minor}}
 opened: {{date}}
 closed:
 ---

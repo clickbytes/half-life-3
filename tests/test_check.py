@@ -76,6 +76,37 @@ An answer.
 """
 
 
+ITERATION = """---
+id: I-9001
+kind: iteration
+title: "An iteration written by the test"
+status: planned
+question: Q-9001
+version: 0.1
+opened: 2026-12-03
+closed:
+---
+
+## Question
+
+A question.
+
+## Prediction, written before the result
+
+A prediction.
+
+## Method
+
+A method.
+
+## Result
+
+## Decision
+
+## What it opens
+"""
+
+
 def read(root, rel):
     with open(os.path.join(root, rel), encoding="utf-8") as f:
         return f.read()
@@ -103,6 +134,9 @@ def claim(root, old=None, new=None):
     add(root, "claims/C-9001.md", text, "C-9001")
 
 
+# Checks that warn and fail nothing: the case requires the warning, and a zero exit.
+WARNINGS = ["branch", "readme"]
+
 # check name -> (function that breaks a copy, file the message must name)
 CASES = {
     "frontmatter": (lambda r: claim(r, "kind: claim", "kind: question"), "claims/C-9001.md"),
@@ -120,10 +154,29 @@ CASES = {
     "manuscript": (lambda r: write(r, "manuscript/99-stray.md", "## A section nobody listed\n"),
                    "manuscript/99-stray.md"),
     "generated": (lambda r: write(r, "TODO.md", read(r, "TODO.md") + "\n- a line typed by hand\n"), "TODO.md"),
+    # the repository is in progress at 0.1.0; a branch that is another version must refuse it
+    "branch": (lambda r: None, "pyproject.toml", {"RESEARCH_BRANCH": "version/0.9"}),
+    "readme": (lambda r: write(r, "tools/readme-template.md", read(r, "tools/readme-template.md") + "\nIt has 37 claims.\n"),
+               "tools/readme-template.md"),
 }
 
 # Rules inside a check that the table above does not reach, each seen to fail too.
 MORE = [
+    ("branch", lambda r: None, "CHANGELOG.md", {"RESEARCH_BRANCH": "main"}),
+    ("branch", lambda r: None, "pyproject.toml", {"RESEARCH_BRANCH": "version/zero"}),
+    ("version", lambda r: write(r, "CITATION.cff", read(r, "CITATION.cff") + 'date-released: "2026-12-03"\n'),
+     "CITATION.cff"),
+    ("version", lambda r: sub(r, "CHANGELOG.md", "## Unreleased\n", "## Unreleased\n\n## 0.1.0 (2026-12-03)\n"),
+     "CITATION.cff"),
+    ("fields", lambda r: add(r, "iterations/I-9001.md", ITERATION.replace("version: 0.1", "version: one"), "I-9001"),
+     "iterations/I-9001.md"),
+    ("version", lambda r: add(r, "iterations/I-9001.md", ITERATION.replace("version: 0.1", "version: 0.9"), "I-9001"),
+     "iterations/I-9001.md"),
+    ("readme", lambda r: write(r, "tools/readme-template.md",
+                               read(r, "tools/readme-template.md").replace("<!-- open -->\n", "")), "tools/readme-template.md"),
+    ("readme", lambda r: write(r, "tools/readme-template.md",
+                               read(r, "tools/readme-template.md") + "\nA promising project.\n"), "tools/readme-template.md"),
+    ("generated", lambda r: write(r, "VERSIONS.md", read(r, "VERSIONS.md") + "\n| 9.9.9 | typed by hand |\n"), "VERSIONS.md"),
     ("ledger", lambda r: write(r, "IDS.txt", read(r, "IDS.txt") + "T-9001\n"), "IDS.txt"),
     ("links", lambda r: (add(r, "questions/Q-9001.md", QUESTION.replace("blocks: []", "blocks: [Q-9002]"), "Q-9001"),
                          add(r, "questions/Q-9002.md", QUESTION.replace("Q-9001", "Q-9002"), "Q-9002")),
@@ -151,13 +204,14 @@ class Validator(unittest.TestCase):
     def tearDownClass(cls):
         shutil.rmtree(cls.tmp, ignore_errors=True)
 
-    def run_on(self, breaker, label):
+    def run_on(self, breaker, label, env=None):
         copy = os.path.join(self.tmp, re.sub(r"\W", "-", label))
         shutil.copytree(self.clean, copy)
         if breaker:
             breaker(copy)
+        # The branch is injected, never read from the runner: "" means that no branch is known.
         r = subprocess.run([sys.executable, os.path.join(copy, "tools", "check.py")],
-                           cwd=copy, capture_output=True, text=True)
+                           cwd=copy, capture_output=True, text=True, env={**os.environ, "RESEARCH_BRANCH": "", **(env or {})})
         shutil.rmtree(copy, ignore_errors=True)
         return r
 
@@ -175,12 +229,15 @@ class Validator(unittest.TestCase):
         self.assertEqual(sorted(CASES), sorted(name for name, _ in check.CHECKS))
 
     def test_every_check_is_seen_to_fail(self):
-        cases = [(name, breaker, where) for name, (breaker, where) in CASES.items()] + MORE
-        for n, (name, breaker, where) in enumerate(cases):
+        cases = [(name, *case) for name, case in CASES.items()] + MORE
+        for n, (name, breaker, where, *env) in enumerate(cases):
             with self.subTest(check=name, file=where):
-                r = self.run_on(breaker, "%s-%d" % (name, n))
-                self.assertNotEqual(r.returncode, 0, "the '%s' check let a broken input through" % name)
-                hits = [line for line in r.stdout.split("\n") if line.startswith("[%s] %s:" % (name, where))]
+                r = self.run_on(breaker, "%s-%d" % (name, n), env[0] if env else None)
+                soft = name in WARNINGS
+                if not soft:
+                    self.assertNotEqual(r.returncode, 0, "the '%s' check let a broken input through" % name)
+                prefix = ("warning " if soft else "") + "[%s] %s:" % (name, where)
+                hits = [line for line in r.stdout.split("\n") if line.startswith(prefix)]
                 self.assertTrue(hits, "no message from '%s' naming %s:\n%s" % (name, where, r.stdout))
 
 

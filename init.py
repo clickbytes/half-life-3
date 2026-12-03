@@ -100,6 +100,14 @@ def self_test():
             readme = R.read_text(os.path.join(copy, "README.md"))
             assert "A Test Project" in readme and NAME not in readme, "the README still names the boilerplate"
             assert os.path.isfile(os.path.join(copy, "claims", "C-0001.md")) == bool(extra), label
+            assert "in progress, draft" in readme and "**Version 0.1.0**" in readme, label + ": the new project is not 0.1 in progress"
+            assert ("Last closed iteration" in readme) == bool(extra), label + ": the README misstates the iterations"
+            if not extra:
+                for sentence in ("No iteration has been closed yet.", "Nothing has been refuted yet.",
+                                 "No claim is recorded yet.", "No version has been released yet.",
+                                 "The statement of the hypothesis is not written yet."):
+                    assert sentence in readme, "%s: the README of an empty project lacks %r" % (label, sentence)
+                assert os.path.isfile(os.path.join(copy, "VERSIONS.md")), label
             again = run("init.py", "--name", "Another", "--slug", "another", "--author", "B", "--repo", "b/another")
             assert again.returncode != 0, "a project was named a second time"
     finally:
@@ -141,7 +149,9 @@ def main(argv):
     print(install_gate())
     code = subprocess.run([sys.executable, "build.py"], cwd=ROOT).returncode
     if code == 0 and opts:
-        print("\nNext: state the first formulation in HYPOTHESIS.md (T-0001) and the question in Q-0001.")
+        print("\nThe project starts as version 0.1, in progress: work on the branch version/0.1 and open the pull request to "
+              "main once it is closed (`python tools/release.py --close`).")
+        print("Next: state the first formulation in HYPOTHESIS.md (T-0001) and the question in Q-0001.")
     return code
 
 

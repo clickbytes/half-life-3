@@ -98,7 +98,7 @@ def cmd_new(args):
     kind, title, extra = args[0], args[1].replace('"', "'"), args[2:]
     ident = R.next_id(kind)
     text = R.read_text(R.path("templates", kind + ".md"))
-    values = {"id": ident, "title": title, "version": R.version(),
+    values = {"id": ident, "title": title, "version": R.version(), "minor": R.minor_of(R.version()),
               "date": datetime.date.today().isoformat()}
     for key, value in values.items():
         text = text.replace("{{%s}}" % key, value)

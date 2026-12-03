@@ -12,6 +12,7 @@ two parsers of one fact is a defect, not a convenience.
 import io
 import os
 import re
+import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -59,7 +60,9 @@ KINDS = {
         "prefix": "D",
         "required": ["id", "kind", "title", "status", "date", "introduced", "supersedes"],
         "lists": ["supersedes"],
-        "enums": {"status": ["accepted", "superseded"]},
+        # `formulation` is optional: a decision that reformulates the hypothesis says `changed`, and the
+        # index of versions shows it. A decision that says nothing is read as `unchanged`.
+        "enums": {"status": ["accepted", "superseded"], "formulation": ["changed", "unchanged"]},
         "sections": ["Context", "Decision", "Consequence", "Reversal condition"],
         "nonempty": ["Context", "Decision"],
     },
@@ -87,7 +90,7 @@ KINDS = {
     "iteration": {
         "folder": "iterations",
         "prefix": "I",
-        "required": ["id", "kind", "title", "status", "question", "opened", "closed"],
+        "required": ["id", "kind", "title", "status", "question", "version", "opened", "closed"],
         "lists": [],
         "enums": {"status": ["planned", "running", "closed", "abandoned"]},
         "sections": ["Question", "Prediction, written before the result", "Method",
@@ -99,6 +102,8 @@ KINDS = {
 PREFIX_KIND = {spec["prefix"]: kind for kind, spec in KINDS.items()}
 ID_RE = re.compile(r"\b([%s])-(\d{4})\b" % "".join(sorted(PREFIX_KIND)))
 VERSION_RE = re.compile(r"^\d+\.\d+\.\d+$")
+MINOR_RE = re.compile(r"^\d+\.\d+$")          # an iteration's version: 0.Y
+BRANCH_RE = re.compile(r"^version/(\d+\.\d+)$")  # the branch of one iteration and one version
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 LEDGER = "IDS.txt"
@@ -196,6 +201,54 @@ def aslist(rec, key):
 def version():
     m = re.search(r'^version\s*=\s*"([^"]+)"', read_text(path("pyproject.toml")), re.M)
     return m.group(1) if m else ""
+
+
+def vkey(v):
+    return tuple(int(x) for x in v.split("."))
+
+
+def minor_of(v):
+    """0.Y.Z -> 0.Y"""
+    return ".".join(v.split(".")[:2])
+
+
+def state(v=None, log=None):
+    """'released' when the changelog has a section for the version, otherwise 'in progress'. Computed from files."""
+    v = v or version()
+    log = changelog() if log is None else log
+    return "released" if any(h.split(" ")[0] == v for h, _ in log) else "in progress"
+
+
+def released(log=None):
+    """[(version, date, entries)] of the released sections, newest first."""
+    out = []
+    for heading, entries in (changelog() if log is None else log):
+        m = re.match(r"^(\d+\.\d+\.\d+) \((\d{4}-\d{2}-\d{2})\)$", heading)
+        if m:
+            out.append((m.group(1), m.group(2), entries))
+    return out
+
+
+def repo_url():
+    m = re.search(r'^repository-code:\s*"?([^"\s]+)"?', read_text(path("CITATION.cff")), re.M)
+    return m.group(1).rstrip("/") if m else ""
+
+
+def branch():
+    """The branch this checkout stands for, or '' when it is not known.
+
+    RESEARCH_BRANCH wins, even when empty: tests set it. In CI the pull request's head, then the pushed ref;
+    elsewhere git. A detached head is not a branch."""
+    if "RESEARCH_BRANCH" in os.environ:
+        return os.environ["RESEARCH_BRANCH"].strip()
+    for name in ("GITHUB_HEAD_REF", "GITHUB_REF_NAME"):
+        if os.environ.get(name):
+            return os.environ[name].strip()
+    try:
+        r = subprocess.run(["git", "branch", "--show-current"], cwd=ROOT, capture_output=True, text=True)
+    except OSError:
+        return ""
+    return r.stdout.strip() if r.returncode == 0 else ""
 
 
 def bibkeys():

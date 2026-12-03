@@ -12,6 +12,13 @@ A marker is a line of its own, never a string inside a sentence:
     <!-- version -->            the version line
     <!-- status -->             the state of the records, in counts
     <!-- latest -->             the newest released section of the changelog
+    <!-- statement -->          the Statement section of HYPOTHESIS.md
+    <!-- state -->              the version, released or in progress, and the last released one
+    <!-- now -->                the last closed iteration, what is under way, the question recommended next
+    <!-- overturned -->         what was refuted, withdrawn or superseded
+    <!-- standing -->           what stands: counts by status, and the claims
+    <!-- open -->               open questions and tasks, by who has to move them
+    <!-- versions -->           the newest rows of VERSIONS.md
     <!-- table: claims -->      every claim with its status
     <!-- table: questions -->   the questions that are not settled
     <!-- table: decisions -->   the decisions in force
@@ -26,6 +33,12 @@ import records as R  # noqa: E402
 
 NOTE = R.GENERATED_NOTE
 AWAY = ["access", "laboratory", "field", "author", "person"]
+
+MARKERS = ["version", "status", "latest", "statement", "state", "now", "overturned", "standing", "open",
+           "versions", "table: claims", "table: questions", "table: decisions"]
+# Any marker-shaped line, known or not, so that the validator can name an unknown one.
+ANY_MARKER_RE = re.compile(r"^<!-- ([a-z]+(?:: [a-z]+)?) -->[ 	]*$", re.M)
+RECENT = 5
 
 
 def _by_kind():
@@ -69,7 +82,42 @@ def directions():
 
 
 def version_line():
-    return "**Version %s** · a research programme, unpublished and not peer reviewed" % R.version()
+    return "**Version %s** · a research programme, not peer reviewed" % R.version()
+
+
+def net(counts):
+    """One word for the way a set of changes cut: more against than for is against, and the reverse."""
+    if counts["against"] > counts["for"]:
+        return "against"
+    if counts["for"] > counts["against"]:
+        return "for"
+    return "neutral"
+
+
+def _count(entries):
+    counts = dict.fromkeys(R.DIRECTIONS, 0)
+    for e in entries:
+        m = re.match(r"^\[(\w+)\]", e)
+        if m and m.group(1) in counts:
+            counts[m.group(1)] += 1
+    return counts
+
+
+def direction_of(minor):
+    """The way the changes of one iteration's version (0.Y) cut, from the changelog sections of that version,
+    the unreleased one included while the version is in progress. '' when no entry says."""
+    entries = []
+    for heading, items in R.changelog():
+        v = heading.split(" ")[0]
+        if (heading == "Unreleased" and R.state() == "in progress" and R.minor_of(R.version()) == minor) or                 (R.VERSION_RE.match(v) and R.minor_of(v) == minor):
+            entries += items
+    counts = _count(entries)
+    return net(counts) if any(counts.values()) else ""
+
+
+def first_sentence(text, limit=240):
+    text = _plain(text)
+    return R.one_line(re.split(r"(?<=[.!?])\s", text)[0], limit)
 
 
 def status_rows(k):
@@ -145,10 +193,171 @@ def table_decisions(k, base):
     return "\n".join(out)
 
 
+def statement_block():
+    text = R.section(R.read_text(R.path("HYPOTHESIS.md")), "Statement") or ""
+    if not text or text.startswith("*Not yet written"):
+        return "The statement of the hypothesis is not written yet."
+    return text
+
+
+def state_block():
+    v = R.version()
+    done = R.released()
+    if R.state() == "released":
+        date = [d for ver, d, _ in done if ver == v][0]
+        return "**Version %s**, released %s." % (v, date)
+    last = ("The last released version is %s, on %s." % (done[0][0], done[0][1])) if done \
+        else "No version has been released yet."
+    return "**Version %s**, in progress, draft: this is not a release. %s" % (v, last)
+
+
+def _titled(rec, base):
+    return "%s %s" % (_link(rec, base), _plain(rec["fields"].get("title", "")))
+
+
+def now_block(k, base=""):
+    minor = R.minor_of(R.version())
+    iterations = k["iteration"]
+    closed = sorted([i for i in iterations if i["fields"].get("status") == "closed"],
+                    key=lambda i: (i["fields"].get("closed", ""), i["id"]))
+    questions = {q["id"]: q for q in k["question"]}
+    out = []
+    if closed:
+        i = closed[-1]
+        q = questions.get(i["fields"].get("question"))
+        way = direction_of(i["fields"].get("version", ""))
+        out.append("- Last closed iteration: %s" % _titled(i, base))
+        out.append("  - Question: %s" % (_titled(q, base) if q else i["fields"].get("question", "")))
+        out.append("  - Decision: %s" % (first_sentence(R.section(i["body"], "Decision")) or "none written"))
+        out.append("  - Direction of its changes: %s" % way if way else "  - No changelog entry says which way it cut.")
+    else:
+        out.append("- No iteration has been closed yet.")
+    busy = [i for i in iterations if i["fields"].get("status") in ("planned", "running")]
+    for i in busy:
+        out.append("- Under way: %s · %s · on the branch `version/%s`" % (
+            _titled(i, base), i["fields"].get("status"), i["fields"].get("version", "")))
+    taken = {i["fields"].get("question") for i in busy}
+    live = [q for q in k["question"] if q["fields"].get("status") in ("proposed", "open") and q["id"] not in taken]
+    order = [m.group(0) for m in R.ID_RE.finditer(R.section(R.read_text(R.path("HYPOTHESIS.md")), "What remains") or "")
+             if m.group(0).startswith("Q-")]
+    pick = next((questions[i] for i in order if questions.get(i) in live), live[0] if live else None)
+    if pick is None:
+        out.append("- No question is open to be taken next.")
+    else:
+        y = int(minor.split(".")[1])
+        fresh = R.state() == "in progress" and not any(i["fields"].get("version") == minor for i in iterations)
+        out.append("- Recommended next: %s" % _titled(pick, base))
+        out.append("  - Needs: %s" % ", ".join(R.aslist(pick, "needs")))
+        out.append("  - To be worked on the branch `version/%s.%d`" % (minor.split(".")[0], y if fresh else y + 1))
+    return "\n".join(out)
+
+
+def overturned_block(k, base=""):
+    out = ["- %s · %s · %s" % (_link(c, base), c["fields"].get("status"), _plain(c["fields"].get("title", "")))
+           for c in k["claim"] if c["fields"].get("status") in ("refuted", "withdrawn")]
+    out += ["- %s · superseded by %s · %s" % (_link(d, base), d["fields"].get("superseded_by", ""),
+                                            _plain(d["fields"].get("title", "")))
+            for d in k["decision"] if d["fields"].get("status") == "superseded"]
+    return "\n".join(out or ["Nothing has been refuted yet."])
+
+
+def standing_block(k, base=""):
+    order = R.KINDS["claim"]["enums"]["status"]
+    standing = [c for c in k["claim"] if c["fields"].get("status") not in ("refuted", "withdrawn")]
+    out = ["%d claims stand: %s." % (len(standing), _spell(_counts(standing, "status"), order))
+           if standing else "No claim is recorded yet.", ""]
+    if standing and not any(c["fields"].get("status") == "derived" for c in k["claim"]):
+        out += ["No claim is derived yet.", ""]
+    out += ["- %s · %s, %s · %s" % (_link(c, base), c["fields"].get("type"), c["fields"].get("status"),
+                                   first_sentence(R.section(c["body"], "Statement"))) for c in standing]
+    return "\n".join(out).rstrip()
+
+
+def open_block(k, base=""):
+    live = [q for q in k["question"] if q["fields"].get("status") in ("proposed", "open")]
+    live += [t for t in k["task"] if t["fields"].get("status") == "open"]
+    out = ["| Needs | Open |", "| --- | --- |"]
+    for need in R.NEEDS:
+        group = sorted((r for r in live if need in R.aslist(r, "needs")), key=lambda r: r["id"])
+        if group:
+            who = need + (" (the project can do these unaided)" if need == "data" else "")
+            out.append("| %s | %s |" % (who, "<br>".join(_cell(_titled(r, base)) for r in group)))
+    if len(out) == 2:
+        return "No question or task is open."
+    return "\n".join(out)
+
+
+def iteration_of(k, minor):
+    found = [i for i in k["iteration"] if i["fields"].get("version") == minor and i["fields"].get("status") == "closed"]
+    return found[0] if found else None
+
+
+def versions_rows(k, base=""):
+    url = R.repo_url()
+    questions = {q["id"]: q for q in k["question"]}
+    rows = []
+    for v, date, entries in R.released():
+        minor = R.minor_of(v)
+        it = iteration_of(k, minor)
+        q = questions.get(it["fields"].get("question")) if it else None
+        changed = any(d["fields"].get("formulation") == "changed" and R.minor_of(d["fields"].get("introduced", "")) == minor
+                      for d in k["decision"] if R.VERSION_RE.match(d["fields"].get("introduced", "")))
+        counts = _count(entries)
+        rows.append("| %s | %s | %s | %s | %s | %s | %s | %s | %s |" % (
+            v, date, _link(it, base) if it else "none", _cell(_titled(q, base)) if q else "none",
+            first_sentence(R.section(it["body"], "Decision")).replace("|", "\\|") if it else "none",
+            "yes" if changed else "no", net(counts) if any(counts.values()) else "none",
+            "[v%s](%s/tree/v%s)" % (v, url, v), "[notes](%s/releases/tag/v%s)" % (url, v)))
+    return rows
+
+
+VERSIONS_HEAD = ["| Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |",
+                 "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+
+
+def versions_block(k, base=""):
+    rows = versions_rows(k, base)
+    if not rows:
+        return "No version has been released yet."
+    more = "" if len(rows) <= RECENT else "\n\nThe %d newest of %d. All of them: [VERSIONS.md](%sVERSIONS.md)." % (
+        RECENT, len(rows), base)
+    return "\n".join(VERSIONS_HEAD + rows[:RECENT]) + more
+
+
+def versions_index(k):
+    out = [NOTE, "", "# Versions", "",
+           "One row per released version, newest first. Computed from `CHANGELOG.md`, the iteration and decision "
+           "records and the repository address in `CITATION.cff`; no tag is read. A version is `0.Y.Z`: `Y` is "
+           "the iteration, `Z` an erratum to it. The truth about a version is its tag.", ""]
+    out += versions_block_all(k)
+    out += ["", ("In progress: version %s, on the branch `version/%s`; not released." % (R.version(), R.minor_of(R.version())))
+            if R.state() == "in progress" else "No version is in progress.", ""]
+    return "\n".join(out)
+
+
+def versions_block_all(k):
+    rows = versions_rows(k)
+    return VERSIONS_HEAD + rows if rows else ["No version has been released yet."]
+
+
 def render(text, k, base=""):
     """Replace every marker line of a text by what it stands for."""
     def swap(m):
         name = m.group(1)
+        if name == "statement":
+            return statement_block()
+        if name == "state":
+            return state_block()
+        if name == "now":
+            return now_block(k, base)
+        if name == "overturned":
+            return overturned_block(k, base)
+        if name == "standing":
+            return standing_block(k, base)
+        if name == "open":
+            return open_block(k, base)
+        if name == "versions":
+            return versions_block(k, base)
         if name == "version":
             return version_line()
         if name == "status":
@@ -162,7 +371,7 @@ def render(text, k, base=""):
         if name == "table: decisions":
             return table_decisions(k, base)
         raise ValueError("unknown marker '%s'" % name)
-    return re.sub(r"^<!-- (version|status|latest|table: .*?) -->[ \t]*$", swap, text, flags=re.M)
+    return re.sub(r"^<!-- (%s) -->[ \t]*$" % "|".join(re.escape(m) for m in MARKERS), swap, text, flags=re.M)
 
 
 def readme(k):
@@ -278,6 +487,7 @@ def outputs():
     k = _by_kind()
     return {
         "README.md": readme(k),
+        "VERSIONS.md": versions_index(k),
         "TODO.md": todo(k),
         "OPEN_QUESTIONS.md": open_questions(k),
         "claims/README.md": claims_index(k),
