@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The validator. Standard library only.
+"""The validator. Standard library only. A warning (`branch`, `readme`) is shown and fails nothing.
 
     python tools/check.py                 run every check
     python tools/check.py --no-generated  skip the comparison of generated files
@@ -21,8 +21,16 @@ import records as R  # noqa: E402
 # Prose in which a mention of a record's id must name a record that exists.
 PROSE = ["HYPOTHESIS.md", "CHANGELOG.md", "analysis/README.md"]
 
-MARKERS = ["version", "status", "latest", "table: claims", "table: questions", "table: decisions"]
-MARKER_RE = re.compile(r"^<!-- (version|status|latest|table: .*?) -->[ \t]*$", re.M)
+import generate  # noqa: E402
+
+MARKERS = generate.MARKERS
+MARKER_RE = generate.ANY_MARKER_RE
+
+# What the README template must carry, so that every part of the page has its computed source.
+README_MARKERS = ["statement", "state", "now", "overturned", "standing", "open", "versions"]
+# A template states a form and no judgement. This is a lint for the common words of a verdict, not a proof.
+JUDGEMENT = re.compile(r"\b(best|better|worse|excellent|robust|significant(ly)?|promising|novel|important|strong(ly)?|"
+                       r"remarkable|breakthrough|state-of-the-art|groundbreaking|convincing|proven|unprecedented)\b", re.I)
 
 
 class State:
@@ -33,6 +41,11 @@ class State:
         self.good = [r for r in self.records if r["fields"] is not None]
         self.by_id = {r["id"]: r for r in self.good}
         self.errors = []
+        self.warnings = []
+
+    def warn(self, check, where, message):
+        """A rule of form, not of fact: it is shown and never fails the build."""
+        self.warnings.append("[%s] %s: %s" % (check, where, message))
 
     def err(self, check, where, message):
         self.errors.append("[%s] %s: %s" % (check, where, message))
@@ -77,6 +90,8 @@ def check_fields(s):
         for key in ("introduced", "raised"):
             if key in f and not R.VERSION_RE.match(str(f[key])):
                 s.err("fields", r["path"], "%s is '%s'; it is a version, X.Y.Z" % (key, f[key]))
+        if "version" in spec["required"] and r["kind"] == "iteration" and "version" in f                 and not R.MINOR_RE.match(str(f["version"])):
+            s.err("fields", r["path"], "version is '%s'; an iteration's version is 0.Y" % f["version"])
         for key in ("date", "accessed", "opened"):
             if key in f and not R.DATE_RE.match(str(f[key])):
                 s.err("fields", r["path"], "%s is '%s'; it is a date, YYYY-MM-DD" % (key, f[key]))
@@ -254,7 +269,7 @@ def check_ids(s):
 
 
 def check_version(s):
-    """One version number, stated alike in pyproject.toml, HYPOTHESIS.md, CITATION.cff and the changelog."""
+    """One version number, stated alike in every file; released or in progress, which the changelog decides."""
     v = R.version()
     if not R.VERSION_RE.match(v):
         s.err("version", "pyproject.toml", "version is '%s'; it is X.Y.Z" % v)
@@ -262,12 +277,43 @@ def check_version(s):
     m = re.search(r"^\*\*Version:\*\* (\S+)", R.read_text(R.path("HYPOTHESIS.md")), re.M)
     if not m or m.group(1) != v:
         s.err("version", "HYPOTHESIS.md", "the line '**Version:** %s' is missing or states another version" % v)
-    m = re.search(r'^version:\s*"?([^"\s]+)"?', R.read_text(R.path("CITATION.cff")), re.M)
+    cff = R.read_text(R.path("CITATION.cff"))
+    m = re.search(r'^version:\s*"?([^"\s]+)"?', cff, re.M)
     if not m or m.group(1) != v:
         s.err("version", "CITATION.cff", "version is not %s" % v)
-    released = [h for h, _ in R.changelog() if h != "Unreleased"]
-    if not released or released[0].split(" ")[0] != v:
-        s.err("version", "CHANGELOG.md", "the newest released section is not %s" % v)
+    done = R.released()
+    dated = re.search(r'^date-released:\s*"?([^"\s]*)"?', cff, re.M)
+    if R.state() == "released":
+        if done[0][0] != v:
+            s.err("version", "CHANGELOG.md", "the newest released section is not %s" % v)
+        elif not dated or dated.group(1) != done[0][1]:
+            s.err("version", "CITATION.cff", "date-released is not %s, the date of the section for %s" % (done[0][1], v))
+    else:
+        if done and R.vkey(done[0][0]) >= R.vkey(v):
+            s.err("version", "CHANGELOG.md", "version %s is in progress, and the changelog already releases %s"
+                  % (v, done[0][0]))
+        if dated:
+            s.err("version", "CITATION.cff", "version %s is in progress, so date-released is not set yet" % v)
+    for r in s.of("iteration"):
+        w = str(r["fields"].get("version", ""))
+        if R.MINOR_RE.match(w) and R.vkey(w) > R.vkey(R.minor_of(v)):
+            s.err("version", r["path"], "the iteration belongs to version %s, which is newer than %s" % (w, v))
+
+
+def check_branch(s):
+    """On a branch version/0.Y the version is 0.Y.Z; on main it is always released."""
+    name = R.branch()
+    v = R.version()
+    if name.startswith("version/"):
+        m = R.BRANCH_RE.match(name)
+        if not m:
+            s.warn("branch", "pyproject.toml", "branch '%s' is not version/0.Y" % name)
+        elif R.minor_of(v) != m.group(1):
+            s.warn("branch", "pyproject.toml", "branch '%s' holds version %s; on version/0.Y the version is 0.Y.Z"
+                  % (name, v))
+    elif name == "main" and R.state() != "released":
+        s.warn("branch", "CHANGELOG.md", "main holds version %s, which is in progress; main only ever holds a "
+              "released version" % v)
 
 
 def check_changelog(s):
@@ -307,6 +353,30 @@ def check_manuscript(s):
                       % (m.group(1), ", ".join(MARKERS)))
 
 
+def _prose(text):
+    """What a template says in its own voice: no code, no link targets, no comments."""
+    text = re.sub(r"```.*?```", "", text, flags=re.S)
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    text = re.sub(r"`[^`]*`", "", text)
+    return re.sub(r"\]\([^)]*\)", "]", text)
+
+
+def check_readme(s):
+    """The README template holds the markers of every part, no number, no date and no verdict."""
+    rel = "tools/readme-template.md"
+    text = R.read_text(R.path(rel))
+    for name in README_MARKERS:
+        if "<!-- %s -->" % name not in text:
+            s.warn("readme", rel, "marker '%s' is missing: that part of the README has no source" % name)
+    prose = _prose(text)
+    digit = re.search(r"\S*\d\S*", prose)
+    if digit:
+        s.warn("readme", rel, "'%s' is a number or a date typed into the template; it comes from the records" % digit.group(0))
+    word = JUDGEMENT.search(prose)
+    if word:
+        s.warn("readme", rel, "'%s' is a judgement; the template states a form, and the records state the rest" % word.group(0))
+
+
 def check_generated(s):
     """The generated files are what the sources produce now."""
     try:
@@ -335,8 +405,10 @@ CHECKS = [
     ("sources", check_sources),
     ("ids", check_ids),
     ("version", check_version),
+    ("branch", check_branch),
     ("changelog", check_changelog),
     ("manuscript", check_manuscript),
+    ("readme", check_readme),
     ("generated", check_generated),
 ]
 
@@ -356,6 +428,8 @@ def main(argv):
             print("%-12s %s" % (name, fn.__doc__))
         return 0
     s = run(generated="--no-generated" not in argv)
+    for line in s.warnings:
+        print("warning " + line)
     for line in s.errors:
         print(line)
     if s.errors:

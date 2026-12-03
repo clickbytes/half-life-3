@@ -7,6 +7,7 @@ date: {{date}}
 introduced: {{version}}
 supersedes: []
 superseded_by:
+formulation: unchanged
 ---
 
 ## Context

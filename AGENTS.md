@@ -47,10 +47,10 @@ Whoever you are, a person or an agent, read this before changing anything. Why e
 
 ## An iteration
 
-One iteration takes one question to a decision and ends with one release.
+One iteration takes one question to a decision, lives on one branch `version/0.Y` and ends with one release, `0.Y.Z`.
 
-1. Open it: `python research.py new iteration "TITLE" --question Q-NNNN`. Write the **prediction before the result**, with what each outcome would mean.
-2. Do the work on a branch. Record the method: entities, inputs with version or checksum, the command, the seed.
+1. Open it from `main`: `python tools/release.py --open 0.Y --question Q-NNNN`. It makes the branch, sets the version to `0.Y.0` and makes the iteration record. Write the **prediction before the result**, with what each outcome would mean, and commit it on its own.
+2. Do the work on the branch, or on `research/<topic>` branches that enter it. Record the method: entities, inputs with version or checksum, the command, the seed.
 3. Close it: fill *Result*, *Decision* and *What it opens*; record the claims; set the question's status; add the changelog entry with the way it cut. Recommend one next question and say why it has priority.
 4. Report to the author in the same order: what was decided, what it changes in the hypothesis, what it opens.
 
@@ -60,14 +60,18 @@ About every third iteration consolidates (turns `checked` claims into `derived` 
 
 | Branch | What it is | What may be done to it |
 | --- | --- | --- |
-| `main` | the last closed version, nothing newer | only the author's merge of `next`, by pull request. That merge is the release |
-| `next` | the one branch on which a version is closed | merges of research branches, and direct work |
-| `research/<name>` | one track or one iteration | work freely; merge `next` into it regularly |
+| `main` | an index: it always holds the highest released version, and its version is always *released* | only the author's merge of a `version/0.Y` branch, by pull request, always as a merge commit. That merge is the release |
+| `version/0.Y` | one iteration and one version, `0.Y.Z`; exactly one is open at a time | the work of that iteration, and the merges of `research/*` branches. Closed with `--close`, then merged into `main`. It stays after the release; the truth about a version is its tag `v0.Y.Z` |
+| `research/<topic>` | a parallel thread | work freely; it enters the open `version/0.Y` branch, never `main` |
 
-- **Push no version tag.** The pipeline sets it when `next` is merged into `main`.
-- **A research branch carries no version number** and enters `next`, never `main`. After a merge run `python build.py` and commit what it regenerates; never join a generated file by hand. Where generated files conflict, take either side, resolve the conflict in the sources, then build.
-- **Reserve identifiers on `next` before parallel branches make records**, or two branches will give the same number to different things.
-- Close a version with `python tools/release.py X.Y.Z` on `next`. A patch is new results with the formulation unchanged; a minor is a change to the formulation and needs the author's approval of the pull request. Tooling and rules take no number.
+There is no `next`. A version is *in progress* until `CHANGELOG.md` has a section for it and *released* once it has; both are read from the files, and the `branch` check warns, and fails nothing, when `main` is in progress or `version/0.Y` holds another number.
+
+- **Push no version tag.** The pipeline sets it when `version/0.Y` is merged into `main`. A tag and a branch never share a name.
+- **A research branch carries no version number** and enters the open version branch. After a merge run `python build.py` and commit what it regenerates; never join a generated file by hand. Where generated files conflict, take either side, resolve the conflict in the sources, then build.
+- **Reserve identifiers on the open version branch before parallel branches make records**, or two branches will give the same number to different things.
+- **The number is `0.Y.Z`.** `Y` is the iteration and `Z` an erratum to it. Whether the formulation changed is not in the number: it is the field `formulation: changed` of a decision record, and a column of [VERSIONS.md](VERSIONS.md). A change of the formulation needs the author's approval of the pull request. Tooling and rules take no number.
+- Close a version with `python tools/release.py --close` on its branch: it needs a closed iteration of that version and a non-empty *Unreleased* in the changelog.
+- Merge with a merge commit, never squash or rebase, so that the iteration's history stays on `main`; set the repository to allow merge commits only.
 
 ## Before a commit, before a version
 

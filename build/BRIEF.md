@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, unpublished and not peer reviewed
+**Version 0.1.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -43,4 +43,4 @@ None.
 
 **0.1.0 (2026-12-03)**
 
-- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001).
+- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.

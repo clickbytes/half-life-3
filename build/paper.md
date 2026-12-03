@@ -4,7 +4,7 @@
 
 AUTHOR NAME
 
-**Version 0.1.0** · a research programme, unpublished and not peer reviewed
+**Version 0.1.0** · a research programme, not peer reviewed
 
 ## Abstract
 

@@ -34,8 +34,8 @@ The project's knowledge is not the paper. It is a set of small records with perm
 | 13 | **A check that has not been seen to fail is not a check.** | RA `tools/test_check.py` | `tests/test_check.py`: one breaking case per check, and a test that every check has one |
 | 14 | **Validate before building**; the build from invalid sources looks finished and is not. | RA `build.py` | `build.py` order |
 | 15 | **Every change records which way it cut**: for, against or neutral. | RA revision history (250 against, 26 for at v5.200); LW "toward, away from, or neither" | the `changelog` check; `research.py stat` |
-| 16 | **A version number means a change to what a reader is given.** Patch: new results. Minor: the formulation changed. Tooling takes no number. | TM "Hypothesis version numbers"; RA D-0044 | the `version` check; `tools/release.py --decide` |
-| 17 | **A version is closed on `next` and released by its merge into the main branch. Nobody pushes a version tag.** | RA D-0044 (a tag pushed by hand released three tooling versions as versions of the paper) | `tools/release.py`, `.github/workflows/release.yml` |
+| 16 | **A version number means a change to what a reader is given.** It is `0.Y.Z`: `Y` is the iteration, `Z` an erratum to it. Whether the formulation changed is a decision record and a column of `VERSIONS.md`, not part of the number. Tooling takes no number. | TM "Hypothesis version numbers"; RA D-0044 | the `version` check; `tools/release.py --decide` |
+| 17 | **`main` is an index and holds the highest released version; one iteration is one branch `version/0.Y` and one version, released by its merge into `main`. Nobody pushes a version tag.** | RA D-0044 (a tag pushed by hand released three tooling versions as versions of the paper) | the `branch` check; `tools/release.py --open`/`--close`; `.github/workflows/release.yml` |
 | 18 | **Every number is reproducible from a command**: explicit seed, pinned inputs with checksums, a table written by its script, a test that regenerates it. | TM `check --release`, `uv.lock`, seeds; LW checksums and commands; RA analysis guide | `analysis/README.md`; the example claim and its tests |
 | 19 | **A cold start is cheap.** One generated page gives the state; one command gives one record and what it rests on. | RA `build/BRIEF.md`; TM `context D3-010` (253 tokens against 1,456); LW session checkpoint | `build/BRIEF.md`; `research.py context` |
 | 20 | **The pass that finds a gap does not fill it**, and the pass that marks does not correct. | RA "How corrections are handled" | convention (AGENTS.md) |
@@ -62,13 +62,13 @@ A claim's `type` is one of `assumption`, `observation`, `computation`, `theorem`
 ## 4. The cycle
 
 ```
-question ──► iteration: prediction written first ──► work on a branch ──► result
+question ──► `--open 0.Y` from main: branch version/0.Y, prediction written first ──► work ──► result
                                                                              │
    next question ◄── what it opens ◄── decision ◄── claims recorded, question's status set
                                            │
-                             changelog entry with its direction ──► version closed on `next`
+                             changelog entry with its direction ──► `--close` on version/0.Y
                                                                              │
-                                                    author merges into `main` ──► release
+                                          author merges version/0.Y into `main` ──► release, tag v0.Y.Z
 ```
 
 Three rhythms sit on top of the single iteration, from TM: about every third iteration consolidates instead of deciding; a review of the whole programme precedes every change to the formulation; a writing iteration assembles finished results into the manuscript when a direction has met its exit criteria. An outside review is integrated corrections first, additions second (RA `audit-integrate`).
@@ -77,7 +77,8 @@ Three rhythms sit on top of the single iteration, from TM: about every third ite
 
 | Output | From | Purpose |
 | --- | --- | --- |
-| `README.md` | `tools/readme-template.md` and the records | the public face; holds no typed number |
+| `README.md` | `tools/readme-template.md` and the records | the public face. The template holds a fixed description of the form and markers, no number, no date and no verdict (the `readme` check); the state, what is happening now, what was overturned, what stands, what is open and the recent versions are computed |
+| `VERSIONS.md` | `CHANGELOG.md`, iteration and decision records, the address in `CITATION.cff` | one line per released version: date, iteration, question, decision, whether the formulation changed, the way it cut, links to its tag and release. No tag is read, so it can be checked in a shallow clone |
 | `build/BRIEF.md` | the records and the changelog | the state on one page, leading with what was overturned |
 | `build/paper.md` | `manuscript/` in the order of `ORDER.txt`, with marker lines replaced by tables | the paper |
 | `OPEN_QUESTIONS.md` | `questions/` | the forks and what closes each |
@@ -92,18 +93,19 @@ The generated files are committed, so that a reader on the web and an agent on a
 | --- | --- | --- | --- | --- | --- | --- |
 | Record format | one TOML file per direction | one Markdown file per record | Markdown records (target) | Markdown records | **Markdown, one file per record** | three of four; a record needs prose sections (falsifier, comparison with the source); one file per record merges cleanly across branches. TM's fields (`novelty`, `assumes`, `evidence`, `proof`) are carried over as frontmatter |
 | Tooling | `uv`, `pytest`, NumPy | standard library only | Python, Pandoc | Python, a browser | **framework on the standard library; analyses may add dependencies in `pyproject.toml`** | the framework must run on any machine with nothing installed; a computational project still pins its own environment. Tests are plain `unittest` and also run under `pytest` |
-| Release | a pushed tag | merge of `next` into `main` | tags | merge of an edition branch, then a tag | **merge of `next` into `main`; the pipeline tags** | RA changed to this at version 5.200, after tags pushed by hand on 2 December 2026 released tooling as versions of the paper |
-| Version scheme | `X.Y.Z` with meaning | `5.200`, one number per pass | `v0.6.10` | editions `v0.2` | **`X.Y.Z`: minor for the formulation, patch for results** | the only scheme in which the number says what kind of change happened |
+| Release | a pushed tag | merge of `next` into `main` | tags | merge of an edition branch, then a tag | **merge of a branch `version/0.Y` into `main`; the pipeline tags; no `next`** | RA changed to a release by merge at version 5.200, after tags pushed by hand on 2 December 2026 released tooling as versions of the paper. One branch per iteration, as RS has one per edition, removes the long-lived integration branch and makes the branch a record of its iteration |
+| Version scheme | `X.Y.Z` with meaning | `5.200`, one number per pass | `v0.6.10` | editions `v0.2` | **`0.Y.Z`: `Y` the iteration, `Z` an erratum to it; a change of the formulation is a decision record and a column of `VERSIONS.md`** | the number says which iteration a reader holds, and the one fact a number cannot carry honestly, whether the hypothesis moved, is stated where it can be argued |
 | Outstanding work | hand-written `TODO.md` | task records, generated list | hand-written checkpoint | none | **task records, generated list** | RA's hand-written list reached about 1,580 lines and repeated itself |
 | Paper | Markdown and LaTeX, built with Pandoc | own assembler, printed by a browser | Pandoc | own build | **an assembler to Markdown; the print step is the project's choice** | every project needs assembly from sections and records; how it is printed depends on the machine and the field |
 | Language | English; Polish archive kept | English; Polish originals kept | English | English | **English repository; conversation in any language** | all four agree |
 
 ## 7. What the boilerplate leaves out, on purpose
 
-- **Printing to PDF or HTML.** `build/paper.md` is the output. Add Pandoc, LaTeX or a browser print as a project step; RA and RS print with a browser already on the machine, TM and LW use Pandoc.
+- **Typesetting as part of the validated build.** `build/paper.md` is the output. `tools/render.py` prints it to HTML and PDF with Pandoc (when present) and a headless browser, stamped as a draft with the commit; `python tools/render.py --hello` proves the toolchain on one page, and the `docs` job of `ci.yml` runs it on a runner. A project that needs LaTeX-grade formulas adds that as its own step. Bibliography rendering, several documents from one set of records and numbers taken into prose from the records are not done.
 - **Subject-specific kinds, grades and scales** (clue grades, evidentiary levels, the four meanings of *new*). They are the content of a project, defined by its decisions.
 - **A register of evidence gaps** (RA `EVIDENCE_GAPS.md`). The obligations that stand in its place are in AGENTS.md; a project that accumulates a negative record large enough to count makes it a kind.
 - **A second, blind grading** (RA `tools/grader.py`) and **a popular summary written by a model** (RA `tldr`). Both are worth having once there is something to grade or summarise.
+- **Errata to an older version than the highest.** Only the highest released version can take an erratum, as `0.Y.Z` on its own branch; fixing `0.Y` after `0.(Y+1)` has been released is not implemented, because it needs a branch from a tag and a rule for what then happens to `main`. A project that needs it writes that rule as a decision first. `--open` opens only the next `0.Y`.
 - **Machine-specific rules** (identity checks before a push, shell quirks). They belong in the project's own AGENTS.md.
 
 ## 8. Extending it

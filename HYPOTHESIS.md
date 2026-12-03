@@ -4,7 +4,7 @@
 
 **Status:** a research programme, not a confirmed theory. Unpublished and not peer reviewed.
 
-This file holds the current formulation and nothing else: no number that a record holds, no history. A change to the statement below is a decision (`decisions/`) and a minor version; a new result that leaves it unchanged is a patch version.
+This file holds the current formulation and nothing else: no number that a record holds, no history. A change to the statement below is a decision (`decisions/`) with `formulation: changed`; the version that introduced it shows it in [VERSIONS.md](VERSIONS.md). A new result that leaves the statement unchanged is recorded without that field.
 
 ## Statement
 

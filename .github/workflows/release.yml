@@ -1,9 +1,9 @@
-# The merge of `next` into the main branch is the release. Nobody pushes a tag.
+# The merge of a branch version/0.Y into the main branch is the release. Nobody pushes a tag.
 #
 # tools/release.py --decide answers one of three things:
-#   release vX.Y.Z   the version has no tag yet: check, tag, publish
+#   release vX.Y.Z   the version is released (the changelog has its section) and has no tag yet: check, tag, publish
 #   nothing          the reader's files are as they were at the tag (tooling takes no number)
-#   refuse           the reader's files changed under a number already tagged: the job fails
+#   refuse           the reader's files changed under a number already tagged, or main holds a version still in progress: the job fails
 #
 # NOT YET EXERCISED ON A RUNNER. The decision is tested by `python tools/release.py
 # --self-test`; the steps below that tag and publish have not run anywhere. Watch
