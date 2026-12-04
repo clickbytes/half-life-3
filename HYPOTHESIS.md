@@ -1,4 +1,4 @@
-# Research Boilerplate: the hypothesis
+# The Usual Isotopes: the hypothesis
 
 **Version:** 0.1.0
 

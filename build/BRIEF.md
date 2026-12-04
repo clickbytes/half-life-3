@@ -8,12 +8,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 2: 1 assumed, 1 computed |
-| Questions | 1 open or proposed, of 2 |
+| Claims | 0: none |
+| Questions | 5 open or proposed, of 5 |
 | Decisions | 1 in force, 0 superseded |
-| Iterations | 1: 1 closed |
-| Sources | 1: 1 not read |
-| Open tasks | 1, of which 1 wait for a decision or for someone outside |
+| Iterations | 0: none |
+| Sources | 0: none |
+| Open tasks | 3, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 1 neutral |
 
 ## What has been overturned
@@ -22,14 +22,17 @@ Nothing yet.
 
 ## What stands
 
-- [C-0001](../claims/C-0001.md) · computation, computed · With seed 20261203, the estimator in `analysis/example_estimate.py` returns 3.16800 at 1,000 draws, 3.16720 at 10,000 and 3.14700 at 100,000. The last differs from pi by 0.0054, about one standard error (0.0052) of an estimate from 100,000 draws.
-- [C-0002](../claims/C-0002.md) · assumption, assumed · `random.Random(seed).random()` returns the same sequence of floats for the same seed on every Python version and platform this project supports, so a table computed from a seed can be compared with a saved one.
+Nothing yet.
 
 ## Open questions
 
 | Id | Question | Status | Needs | What would close it |
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
+| [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
+| [Q-0003](../questions/Q-0003.md) | Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? | proposed | data | Compound-specific radiocarbon and biomarker analysis of particulate or structured organic matter from a serpentinizing setting, with the limit of detection stated. Closed by such a structure being reported, or by a reco… |
+| [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
+| [Q-0005](../questions/Q-0005.md) | Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? | proposed | data | One case file per suspect with source, sample, F¹⁴C or Δ¹⁴C, δ¹³C, biomarkers, verdict and limits, every unmeasured field written as no record, reviewed against its source. |
 
 ## Iterations under way
 
@@ -41,6 +44,4 @@ None.
 
 ## Latest released changes
 
-**0.1.0 (2026-12-03)**
-
-- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+Nothing released yet.

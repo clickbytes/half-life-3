@@ -1,4 +1,6 @@
-# Research Boilerplate
+# The Usual Isotopes
+
+Round up the suspects: the structures the sibling repositories hold that look a little like life, or might be the start of it. Ask each one where its carbon came from, and when. Radiocarbon is the forensic test. It reaches from the bomb-carbon pulse of a human lifetime back to the end of the last glaciation, and it tells carbon fixed today from carbon cycled for millennia and from carbon that never passed through life. It cannot say that anything is alive. Each suspect gets a case file and a verdict, from *alibi* to *person of interest*, and *no record* is the default. The founding brief is [docs/PROMPT.md](docs/PROMPT.md).
 
 This is a research compendium. What the project knows is held in records, one file each: claims with their evidence and status, open questions with what would close them, decisions, sources with how far each was read, and outstanding work. Evidence is append-only; a claim changes status and is never reworded to earn one; a wrong claim stays, marked as refuted. Every statement below the title is either a fixed description of this form or computed from those records.
 

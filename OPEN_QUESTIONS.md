@@ -10,6 +10,30 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by naming that decision in `answered_by`.
 
+## Q-0002 · Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0002.md)
+
+**What would close it.** Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated difference or equality within error, or by a recorded finding that no such paired measurement exists.
+
+## Q-0003 · Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0003.md)
+
+**What would close it.** Compound-specific radiocarbon and biomarker analysis of particulate or structured organic matter from a serpentinizing setting, with the limit of detection stated. Closed by such a structure being reported, or by a recorded finding that every dead-carbon organic fraction measured carries biomarkers, or that none was measured.
+
+## Q-0004 · When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
+
+**What would close it.** A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the series. Closed by the property's decline matching or departing from the label's within error.
+
+## Q-0005 · Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0005.md)
+
+**What would close it.** One case file per suspect with source, sample, F¹⁴C or Δ¹⁴C, δ¹³C, biomarkers, verdict and limits, every unmeasured field written as no record, reviewed against its source.
+
 ## Settled
 
-- [Q-0002](questions/Q-0002.md) · Example: does the estimator reproduce its saved table from the seed? · answered by C-0001, I-0001
+None yet.

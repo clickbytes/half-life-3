@@ -1,6 +1,6 @@
-# Research Boilerplate
+# The Usual Isotopes
 
-AUTHOR NAME
+Paweł Potępa
 
 <!-- version -->
 
