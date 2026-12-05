@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 0: none |
 | Questions | 5 open or proposed, of 5 |
 | Decisions | 1 in force, 0 superseded |
-| Iterations | 0: none |
+| Iterations | 1: 1 running |
 | Sources | 0: none |
 | Open tasks | 3, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 1 neutral |
@@ -36,7 +36,7 @@ Nothing yet.
 
 ## Iterations under way
 
-None.
+- [I-0001](../iterations/I-0001.md) · running · Which suspects of the sibling repositories have had their own carbon measured for radiocarbon? · on Q-0005
 
 ## What waits for a decision or for someone outside
 

@@ -20,9 +20,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 ## What is happening now
 
 - No iteration has been closed yet.
+- Under way: [I-0001](iterations/I-0001.md) Which suspects of the sibling repositories have had their own carbon measured for radiocarbon? · running · on the branch `version/0.1`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.1`
+  - To be worked on the branch `version/0.2`
 
 ## What has been overturned
 
