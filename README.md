@@ -19,11 +19,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0001](iterations/I-0001.md) Which suspects of the sibling repositories have had their own carbon measured for radiocarbon?
-  - Question: [Q-0005](questions/Q-0005.md) Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result?
-  - Decision: Records C-0001 to C-0015 (C-0012 withdrawn), sources S-0001 to S-0005, decisions D-0002 to D-0004.
+- Last closed iteration: [I-0002](iterations/I-0002.md) Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection?
+  - Question: [Q-0003](questions/Q-0003.md) Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection?
+  - Decision: Records updated: C-0006, C-0013, C-0014.
   - Direction of its changes: against
-- Under way: [I-0002](iterations/I-0002.md) Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? · running · on the branch `version/0.2`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
   - To be worked on the branch `version/0.3`
@@ -58,7 +57,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0003 Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration |
+| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions

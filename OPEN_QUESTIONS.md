@@ -16,12 +16,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated difference or equality within error, or by a recorded finding that no such paired measurement exists.
 
-## Q-0003 · Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0003.md)
-
-**What would close it.** Compound-specific radiocarbon and biomarker analysis of particulate or structured organic matter from a serpentinizing setting, with the limit of detection stated. Closed by such a structure being reported, or by a recorded finding that every dead-carbon organic fraction measured carries biomarkers, or that none was measured.
-
 ## Q-0004 · When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?
 
 **Status:** proposed · **Needs:** data · [record](questions/Q-0004.md)
@@ -30,4 +24,5 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 ## Settled
 
+- [Q-0003](questions/Q-0003.md) · Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? · answered by D-0006
 - [Q-0005](questions/Q-0005.md) · Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? · answered by D-0004
