@@ -40,3 +40,4 @@ Generated from the question records in `questions/`: where the thinking forks, w
 - [Q-0005](questions/Q-0005.md) · Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? · answered by D-0004
 - [Q-0007](questions/Q-0007.md) · Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply? · answered by D-0008
 - [Q-0008](questions/Q-0008.md) · Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? · answered by I-0004
+- [Q-0010](questions/Q-0010.md) · Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses? · answered by I-0007

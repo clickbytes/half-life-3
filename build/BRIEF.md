@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 32: 26 reported, 5 computed, 1 withdrawn |
-| Questions | 5 open or proposed, of 9 |
+| Claims | 33: 26 reported, 6 computed, 1 withdrawn |
+| Questions | 5 open or proposed, of 10 |
 | Decisions | 10 in force, 0 superseded |
-| Iterations | 6: 6 closed |
+| Iterations | 7: 7 closed |
 | Sources | 30: 1 fulltext, 22 abstract, 4 extract, 3 secondary |
-| Open tasks | 5, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 6 against, 0 for, 1 neutral |
+| Open tasks | 6, of which 1 wait for a decision or for someone outside |
+| Changes, by the way each cut | 7 against, 0 for, 1 neutral |
 
 ## What has been overturned
 
@@ -53,6 +53,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0030](../claims/C-0030.md) · computation, computed · Placed on the ladder of criteria (analysis/middle.py, data/middle.csv), the lab's cases hold no case at rungs 1 to 3 in nature without life. With the mappings used, no case could have entered that cell as measured and not met, so the count is uninformative ab…
 - [C-0031](../claims/C-0031.md) · computation, computed · The census (Q-0009; D-0009 as amended by D-0010) holds 131 classes of carbon-based structure. Of these, 97 are structures in nature: the rest are dispersed molecules, laboratory references or duplicates. Among the 97: - **six measured at the structure itself:…
 - [C-0032](../claims/C-0032.md) · computation, computed · Under D-0010 a class passes the gate for persons of interest only when three things hold together: - it is a structure; - a search for life with a quoted limit failed; - its own carbon could be older than its local source pool. Two classes pass: - **organics…
+- [C-0033](../claims/C-0033.md) · computation, computed · Of the 97 structures in nature in the census, nine have at least one lens other than radiocarbon applied to their own material at abstract level or better. The lenses are: - other clocks; - pathway isotopes; - labels; - chirality; - distribution of compounds.…
 
 ## Open questions
 
@@ -74,6 +75,6 @@ None.
 
 ## Latest released changes
 
-**0.6.0 (2026-12-05)**
+**0.7.0 (2026-12-05)**
 
-- [against] I-0006: a census of carbon-based structures replaces the list of suspects named by sibling repositories. Of 97 classes in nature, the radiocarbon of the structure itself is measured in six. An offset from the structure's own source pool is read in three. Two classes pass the gate for persons of interest (deep hot subseafloor sediments; serpentinite-hosted organics), and neither is measured. Overturned: the first census's 17 "measured" classes (6 hold), 60 carbon codes without a read result, "no life detected" used for combustion products, and the prediction that old carbon appears only in archives, deep fluids and space. Added: the census (`data/census.csv`), its rules (D-0009, D-0010) and its ranking in two tracks.
+- [against] I-0007: lenses other than radiocarbon reach few census classes. Nine of 97 natural structures have one applied to their own material at abstract level; two (methane-seep consortia; Bennu organics) have two independent lenses; one class outside the spine (chondrite soluble organics) has two. Overturned: the prediction that two-lens classes would be more common outside the spine than inside, and the first coding's count (4 outside), after a review found one source measured a different fraction and host minerals, reviews and inventories had been counted. Added: `data/lenses.csv` and its counting rules (C-0033).

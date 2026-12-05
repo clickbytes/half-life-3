@@ -1,0 +1,6 @@
+"# lens counts at reading level A; one lens counts once per class; Q-0010, I-0007"
+host_rows,group,classes_with_any_lens,classes_with_two_or_more_lenses,class_ids_two_or_more
+excluded,structures in nature,9,2,GP06 SP12
+excluded,other census rows,5,1,SP03
+included,structures in nature,11,2,GP06 SP12
+included,other census rows,6,1,SP03

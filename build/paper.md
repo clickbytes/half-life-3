@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -67,6 +67,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0030](../claims/C-0030.md) | The count of the lab's cases on the ladder cannot show whether the middle in nature is empty: no case could enter that cell as measured and not met | computation | computed | unknown | not compared |
 | [C-0031](../claims/C-0031.md) | Of 97 classes of natural carbon-based structures, the radiocarbon of the structure itself is measured in six, and an offset from the structure's own source pool is read in three | computation | computed | unknown | not compared |
 | [C-0032](../claims/C-0032.md) | Two classes pass the gate for persons of interest, deep hot subseafloor sediments and serpentinite-hosted organic matter, and neither has its own carbon measured for radiocarbon | computation | computed | unknown | not compared |
+| [C-0033](../claims/C-0033.md) | Lenses other than radiocarbon reach few census classes: two natural structures have two independent lenses at abstract level, nine have any | computation | computed | unknown | not compared |
 
 ## 3. What is open
 

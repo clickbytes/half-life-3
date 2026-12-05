@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.7.0 (2026-12-05)
+
+- [against] I-0007: lenses other than radiocarbon reach few census classes. Nine of 97 natural structures have one applied to their own material at abstract level; two (methane-seep consortia; Bennu organics) have two independent lenses; one class outside the spine (chondrite soluble organics) has two. Overturned: the prediction that two-lens classes would be more common outside the spine than inside, and the first coding's count (4 outside), after a review found one source measured a different fraction and host minerals, reviews and inventories had been counted. Added: `data/lenses.csv` and its counting rules (C-0033).
+
 ## 0.6.0 (2026-12-05)
 
 - [against] I-0006: a census of carbon-based structures replaces the list of suspects named by sibling repositories. Of 97 classes in nature, the radiocarbon of the structure itself is measured in six. An offset from the structure's own source pool is read in three. Two classes pass the gate for persons of interest (deep hot subseafloor sediments; serpentinite-hosted organics), and neither is measured. Overturned: the first census's 17 "measured" classes (6 hold), 60 carbon codes without a read result, "no life detected" used for combustion products, and the prediction that old carbon appears only in archives, deep fluids and space. Added: the census (`data/census.csv`), its rules (D-0009, D-0010) and its ranking in two tracks.
