@@ -35,3 +35,17 @@ Frozen on 5 December 2026 for iteration 0.1. Each suspect is named in a sibling 
 - deep-ocean dissolved organic carbon (Williams and Druffel 1987; Druffel et al. 1992),
 - atmospheric ¹⁴C since 1950 (Hua et al. 2013),
 - ¹⁴C-dead living biomass (Petsch et al. 2001).
+
+## Added in iteration 0.2
+
+S15 is to be examined in iteration 0.3; S16 was found while reading for S08 and S10.
+
+| ID | Suspect | Named in | Unit whose carbon would count |
+| --- | --- | --- | --- |
+| S15 | Organic structures in the life-free ponds of Dallol | recurrent-abiogenesis clue 5.3 (Belilla et al. 2019: no detectable life in the hyperacidic, chaotropic brines) | any organic structure in those brines |
+| S16 | Organic matter of the Lost City chimneys | found in iteration 0.2 in Lang et al. 2018, the source of S08 and S10 | the chimney organic carbon and its lipids |
+
+S15 is added because only a setting without detectable life removes the two rivals I-0001 met: consumption by living things, and living things on dead carbon. Its own confounds are recorded with it:
+- abiotic mineral biomorphs,
+- cells carried in by air (Belilla et al. 2022, mBio, doi:10.1128/mbio.00307-22),
+- the contested report of ultra-small cells (Gómez et al. 2019, Sci. Rep., doi:10.1038/s41598-019-44440-8).

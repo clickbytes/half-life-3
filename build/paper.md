@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -22,6 +22,8 @@ Paweł Potępa
 | [D-0002](../decisions/D-0002.md) | Record each suspect as one claim with the fields suspect and verdict | 2026-12-05 |
 | [D-0003](../decisions/D-0003.md) | Separate the measured carbon from the verdict, and allow an incomplete verdict | 2026-12-05 |
 | [D-0004](../decisions/D-0004.md) | A single dissolved compound has no biomarkers of its own: its verdict stays incomplete, with the setting's measured lipids as the control | 2026-12-05 |
+| [D-0005](../decisions/D-0005.md) | A case file reads four lines of evidence: age, pathway, handling and setting | 2026-12-05 |
+| [D-0006](../decisions/D-0006.md) | A structure with mixed carbon and lipids present stays incomplete, with the lipids' 14C-free component as its documented living rival | 2026-12-05 |
 
 ## 2. Claims and their evidence
 
@@ -41,9 +43,10 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0010](../claims/C-0010.md) | S03 Vesicle populations that grow and divide: radiocarbon does not apply | observation | reported | unknown | not compared |
 | [C-0011](../claims/C-0011.md) | S12 Compartments of H1 and H2: radiocarbon does not apply | observation | reported | unknown | not compared |
 | [C-0012](../claims/C-0012.md) | S04 Bright structure in rewetted soil crust: the crust's organic carbon is measured, the structure is not | observation | withdrawn | unknown | not compared |
-| [C-0013](../claims/C-0013.md) | S08 Lost City methane: its carbon is radiocarbon-dead | observation | reported | unknown | not compared |
-| [C-0014](../claims/C-0014.md) | S10 Lost City formate and dissolved organic carbon: formate carbon is dead where least mixed, the DOC has no record | observation | reported | unknown | not compared |
+| [C-0013](../claims/C-0013.md) | S08 Lost City methane: its carbon is radiocarbon-dead | observation | reported | unknown | found |
+| [C-0014](../claims/C-0014.md) | S10 Lost City formate and dissolved organic carbon: formate carbon is dead where least mixed, the DOC has no record | observation | reported | unknown | found |
 | [C-0015](../claims/C-0015.md) | S04 Bright structure in rewetted soil crust: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0016](../claims/C-0016.md) | S16 Lost City chimney organic matter: its carbon is mixed, and its lipids carry a large 14C-free component | observation | reported | unknown | found |
 
 ## 3. What is open
 
@@ -53,5 +56,4 @@ The questions this work has not settled, each with what would close it and what 
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
-| [Q-0003](../questions/Q-0003.md) | Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? | proposed | data | Compound-specific radiocarbon and biomarker analysis of particulate or structured organic matter from a serpentinizing setting, with the limit of detection stated. Closed by such a structure being reported, or by a reco… |
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |

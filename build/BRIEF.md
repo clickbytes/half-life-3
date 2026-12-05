@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 15: 14 reported, 1 withdrawn |
-| Questions | 4 open or proposed, of 5 |
-| Decisions | 4 in force, 0 superseded |
-| Iterations | 1: 1 closed |
-| Sources | 5: 2 abstract, 2 extract, 1 not read |
-| Open tasks | 1, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 1 against, 0 for, 1 neutral |
+| Claims | 16: 15 reported, 1 withdrawn |
+| Questions | 3 open or proposed, of 5 |
+| Decisions | 6 in force, 0 superseded |
+| Iterations | 2: 2 closed |
+| Sources | 7: 1 fulltext, 4 abstract, 2 extract |
+| Open tasks | 2, of which 1 wait for a decision or for someone outside |
+| Changes, by the way each cut | 2 against, 0 for, 1 neutral |
 
 ## What has been overturned
 
@@ -36,6 +36,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0013](../claims/C-0013.md) · observation, reported · Lang et al. (2018, Table 1) compile Lost City methane values from earlier work (their refs 13 and 21: Proskurowski et al. 2008; Kelley et al. 2005): F¹⁴C 0.002 to 0.006, δ¹³C −13.6 to −9.3 ‰, concentration 890 to 1,980 µmol/L. The authors describe it as "¹⁴C-…
 - [C-0014](../claims/C-0014.md) · observation, reported · Lang et al. (2018, Table 1) measured formate F¹⁴C in Lost City vent fluids collected in 2003 by DSV Alvin: Marker 2, 0.09 ± 0.09 (one standard deviation; two-sigma upper bound about 0.27); Markers B and 3, 0.14 to 0.56; Marker C, too little formate. They read…
 - [C-0015](../claims/C-0015.md) · observation, reported · No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found.
+- [C-0016](../claims/C-0016.md) · observation, reported · Lang et al. (2018, Table 1) report the radiocarbon of chimney total organic carbon at Lost City as F¹⁴C 0.480 to 0.888. They report lipids from the Marker 7 chimney (sampled 2005) as F¹⁴C 0.13 ± 0.02 (C16:0 fatty acid), 0.68 ± 0.03 (C16:1 and C18:1 fatty acid…
 
 ## Open questions
 
@@ -43,7 +44,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | --- | --- | --- | --- | --- |
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
-| [Q-0003](../questions/Q-0003.md) | Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? | proposed | data | Compound-specific radiocarbon and biomarker analysis of particulate or structured organic matter from a serpentinizing setting, with the limit of detection stated. Closed by such a structure being reported, or by a reco… |
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
 
 ## Iterations under way
@@ -56,7 +56,6 @@ None.
 
 ## Latest released changes
 
-**0.1.0 (2026-12-05)**
+**0.2.0 (2026-12-05)**
 
-- [against] I-0001: of fourteen suspects, ten have no radiocarbon record of their own carbon, two are not applicable, and two Lost City compounds are measured but cannot be attributed. Overturned: the reading of dead radiocarbon as evidence of a non-living source at Lost City, because the dominant archaea there also carry ¹⁴C-free lipids (Lang et al. 2018); and the brief's premise that fate-of-carbon's C2–C4 claim rests on radiocarbon. The prediction failed for S08–S10 and held for the count of no records only through the eligibility rule fixed beforehand.
-- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.
+- [against] I-0002: at Lost City the pathway line (clumped isotopologues) points away from methanogens but does not decide the methane. C2–C4 have no radiocarbon. Formate stays unattributed. The chimney organic matter is mixed carbon whose lipids carry a large ¹⁴C-free component. Overturned: the prediction that the methane would reach a verdict through its pathway, and our own first verdict for the chimney organic matter (D-0006). Added: four lines of evidence for a case file (D-0005), Dallol as a suspect setting, and experiment C moved to ¹³C with nanoSIMS.
