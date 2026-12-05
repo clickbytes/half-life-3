@@ -1,14 +1,14 @@
 # I-0007 lens table: coding decisions
 
-Input: the lenses packet of 5 December 2026 (half-life-3-demo, docs/research/2026-12-05/lenses.md). Output: `data/lenses.csv`, 56 rows. Every DOI was resolved in Crossref (api.crossref.org/works/DOI) on 5 December 2026; first author and year are as Crossref lists them (one family name was upper-case in Crossref, GLAVIN 2012, and is normalised). A second pass for abstracts at bibliographic level is still owed by the method of I-0007.
+Input: the lenses packet of 5 December 2026 (half-life-3-demo, docs/research/2026-12-05/lenses.md). Output: `data/lenses.csv`, 56 rows. Every DOI was resolved in Crossref (api.crossref.org/works/DOI) on 5 December 2026; first author and year are as Crossref lists them (one family name was upper-case in Crossref, GLAVIN 2012, and is normalised). The second pass for abstracts is logged below; the current tallies are in the section 'Current state' at the end.
 
 ## Rules applied
 
 1. **Reading level.** A = a Crossref abstract exists and supports the row's words; B = the DOI resolves and title, author, year match, but there is no abstract in Crossref or the row is from the packet's unread part. Rows from B sources carry only what the title says.
 2. **One result, one lens.** A published measurement is `counted=yes` in one lens only. Its mirror rows in other lenses are `counted=no` with a note. Applied to Poinar 1996 (single D/L result) for GP03 and DS22 (chirality rows not counted), Yuen 1984 (isotope result; its distribution row not counted), Sherwood Lollar 2002 for DS20 (isotope result; distribution row not counted).
 3. **The same paper on two classes** (Proskurowski, Konn, Kaiser, McCarthy 2007, Bray, Sherwood Lollar) is counted once per class, because each class's own material is read; the note says so.
-4. **DS03 distribution** does not reuse the Proskurowski isotope trend (pathway). No Proskurowski row exists under distribution; the distribution row is Konn 2009 (B).
-5. **SP11 and SP12 chirality** are `reading_level=B`, `counted=no` ("measured, not read"). Caveat for the reviewer: the Crossref abstract of Glavin 2025 does say all chiral non-protein amino acids were racemic or nearly so. The packet marked it unread; this pass does not code it, because the pass that finds a gap does not fill it. It is a correction pass for later (would move SP12 chirality to A).
+4. **DS03 distribution.** SUPERSEDED (review, issue 13): the Konn 2009 distribution rows for DS03 and DS04 are `counted=no` (C9+ fraction, not methane or C2-C4; inventory; delta13C did not allow conclusive support or rejection). DS03 and DS04 rest on one isotope trend (Proskurowski 2008).
+5. **SP11 and SP12 chirality.** SUPERSEDED by the second pass: SP12 chirality is A and counted (Glavin 2025 abstract: all chiral non-protein amino acids racemic or nearly so); SP11 chirality stays B, counted=no, because its abstract states no chirality result. Caveat: racemic is what abiotic synthesis gives, but racemization also erases a biological excess.
 6. **Molecular complexity** (assembly index; Marshall 2021, Jirasek 2024, Hazen 2024, Lukaszyk 2024) is not a column: it is a debated proposal and is described elsewhere.
 7. **Not the class's own material, not counted:** DS24 Szabo 1996 (shallow aquifer, method exemplar); DS21 Philippot 2007, Farquhar 2000, Ueno 2008 (sulfide grains and atmospheric context, not mat organic matter; Philippot is also contested); FW23 Appleby 1978, FW07 Remusat 2012, FW08 Kleber 2021 (method or review, not a lens result); DS20 McCollom 1999 (laboratory reference); SP03 Avnir 2024 (re-interpretation of earlier ee values).
 8. **Compound inventories are not distributions.** SP11 Naraoka 2023 and SP12 Glavin 2025 list compound classes detected; no abundance pattern is in the abstract. Rows kept, `counted=no`. The packet matrix called these "measured"; if counted, SP12 would gain a second A-level lens (pathway, distribution).
@@ -19,7 +19,7 @@ Input: the lenses packet of 5 December 2026 (half-life-3-demo, docs/research/202
 
 Methane clumped isotopes (Stolper 2014, Wang 2015, Labidi 2020); meteorite carbonate Delta47 (Halevy 2011, Guo 2007); mineral assembly indices (Hazen 2024, complexity lens); ostrich eggshell racemization (Demarchi 2016); Nodularia aggregates (Klawonn 2015); Fe isotopes (Croal 2004, Conway 2014; no study found on Fe-organic colloids, so OC14 and FW04 get no row); Antarctic ice 10Be (Raisbeck 1981); NanoSIMS method reference (Pett-Ridge 2012); leaf waxes and CPI (Eglinton 1967, Kuhn 2010; no census class for terrestrial lipids found); Kidd Creek H2 (Lollar 2014); Dresser microfossils (Wacey 2011); Roark 2009 (14C of GP04, not a lens). Absence of a row means not found in the packet's Crossref pass, not that nobody measured.
 
-## B-level rows (30)
+## B-level rows (30) - SUPERSEDED by the second pass; list kept as the record of the first pass. The 10 rows still at B are named in the second-pass table.
 
 - FW23 / other-clocks / Bihari 2018 (10.1016/j.jenvrad.2017.10.009), counted=yes
 - FW23 / other-clocks / Appleby 1978 (10.1016/S0341-8162(78)80002-2), counted=no
@@ -84,3 +84,17 @@ Date: 5 December 2026. Sources tried for each DOI, in order: Crossref `abstract`
 | 10.1039/B103775G (Sephton 2002, SP03) | Europe PMC | A (review of compound classes) |
 
 Effect on counts: classes with at least two counted lenses at level A rose from 2 (1 structure, 1 non-structure) to 6 (2 structure, 4 non-structure). The new ones are DS03, DS04, DS09 (non-structure) and SP12 (structure). A lens counts once per class even when two rows share a paper.
+
+## Review changes (issue 13)
+
+- `material` column added after `counted`: `host` where the measurement is on the host phase, not the class's unit (Kele 2015, Cheng 2016, Holland 2013, Welten 2015, and the three DS21 sulfur-isotope rows); every other row `own` (FW23 bulk layer and FW16 stay own). `method` column added last, filled on other-clocks rows (14C, 210Pb, 137Cs, 3H, U-Th, 36Cl, noble-gas, AAR); empty elsewhere, and empty for Liu 2008 (varnish microlamination is not on the list).
+- counted=no added: DS03 and DS04 Konn 2009 (C9+ inventory, delta13C inconclusive); FW18 Clode 2009 (not mucilage); DS09 Sherwood Lollar 2002 (same shield-gas samples that DS20 counts; C1-C4 alkanes are not DOC); reviews Etiope 2013, Sephton 2001 (compiles Yuen 1984), Sephton 2002, Welten 2015; DS05 Menez 2018 (detection and mineral association, an inventory; cells, hydrocarbons and contamination nearby).
+- Rule 8 (inventory vs distribution) applied consistently: Naraoka 2023 stays counted=no, Glavin 2025 distribution stays counted=no (its abstract does mention relative abundances, but it uses the same amino-acid runs as the chirality row), and Schmitt-Kopplin 2010 (a list of molecular formulas, diversity, no abundance pattern) is now counted=no.
+- `says` recoded to `pathway` for OC05 and OC06 chirality rows (McCarthy 1998, Kaiser and Benner 2008); caveat added that D/L also rises by abiotic racemization.
+- OC19 Penkman 2008: the shell is the unit (four taxa, no opercula); closed system holds for gastropods, not for the bivalve C. fluminalis. Holland 2013 result says Timmins (Kidd Creek is identified outside the abstract). Abstract quotes in notes now name the source tried.
+
+## Current state
+
+56 rows. Reading level: A 46, B 10. Counted: 30 yes (24 at A, 6 at B), 26 no. Material: own 49, host 7 (3 counted at A: Kele, Cheng, Holland).
+
+Classes (is_structure=yes, not duplicate) with a counted own lens at level A: 11 with host rows counted, 9 with host rows excluded. Structures with at least 2 independent counted lenses at A: 2 either way (GP06, SP12). Non-structures with at least 2: 1 either way (SP03).
