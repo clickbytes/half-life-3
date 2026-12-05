@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.4.0 (2026-12-05)
+
+- [against] I-0004: in settings without detectable life or with a drive of their own (Dallol, radiolysis zones), no organic structure is reported, no organic carbon or radiocarbon is measured where no life was detected, and no setting combines old carbon, a measured drive and no detected life. Overturned: the prediction that at least one setting gives three of the four lines, and our own first verdict for Kidd Creek (dead carbon, incomplete), since its age is that of noble gases and no ¹⁴C was measured. Added: S17 radiolysis zones, five cases, and the four-line search in one life-free setting as the study the settings call for.
+
 ## 0.3.0 (2026-12-05)
 
 - [against] I-0003: across elements, form kept beyond the remaining old material is found in 4 of 18 pairs of one iron experiment, carried by a polymer that slows crystallization rather than by a lattice template. Against the null now adopted for rung 1, a fresh structure under the same conditions (D-0008), no case has been read. No non-living organic structure has been measured. Overturned: the prediction of ten or more eligible cases and of template persistence, and the first version of our own table, which omitted nine pairs. Added: the synthesis of element histories (docs/SYNTHESIS.md) and its frame (D-0007).

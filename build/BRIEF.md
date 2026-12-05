@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.3.0** · a research programme, not peer reviewed
+**Version 0.4.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 22: 21 reported, 1 withdrawn |
-| Questions | 5 open or proposed, of 8 |
+| Claims | 27: 26 reported, 1 withdrawn |
+| Questions | 4 open or proposed, of 8 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 3: 3 closed |
-| Sources | 20: 1 fulltext, 14 abstract, 4 extract, 1 secondary |
-| Open tasks | 2, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 3 against, 0 for, 1 neutral |
+| Iterations | 4: 4 closed |
+| Sources | 30: 1 fulltext, 22 abstract, 4 extract, 3 secondary |
+| Open tasks | 3, of which 1 wait for a decision or for someone outside |
+| Changes, by the way each cut | 4 against, 0 for, 1 neutral |
 
 ## What has been overturned
 
@@ -43,6 +43,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0020](../claims/C-0020.md) · observation, reported · For the Fe–Ni catalyst of Chung et al. 2020 (reanalysed in recurrent-abiogenesis FM-007), activity is 102.74 % with iron supply, with 72.39 % of the final iron new. It falls to 13.73 % without supply, with an old-iron signal of 26.90 %. Activity per old atom…
 - [C-0021](../claims/C-0021.md) · observation, reported · The only non-living organic case found is the adsorbed polystyrene layer of origins-of-organization (its claim five and source thirteen: protonated chains replaced by deuterated ones; Frantz and Granick). It gives amounts in plotted log units and no form or f…
 - [C-0022](../claims/C-0022.md) · observation, reported · The Achilles tendon core (Heinemeier et al. 2013) and the lens nucleus (Lynnerup et al. 2008) are essentially not renewed after growth (bomb radiocarbon). Adipose tissue keeps its cell number while about a tenth of its cells are replaced each year (Spalding e…
+- [C-0023](../claims/C-0023.md) · observation, reported · Moors et al. 2023 report that in the Dallol waters that are saturated in NaCl and extremely acidic, no life could be detected by the methods they name (physico-chemistry, mineralogy, ATP, 16S rDNA, culture). For the Mg/Ca chaotropic brines, Belilla et al. 201…
+- [C-0024](../claims/C-0024.md) · observation, reported · At 2.8 km depth in Archaean metabasalt a microbial community is sustained by geologically produced H₂ and sulfate, with no apparent reliance on photosynthetic substrates (Lin et al. 2006, abstract). That the site is Mponeng, and that the H₂ and sulfate are ra…
+- [C-0025](../claims/C-0025.md) · observation, reported · Fluids in a deep mine at Timmins, Ontario (identified as Kidd Creek from outside the abstract) have a minimum mean residence time of about 1.5 billion years from noble gases (Holland et al. 2013). The age is that of the fluid's noble gases, not of its carbon;…
+- [C-0026](../claims/C-0026.md) · observation, reported · No measurement of radiolytic organic synthesis in uranium-rich rock was found. At the Oklo natural reactors, organic matter (bitumen) is associated with the reactors (Nagy et al. 1991, secondary); its origin and isotopes are not used here.
+- [C-0027](../claims/C-0027.md) · observation, reported · Primary halite fluid inclusions about 830 million years old hold putative cells and organic matter, seen by optical petrography (Schreder-Gomes et al. 2022); no carbon data are given. They record a time when life already existed and are an archive, not a sett…
 
 ## Open questions
 
@@ -52,7 +57,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
 | [Q-0006](../questions/Q-0006.md) | Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | proposed | data | A measurement on structures of the same bulk composition with different, mapped arrangements of labelled old and new material (¹³C or ¹⁵N by nanoSIMS, ⁵⁷Fe, or ¹⁴C by laser-ablation AMS at about 100 µm), with form or fu… |
-| [Q-0008](../questions/Q-0008.md) | Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? | proposed | data | Case files under D-0005 for organic structures in such settings: age, pathway, handling and setting, each from a source or written as no record. Closed by a person of interest or by a recorded finding that none is repor… |
 
 ## Iterations under way
 
@@ -64,6 +68,6 @@ None.
 
 ## Latest released changes
 
-**0.3.0 (2026-12-05)**
+**0.4.0 (2026-12-05)**
 
-- [against] I-0003: across elements, form kept beyond the remaining old material is found in 4 of 18 pairs of one iron experiment, carried by a polymer that slows crystallization rather than by a lattice template. Against the null now adopted for rung 1, a fresh structure under the same conditions (D-0008), no case has been read. No non-living organic structure has been measured. Overturned: the prediction of ten or more eligible cases and of template persistence, and the first version of our own table, which omitted nine pairs. Added: the synthesis of element histories (docs/SYNTHESIS.md) and its frame (D-0007).
+- [against] I-0004: in settings without detectable life or with a drive of their own (Dallol, radiolysis zones), no organic structure is reported, no organic carbon or radiocarbon is measured where no life was detected, and no setting combines old carbon, a measured drive and no detected life. Overturned: the prediction that at least one setting gives three of the four lines, and our own first verdict for Kidd Creek (dead carbon, incomplete), since its age is that of noble gases and no ¹⁴C was measured. Added: S17 radiolysis zones, five cases, and the four-line search in one life-free setting as the study the settings call for.

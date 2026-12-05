@@ -11,6 +11,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 ## Work the project can do unaided
 
 - [T-0004](tasks/T-0004.md) · Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration · needs data · raised in 0.2.0
+- [T-0005](tasks/T-0005.md) · Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged · needs data · raised in 0.4.0
 
 ## Work that needs someone or something outside
 
