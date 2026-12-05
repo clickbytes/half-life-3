@@ -8,13 +8,13 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 32: 26 reported, 5 computed, 1 withdrawn |
-| Questions | 6 open or proposed, of 10 |
+| Claims | 33: 26 reported, 6 computed, 1 withdrawn |
+| Questions | 5 open or proposed, of 10 |
 | Decisions | 10 in force, 0 superseded |
-| Iterations | 7: 1 running, 6 closed |
+| Iterations | 7: 7 closed |
 | Sources | 30: 1 fulltext, 22 abstract, 4 extract, 3 secondary |
-| Open tasks | 5, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 6 against, 0 for, 1 neutral |
+| Open tasks | 6, of which 1 wait for a decision or for someone outside |
+| Changes, by the way each cut | 7 against, 0 for, 1 neutral |
 
 ## What has been overturned
 
@@ -53,6 +53,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0030](../claims/C-0030.md) · computation, computed · Placed on the ladder of criteria (analysis/middle.py, data/middle.csv), the lab's cases hold no case at rungs 1 to 3 in nature without life. With the mappings used, no case could have entered that cell as measured and not met, so the count is uninformative ab…
 - [C-0031](../claims/C-0031.md) · computation, computed · The census (Q-0009; D-0009 as amended by D-0010) holds 131 classes of carbon-based structure. Of these, 97 are structures in nature: the rest are dispersed molecules, laboratory references or duplicates. Among the 97: - **six measured at the structure itself:…
 - [C-0032](../claims/C-0032.md) · computation, computed · Under D-0010 a class passes the gate for persons of interest only when three things hold together: - it is a structure; - a search for life with a quoted limit failed; - its own carbon could be older than its local source pool. Two classes pass: - **organics…
+- [C-0033](../claims/C-0033.md) · computation, computed · Of the 97 structures in nature in the census, nine have at least one lens other than radiocarbon applied to their own material at abstract level or better. The lenses are: - other clocks; - pathway isotopes; - labels; - chirality; - distribution of compounds.…
 
 ## Open questions
 
@@ -63,11 +64,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
 | [Q-0006](../questions/Q-0006.md) | Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | proposed | data | A measurement on structures of the same bulk composition with different, mapped arrangements of labelled old and new material (¹³C or ¹⁵N by nanoSIMS, ⁵⁷Fe, or ¹⁴C by laser-ablation AMS at about 100 µm), with form or fu… |
 | [Q-0009](../questions/Q-0009.md) | Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next? | open | data | A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is rec… |
-| [Q-0010](../questions/Q-0010.md) | Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses? | proposed | data | A table `data/lenses.csv` keyed by census `class_id`, with sources checked in Crossref and a reading level per row. One result counts in one lens only. Classes with two independent lenses at abstract level or better are… |
 
 ## Iterations under way
 
-- [I-0007](../iterations/I-0007.md) · running · Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses? · on Q-0010
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -75,6 +75,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.6.0 (2026-12-05)**
+**0.7.0 (2026-12-05)**
 
-- [against] I-0006: a census of carbon-based structures replaces the list of suspects named by sibling repositories. Of 97 classes in nature, the radiocarbon of the structure itself is measured in six. An offset from the structure's own source pool is read in three. Two classes pass the gate for persons of interest (deep hot subseafloor sediments; serpentinite-hosted organics), and neither is measured. Overturned: the first census's 17 "measured" classes (6 hold), 60 carbon codes without a read result, "no life detected" used for combustion products, and the prediction that old carbon appears only in archives, deep fluids and space. Added: the census (`data/census.csv`), its rules (D-0009, D-0010) and its ranking in two tracks.
+- [against] I-0007: lenses other than radiocarbon reach few census classes. Nine of 97 natural structures have one applied to their own material at abstract level; two (methane-seep consortia; Bennu organics) have two independent lenses; one class outside the spine (chondrite soluble organics) has two. Overturned: the prediction that two-lens classes would be more common outside the spine than inside, and the first coding's count (4 outside), after a review found one source measured a different fraction and host minerals, reviews and inventories had been counted. Added: `data/lenses.csv` and its counting rules (C-0033).

@@ -34,15 +34,10 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is recorded as empty, with the queries run. The answer is the count of classes measured, measured only in bulk, and unmeasured, plus a ranked list of next measurements.
 
-## Q-0010 · Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0010.md)
-
-**What would close it.** A table `data/lenses.csv` keyed by census `class_id`, with sources checked in Crossref and a reading level per row. One result counts in one lens only. Classes with two independent lenses at abstract level or better are counted, in the 97 natural structures and outside them.
-
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? · answered by D-0006
 - [Q-0005](questions/Q-0005.md) · Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? · answered by D-0004
 - [Q-0007](questions/Q-0007.md) · Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply? · answered by D-0008
 - [Q-0008](questions/Q-0008.md) · Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? · answered by I-0004
+- [Q-0010](questions/Q-0010.md) · Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses? · answered by I-0007

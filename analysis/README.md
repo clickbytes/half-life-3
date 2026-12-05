@@ -17,6 +17,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 
 | Claim | Script | Inputs | Command | Verifies |
 | --- | --- | --- | --- | --- |
+| C-0033 lenses (Q-0010) | `analysis/lenses_count.py` | `data/lenses.csv`, `data/census.csv` | `python analysis/lenses_count.py --check` | `data/lenses-summary.csv` matches |
 | Q-0009 census (D-0009) | `analysis/census.py` | `data/census.csv` (five literature passes, merged and recoded by the orchestrator; DOIs checked in `data/census-doi-check.csv`) | `python analysis/census.py --check` | `data/census-summary.csv` and `data/census-ranking.csv` match; ranking rule labelled as house numbers |
 | docs/FRAME.md ranking (proposal) | `analysis/voi.py` | house likelihoods in the script | `python analysis/voi.py --check` | `data/study-ranking.csv` matches; house numbers labelled |
 | docs/FRAME.md count of the middle | `analysis/middle.py` | snapshot `data/inputs/lab-cases.csv` (`--snapshot` refreshes it), `data/suspect-settings.csv` | `python analysis/middle.py --check` | `data/middle.csv` matches |

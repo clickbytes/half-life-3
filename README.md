@@ -15,15 +15,14 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.7.0**, in progress, draft: this is not a release. The last released version is 0.6.0, on 2026-12-05.
+**Version 0.7.0**, released 2026-12-05.
 
 ## What is happening now
 
-- Last closed iteration: [I-0006](iterations/I-0006.md) Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?
-  - Question: [Q-0009](questions/Q-0009.md) Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?
-  - Decision: - **Suspects.** The suspects of this repository are now the census classes, as D-0009 provides.
+- Last closed iteration: [I-0007](iterations/I-0007.md) Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses?
+  - Question: [Q-0010](questions/Q-0010.md) Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses?
+  - Decision: Lenses are lab data keyed by census class; the public site reads them at this version (half-life-3-demo issue 26).
   - Direction of its changes: against
-- Under way: [I-0007](iterations/I-0007.md) Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses? · running · on the branch `version/0.7`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
   - To be worked on the branch `version/0.8`
@@ -34,7 +33,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-31 claims stand: 26 reported, 5 computed.
+32 claims stand: 26 reported, 6 computed.
 
 No claim is derived yet.
 
@@ -69,25 +68,26 @@ No claim is derived yet.
 - [C-0030](claims/C-0030.md) · computation, computed · Placed on the ladder of criteria (analysis/middle.py, data/middle.csv), the lab's cases hold no case at rungs 1 to 3 in nature without life.
 - [C-0031](claims/C-0031.md) · computation, computed · The census (Q-0009; D-0009 as amended by D-0010) holds 131 classes of carbon-based structure.
 - [C-0032](claims/C-0032.md) · computation, computed · Under D-0010 a class passes the gate for persons of interest only when three things hold together: - it is a structure; - a search for life with a quoted limit failed; - its own carbon could be older than its local source pool.
+- [C-0033](claims/C-0033.md) · computation, computed · Of the 97 structures in nature in the census, nine have at least one lens other than radiocarbon applied to their own material at abstract level or better.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>Q-0009 Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?<br>Q-0010 Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration<br>T-0005 Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged<br>T-0006 Write the protocol and the model for multiplicative dead carbon in radiocarbon profiles (a·model + b) and for decay inside the structure<br>T-0007 Repeat the census's searches for absences in full text (Scopus or Google Scholar), class by class, with every query logged |
+| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>Q-0009 Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration<br>T-0005 Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged<br>T-0006 Write the protocol and the model for multiplicative dead carbon in radiocarbon profiles (a·model + b) and for decay inside the structure<br>T-0007 Repeat the census's searches for absences in full text (Scopus or Google Scholar), class by class, with every query logged<br>T-0008 State in the census why SP12 (Bennu organics) is a structure and SP11 (Ryugu soluble organics) is not, or align them |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.7.0 | 2026-12-05 | [I-0007](iterations/I-0007.md) | Q-0010 Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses? | Lenses are lab data keyed by census class; the public site reads them at this version (half-life-3-demo issue 26). | no | against | [v0.7.0](https://github.com/clickbytes/half-life-3/tree/v0.7.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.7.0) |
 | 0.6.0 | 2026-12-05 | [I-0006](iterations/I-0006.md) | Q-0009 Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next? | - **Suspects.** The suspects of this repository are now the census classes, as D-0009 provides. | no | against | [v0.6.0](https://github.com/clickbytes/half-life-3/tree/v0.6.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-05 | [I-0005](iterations/I-0005.md) | Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | No change to the formulation: the frame stays a proposal for the author (Q-0001). | no | against | [v0.5.0](https://github.com/clickbytes/half-life-3/tree/v0.5.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-05 | [I-0004](iterations/I-0004.md) | Q-0008 Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? | No new rule. | no | against | [v0.4.0](https://github.com/clickbytes/half-life-3/tree/v0.4.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.4.0) |
 | 0.3.0 | 2026-12-05 | [I-0003](iterations/I-0003.md) | Q-0007 Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply? | Claims C-0017 to C-0022 recorded; sources S-0008 to S-0020; decision D-0008 (fresh-structure null; rungs not nested). | no | against | [v0.3.0](https://github.com/clickbytes/half-life-3/tree/v0.3.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.3.0) |
-| 0.2.0 | 2026-12-05 | [I-0002](iterations/I-0002.md) | Q-0003 Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? | Records updated: C-0006, C-0013, C-0014. | no | against | [v0.2.0](https://github.com/clickbytes/half-life-3/tree/v0.2.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.2.0) |
 
-The 5 newest of 6. All of them: [VERSIONS.md](VERSIONS.md).
+The 5 newest of 7. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
