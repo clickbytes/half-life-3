@@ -106,7 +106,7 @@ They hold under every model, so they say nothing about nature. They decide only 
   - the cost exponent (0, 0.5, 1);
   - each study's likelihoods (×2 or ÷2).
 
-  It reports how often each study ranks in the top three of 4,284 cases, and which studies are on the Pareto front of bits against cost.
+  It reports how often each study ranks in the top three of 2,268 cases, and which studies are on the Pareto front of bits against cost.
 - **Simulations are ranked apart.** A simulation's result follows from its assumptions, not from which world is true. It informs method and feeds named nature studies: the threshold simulation feeds P6, and twin-vector recovery feeds P2 and P3.
 
 **What the ranking says at present** (after a second review, 5 December 2026). A study on laboratory material or on material made by life cannot meet claim A, so its outcome is not more likely under one model than another. Such studies are listed as method studies, with the nature studies they feed:
@@ -115,7 +115,7 @@ They hold under every model, so they say nothing about nature. They decide only 
 - P4, bomb-pulse turnover from archives;
 - P5, the fresh-precipitate null.
 
-Four studies remain about nature. The Pareto front is P2 (the laser-ablation radiocarbon map through a structure without life, 9 person-months) and P6 (drive against organization across life-free settings, 30 person-months). P6 is in the top two of every sweep case, and P2 of 90%. Only P6 informs the threshold question (claim B). Only the four-line searches P7 and P8 inform independent arrivals (claim C), weakly. The first version of this file ranked the method studies first; that was a category error, found by the review.
+Four studies remain about nature. The Pareto front is P2 (the laser-ablation radiocarbon map through a structure without life, 9 person-months) and P6 (drive against organization across life-free settings, 30 person-months). In the sweep, P6 is among the top three of the four nature studies in every case, and P2 in 90% of cases. Only P6 informs the threshold question (claim B). Only the four-line searches P7 and P8 inform independent arrivals (claim C), weakly. The first version of this file ranked the method studies first; that was a category error, found by the review.
 
 ## What changes in practice
 
