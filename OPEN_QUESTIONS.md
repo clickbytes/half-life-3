@@ -22,7 +22,20 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the series. Closed by the property's decline matching or departing from the label's within error.
 
+## Q-0006 · Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0006.md)
+
+**What would close it.** A measurement on structures of the same bulk composition with different, mapped arrangements of labelled old and new material (¹³C or ¹⁵N by nanoSIMS, ⁵⁷Fe, or ¹⁴C by laser-ablation AMS at about 100 µm), with form or function read on the same objects. Closed by a difference beyond error, or by none within error at a stated limit.
+
+## Q-0008 · Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0008.md)
+
+**What would close it.** Case files under D-0005 for organic structures in such settings: age, pathway, handling and setting, each from a source or written as no record. Closed by a person of interest or by a recorded finding that none is reported.
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? · answered by D-0006
 - [Q-0005](questions/Q-0005.md) · Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? · answered by D-0004
+- [Q-0007](questions/Q-0007.md) · Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply? · answered by D-0008

@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.2.0** · a research programme, not peer reviewed
+**Version 0.3.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -24,6 +24,8 @@ Paweł Potępa
 | [D-0004](../decisions/D-0004.md) | A single dissolved compound has no biomarkers of its own: its verdict stays incomplete, with the setting's measured lipids as the control | 2026-12-05 |
 | [D-0005](../decisions/D-0005.md) | A case file reads four lines of evidence: age, pathway, handling and setting | 2026-12-05 |
 | [D-0006](../decisions/D-0006.md) | A structure with mixed carbon and lipids present stays incomplete, with the lipids' 14C-free component as its documented living rival | 2026-12-05 |
+| [D-0007](../decisions/D-0007.md) | Read cases as element histories: a history vector, a ladder of criteria and a ladder of clocks | 2026-12-05 |
+| [D-0008](../decisions/D-0008.md) | Rung 1 is read against a fresh structure formed under the same conditions, and the rungs are not nested | 2026-12-05 |
 
 ## 2. Claims and their evidence
 
@@ -47,6 +49,12 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0014](../claims/C-0014.md) | S10 Lost City formate and dissolved organic carbon: formate carbon is dead where least mixed, the DOC has no record | observation | reported | unknown | found |
 | [C-0015](../claims/C-0015.md) | S04 Bright structure in rewetted soil crust: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
 | [C-0016](../claims/C-0016.md) | S16 Lost City chimney organic matter: its carbon is mixed, and its lipids carry a large 14C-free component | observation | reported | unknown | found |
+| [C-0017](../claims/C-0017.md) | In 4 of 18 solid-dose pairs, two carbon-rich ferrihydrite coprecipitates keep more ferrihydrite than their remaining old iron can account for | observation | reported | unknown | not compared |
+| [C-0018](../claims/C-0018.md) | A natural peatland floc keeps its ferrihydrite within what its remaining old iron can account for | observation | reported | unknown | not compared |
+| [C-0019](../claims/C-0019.md) | Other mineral exchange cases do not give form after exchange in a computable form | observation | reported | unknown | not compared |
+| [C-0020](../claims/C-0020.md) | Catalyst films with isotope-traced renewal do not separate kept function from a residual old core | observation | reported | unknown | not compared |
+| [C-0021](../claims/C-0021.md) | No non-living organic structure with isotope-traced exchange and a measured form or function was found | observation | reported | unknown | not compared |
+| [C-0022](../claims/C-0022.md) | Living tissues read here keep form either without renewing their material or while renewing it | observation | reported | unknown | not compared |
 
 ## 3. What is open
 
@@ -57,3 +65,5 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0001](../questions/Q-0001.md) | What is the hypothesis, stated so that an observation could refute it? | proposed | author | A formulation in HYPOTHESIS.md with its assumptions recorded as claims of type `assumption`, at least one claim that carries a filled `What would end it`, and a decision that adopts the formulation. It is closed by nami… |
 | [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
+| [Q-0006](../questions/Q-0006.md) | Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | proposed | data | A measurement on structures of the same bulk composition with different, mapped arrangements of labelled old and new material (¹³C or ¹⁵N by nanoSIMS, ⁵⁷Fe, or ¹⁴C by laser-ablation AMS at about 100 µm), with form or fu… |
+| [Q-0008](../questions/Q-0008.md) | Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? | proposed | data | Case files under D-0005 for organic structures in such settings: age, pathway, handling and setting, each from a source or written as no record. Closed by a person of interest or by a recorded finding that none is repor… |
