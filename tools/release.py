@@ -77,19 +77,21 @@ def notes():
     return ""
 
 
-def set_version_files(new, date=None):
-    """The version in every file that states it; the release date in the citation only when there is one."""
+def set_version_files(new, date=None, root=None):
+    """The version in every file that states it; the release date in the citation only when there is one.
+    `root` is the repository the files are in (the project itself by default)."""
+    path = (lambda rel: R.path(rel)) if root is None else (lambda rel: os.path.join(root, rel))
     for rel, pattern, line in [
         ("pyproject.toml", r'^version\s*=\s*"[^"]+"', 'version = "%s"' % new),
         ("HYPOTHESIS.md", r"^\*\*Version:\*\* \S+", "**Version:** %s" % new),
     ]:
-        text = R.read_text(R.path(rel))
-        R.write_text(R.path(rel), re.sub(pattern, lambda _m: line, text, count=1, flags=re.M))
-    cff = R.read_text(R.path("CITATION.cff"))
+        text = R.read_text(path(rel))
+        R.write_text(path(rel), re.sub(pattern, lambda _m: line, text, count=1, flags=re.M))
+    cff = R.read_text(path("CITATION.cff"))
     cff = re.sub(r"^date-released:.*\n?", "", cff, flags=re.M)
     tail = ('\ndate-released: "%s"' % date) if date else ""
     cff = re.sub(r'^version:.*$', lambda _m: 'version: "%s"%s' % (new, tail), cff, count=1, flags=re.M)
-    R.write_text(R.path("CITATION.cff"), cff if cff.endswith("\n") else cff + "\n")
+    R.write_text(path("CITATION.cff"), cff if cff.endswith("\n") else cff + "\n")
 
 
 def _open_branches(root):
@@ -271,8 +273,21 @@ def self_test():
         R.write_text(os.path.join(copy, "iterations", "I-9001.md"), ITERATION_RECORD)
         ids = os.path.join(copy, "IDS.txt")
         R.write_text(ids, R.read_text(ids).rstrip("\n") + "\nQ-9001\nI-9001\n")
-        # Start from a version in progress, whatever state this repository is in.
+        # Start from a version in progress, whatever state this repository is in: the copy is set back to the last
+        # released version (its version files, its unreleased entries, any open iteration of the unreleased
+        # version), and then the released sections are turned into the in-progress version's changelog.
         log = os.path.join(copy, "CHANGELOG.md")
+        last = _released_in(R.read_text(log))[0]
+        unreleased = _version_in(R.read_text(os.path.join(copy, "pyproject.toml")))
+        R.write_text(log, re.sub(r"^## Unreleased[ \t]*\n.*?(?=^## )", "## Unreleased\n\n", R.read_text(log), count=1, flags=re.S | re.M))
+        set_version_files(last, root=copy)
+        for name in os.listdir(os.path.join(copy, "iterations")):
+            p = os.path.join(copy, "iterations", name)
+            text = R.read_text(p) if name.startswith("I-") else ""
+            if re.search(r"^version: %s$" % re.escape(R.minor_of(unreleased)), text, re.M) and not re.search(r"^status: closed$", text, re.M):
+                os.remove(p)
+                ledger = os.path.join(copy, "IDS.txt")
+                R.write_text(ledger, "".join(l for l in R.read_text(ledger).splitlines(True) if l.strip() != name[:-3]))
         R.write_text(log, re.sub(r"^## \d+\.\d+\.\d+ \(\d{4}-\d{2}-\d{2}\)\n", "", R.read_text(log), flags=re.M))
         cff = os.path.join(copy, "CITATION.cff")
         R.write_text(cff, re.sub(r"^date-released:.*\n?", "", R.read_text(cff), flags=re.M))
