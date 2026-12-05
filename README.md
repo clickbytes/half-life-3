@@ -15,15 +15,14 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.4.0**, in progress, draft: this is not a release. The last released version is 0.3.0, on 2026-12-05.
+**Version 0.4.0**, released 2026-12-05.
 
 ## What is happening now
 
-- Last closed iteration: [I-0003](iterations/I-0003.md) Across elements, does form or function persist beyond what the remaining old material could supply?
-  - Question: [Q-0007](questions/Q-0007.md) Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply?
-  - Decision: Claims C-0017 to C-0022 recorded; sources S-0008 to S-0020; decision D-0008 (fresh-structure null; rungs not nested).
+- Last closed iteration: [I-0004](iterations/I-0004.md) Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence?
+  - Question: [Q-0008](questions/Q-0008.md) Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence?
+  - Decision: No new rule.
   - Direction of its changes: against
-- Under way: [I-0004](iterations/I-0004.md) Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? · running · on the branch `version/0.4`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
   - To be worked on the branch `version/0.5`
@@ -59,9 +58,9 @@ No claim is derived yet.
 - [C-0020](claims/C-0020.md) · observation, reported · For the Fe–Ni catalyst of Chung et al.
 - [C-0021](claims/C-0021.md) · observation, reported · The only non-living organic case found is the adsorbed polystyrene layer of origins-of-organization (its claim five and source thirteen: protonated chains replaced by deuterated ones; Frantz and Granick).
 - [C-0022](claims/C-0022.md) · observation, reported · The Achilles tendon core (Heinemeier et al.
-- [C-0023](claims/C-0023.md) · observation, reported · In the hyperacidic, salt-saturated ponds and the Mg/Ca chaotropic brines of Dallol, no life was detected by several methods (Belilla et al.
-- [C-0024](claims/C-0024.md) · observation, reported · At Mponeng a microbial community lives on radiolytic H₂ and sulfate without sunlight (Lin et al.
-- [C-0025](claims/C-0025.md) · observation, reported · Fluids at Kidd Creek have a residence time of at least about 1.5 billion years (Holland et al.
+- [C-0023](claims/C-0023.md) · observation, reported · Moors et al.
+- [C-0024](claims/C-0024.md) · observation, reported · At 2.8 km depth in Archaean metabasalt a microbial community is sustained by geologically produced H₂ and sulfate, with no apparent reliance on photosynthetic substrates (Lin et al.
+- [C-0025](claims/C-0025.md) · observation, reported · Fluids in a deep mine at Timmins, Ontario (identified as Kidd Creek from outside the abstract) have a minimum mean residence time of about 1.5 billion years from noble gases (Holland et al.
 - [C-0026](claims/C-0026.md) · observation, reported · No measurement of radiolytic organic synthesis in uranium-rich rock was found.
 - [C-0027](claims/C-0027.md) · observation, reported · Primary halite fluid inclusions about 830 million years old hold putative cells and organic matter, seen by optical petrography (Schreder-Gomes et al.
 
@@ -69,13 +68,14 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>Q-0008 Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration |
+| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration<br>T-0005 Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.4.0 | 2026-12-05 | [I-0004](iterations/I-0004.md) | Q-0008 Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? | No new rule. | no | against | [v0.4.0](https://github.com/clickbytes/half-life-3/tree/v0.4.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.4.0) |
 | 0.3.0 | 2026-12-05 | [I-0003](iterations/I-0003.md) | Q-0007 Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply? | Claims C-0017 to C-0022 recorded; sources S-0008 to S-0020; decision D-0008 (fresh-structure null; rungs not nested). | no | against | [v0.3.0](https://github.com/clickbytes/half-life-3/tree/v0.3.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.3.0) |
 | 0.2.0 | 2026-12-05 | [I-0002](iterations/I-0002.md) | Q-0003 Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? | Records updated: C-0006, C-0013, C-0014. | no | against | [v0.2.0](https://github.com/clickbytes/half-life-3/tree/v0.2.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-05 | [I-0001](iterations/I-0001.md) | Q-0005 Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? | Records C-0001 to C-0015 (C-0012 withdrawn), sources S-0001 to S-0005, decisions D-0002 to D-0004. | no | against | [v0.1.0](https://github.com/clickbytes/half-life-3/tree/v0.1.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.1.0) |
