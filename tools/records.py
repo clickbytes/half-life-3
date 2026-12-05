@@ -40,6 +40,8 @@ KINDS = {
                        "derived", "open", "refuted", "withdrawn"],
             "novelty": ["known", "reformulation", "new", "unknown"],
             "statement_check": ["found", "found in part", "differs", "not found", "not compared"],
+            "verdict": ["alibi", "recycled", "dead-carbon-living-hands", "person-of-interest",
+                        "no-record", "not-applicable"],
         },
         "sections": ["Statement", "Evidence", "Alternative explanation",
                      "What would end it", "Against the source"],

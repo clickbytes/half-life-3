@@ -19,6 +19,7 @@ Paweł Potępa
 | Id | Decision | Date |
 | --- | --- | --- |
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
+| [D-0002](../decisions/D-0002.md) | Record each suspect as one claim with the fields suspect and verdict | 2026-12-05 |
 
 ## 2. Claims and their evidence
 

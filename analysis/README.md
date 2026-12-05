@@ -15,6 +15,10 @@ How a reader reproduces each number. Every calculation the records or the manusc
 
 One table row per calculation, with these columns: the claim, the script, its inputs, the command, and what a run verifies.
 
+| Claim | Script | Inputs | Command | Verifies |
+| --- | --- | --- | --- | --- |
+| every claim with a `suspect` field (D-0002) | `analysis/suspects.py` | `claims/` | `python analysis/suspects.py --check` | the saved `data/suspects.csv` matches the claims |
+
 
 ## Simulations
 
