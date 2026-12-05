@@ -8,7 +8,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 27: 26 reported, 1 withdrawn |
+| Claims | 30: 26 reported, 3 computed, 1 withdrawn |
 | Questions | 4 open or proposed, of 8 |
 | Decisions | 8 in force, 0 superseded |
 | Iterations | 5: 1 running, 4 closed |
@@ -48,6 +48,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0025](../claims/C-0025.md) · observation, reported · Fluids in a deep mine at Timmins, Ontario (identified as Kidd Creek from outside the abstract) have a minimum mean residence time of about 1.5 billion years from noble gases (Holland et al. 2013). The age is that of the fluid's noble gases, not of its carbon;…
 - [C-0026](../claims/C-0026.md) · observation, reported · No measurement of radiolytic organic synthesis in uranium-rich rock was found. At the Oklo natural reactors, organic matter (bitumen) is associated with the reactors (Nagy et al. 1991, secondary); its origin and isotopes are not used here.
 - [C-0027](../claims/C-0027.md) · observation, reported · Primary halite fluid inclusions about 830 million years old hold putative cells and organic matter, seen by optical petrography (Schreder-Gomes et al. 2022); no carbon data are given. They record a time when life already existed and are an archive, not a sett…
+- [C-0028](../claims/C-0028.md) · computation, computed · With house likelihoods, sensitivities, false-positive rates, rates of inconclusive outcome and costs (analysis/voi.py, data/study-ranking.csv), the Pareto front of information against cost holds four studies: P5 (fresh-precipitate null), P3 (same composition,…
+- [C-0029](../claims/C-0029.md) · computation, computed · On a schematic atmospheric curve, with laser-ablation spots of 100 µm, an assumed precision of 0.015 F¹⁴C per spot and a free reservoir offset (analysis/bomb_profiles.py, data/bomb-profiles.csv): - flat profiles cannot be told from one another, whatever their…
+- [C-0030](../claims/C-0030.md) · computation, computed · Placed on the ladder of criteria (analysis/middle.py, data/middle.csv), the lab's cases hold no case at rungs 1 to 3 in nature without life. With the mappings used, no case could have entered that cell as measured and not met, so the count is uninformative ab…
 
 ## Open questions
 

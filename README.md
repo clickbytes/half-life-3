@@ -34,7 +34,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-26 claims stand: 26 reported.
+29 claims stand: 26 reported, 3 computed.
 
 No claim is derived yet.
 
@@ -64,6 +64,9 @@ No claim is derived yet.
 - [C-0025](claims/C-0025.md) · observation, reported · Fluids in a deep mine at Timmins, Ontario (identified as Kidd Creek from outside the abstract) have a minimum mean residence time of about 1.5 billion years from noble gases (Holland et al.
 - [C-0026](claims/C-0026.md) · observation, reported · No measurement of radiolytic organic synthesis in uranium-rich rock was found.
 - [C-0027](claims/C-0027.md) · observation, reported · Primary halite fluid inclusions about 830 million years old hold putative cells and organic matter, seen by optical petrography (Schreder-Gomes et al.
+- [C-0028](claims/C-0028.md) · computation, computed · With house likelihoods, sensitivities, false-positive rates, rates of inconclusive outcome and costs (analysis/voi.py, data/study-ranking.csv), the Pareto front of information against cost holds four studies: P5 (fresh-precipitate null), P…
+- [C-0029](claims/C-0029.md) · computation, computed · On a schematic atmospheric curve, with laser-ablation spots of 100 µm, an assumed precision of 0.015 F¹⁴C per spot and a free reservoir offset (analysis/bomb_profiles.py, data/bomb-profiles.csv): - flat profiles cannot be told from one ano…
+- [C-0030](claims/C-0030.md) · computation, computed · Placed on the ladder of criteria (analysis/middle.py, data/middle.csv), the lab's cases hold no case at rungs 1 to 3 in nature without life.
 
 ## What is open, and who has to move it
 
