@@ -38,7 +38,7 @@ Frozen on 5 December 2026 for iteration 0.1. Each suspect is named in a sibling 
 
 ## Added in iteration 0.2
 
-S15 is to be examined in iteration 0.3; S16 was found while reading for S08 and S10.
+S15 and S17 were examined in I-0004 (version 0.4); S16 was found while reading for S08 and S10.
 
 | ID | Suspect | Named in | Unit whose carbon would count |
 | --- | --- | --- | --- |

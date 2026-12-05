@@ -4,6 +4,8 @@ Reading level for every case below: ABSTRACT ONLY (plus Crossref/PubMed/OpenAlex
 Crossref check: all DOIs below resolve; authors given as Crossref lists them (Family Given).
 
 ## Queries run / hits screened
+
+The pass began after the prediction was committed (d4e8025, 5 December 2026). Its exact query strings were not kept; only their kinds and counts are below. The absences recorded in C-0023 and C-0026 are therefore held as provisional, until a search with logged query strings repeats them (T-0005).
 - Crossref GET /works/<DOI> for the 8 DOIs supplied: 8/8 resolved.
 - Crossref bibliographic queries (3 for Holland/Kidd Creek/SL2021, 4 for Oklo/radiolytic organics/Dallol organics/Kidd Creek cells): ~35 hits screened; kept Holland 2013, SL 2021, Nagy 1991, Mossman 2001, Mueller 2024. Dallol organics and radiolytic-organics queries returned nothing relevant (no Dallol organic-carbon measurement paper found).
 - PubMed efetch abstracts: Belilla 2019 (PMID 31666740), SL 2014 (25519136), Holland 2013 (23676753). Crossref abstracts: Belilla 2022, Gomez 2019, Moors 2023, Lin 2006, Schreder-Gomes 2022. SL 2021 abstract not retrievable by API (OpenAlex null; PubMed none); figures taken from a web-search snippet [unverified].
