@@ -28,12 +28,6 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the series. Closed by the property's decline matching or departing from the label's within error.
 
-## Q-0005 · Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result?
-
-**Status:** proposed · **Needs:** data · [record](questions/Q-0005.md)
-
-**What would close it.** One case file per suspect with source, sample, F¹⁴C or Δ¹⁴C, δ¹³C, biomarkers, verdict and limits, every unmeasured field written as no record, reviewed against its source.
-
 ## Settled
 
-None yet.
+- [Q-0005](questions/Q-0005.md) · Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? · answered by D-0004

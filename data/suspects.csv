@@ -1,15 +1,15 @@
-suspect,claim,verdict,status,title
-S01,C-0001,no-record,reported,S01 Marine microgels and gel particles: no radiocarbon measurement of its own carbon was found
-S02,C-0002,no-record,reported,S02 Marine snow aggregates: no radiocarbon measurement of its own carbon was found
-S03,C-0010,not-applicable,reported,S03 Vesicle populations that grow and divide: radiocarbon does not apply
-S04,C-0012,incomplete,reported,"S04 Bright structure in rewetted soil crust: the crust's organic carbon is measured, the structure is not"
-S05,C-0003,no-record,reported,S05 Photogranule fragments: no radiocarbon measurement of its own carbon was found
-S06,C-0004,no-record,reported,S06 BA3A borehole vesicles: no radiocarbon measurement of its own carbon was found
-S07,C-0005,no-record,reported,S07 Nanobes: no radiocarbon measurement of its own carbon was found
-S08,C-0013,incomplete,reported,S08 Lost City methane: its carbon is radiocarbon-dead
-S09,C-0006,no-record,reported,S09 Lost City C2–C4 hydrocarbons: no radiocarbon measurement of its own carbon was found
-S10,C-0014,incomplete,reported,S10 Lost City formate: its carbon is dead where least mixed with seawater
-S11,C-0007,no-record,reported,S11 Lake particles: no radiocarbon measurement of its own carbon was found
-S12,C-0011,not-applicable,reported,S12 Compartments of H1 and H2: radiocarbon does not apply
-S13,C-0008,no-record,reported,S13 Desulforudis audaxviator biomass: no radiocarbon measurement of its own carbon was found
-S14,C-0009,no-record,reported,S14 Obelisks and viroids: no radiocarbon measurement of its own carbon was found
+suspect,claim,verdict,carbon,status,title
+S01,C-0001,no-record,unmeasured,reported,S01 Marine microgels and gel particles: no radiocarbon measurement of its own carbon was found
+S02,C-0002,no-record,unmeasured,reported,S02 Marine snow aggregates: no radiocarbon measurement of its own carbon was found
+S03,C-0010,not-applicable,not-applicable,reported,S03 Vesicle populations that grow and divide: radiocarbon does not apply
+S04,C-0015,no-record,unmeasured,reported,S04 Bright structure in rewetted soil crust: no radiocarbon measurement of its own carbon was found
+S05,C-0003,no-record,unmeasured,reported,S05 Photogranule fragments: no radiocarbon measurement of its own carbon was found
+S06,C-0004,no-record,unmeasured,reported,S06 BA3A borehole vesicles: no radiocarbon measurement of its own carbon was found
+S07,C-0005,no-record,unmeasured,reported,S07 Nanobes: no radiocarbon measurement of its own carbon was found
+S08,C-0013,incomplete,dead,reported,S08 Lost City methane: its carbon is radiocarbon-dead
+S09,C-0006,no-record,unmeasured,reported,S09 Lost City C2–C4 hydrocarbons: no radiocarbon measurement of its own carbon was found
+S10,C-0014,incomplete,mixed,reported,"S10 Lost City formate and dissolved organic carbon: formate carbon is dead where least mixed, the DOC has no record"
+S11,C-0007,no-record,unmeasured,reported,S11 Lake particles: no radiocarbon measurement of its own carbon was found
+S12,C-0011,not-applicable,not-applicable,reported,S12 Compartments of H1 and H2: radiocarbon does not apply
+S13,C-0008,no-record,unmeasured,reported,S13 Desulforudis audaxviator biomass: no radiocarbon measurement of its own carbon was found
+S14,C-0009,no-record,unmeasured,reported,S14 Obelisks and viroids: no radiocarbon measurement of its own carbon was found

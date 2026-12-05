@@ -16,15 +16,15 @@ import records as R  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "suspects.csv"
-COLUMNS = ["suspect", "claim", "verdict", "status", "title"]
+COLUMNS = ["suspect", "claim", "verdict", "carbon", "status", "title"]
 
 
 def rows():
     out = []
     for path in sorted((ROOT / "claims").glob("C-*.md")):
         fields, _ = R.parse(path.read_text(encoding="utf-8"))
-        if fields and fields.get("suspect"):
-            out.append([fields["suspect"], fields.get("id", path.stem), fields.get("verdict", ""),
+        if fields and fields.get("suspect") and fields.get("status") != "withdrawn":
+            out.append([fields["suspect"], fields.get("id", path.stem), fields.get("verdict", ""), fields.get("carbon", ""),
                         fields.get("status", ""), fields.get("title", "")])
     return sorted(out)
 

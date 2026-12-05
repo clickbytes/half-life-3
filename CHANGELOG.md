@@ -6,5 +6,7 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+- [against] I-0001: of fourteen suspects, ten have no radiocarbon record of their own carbon, two are not applicable, and two Lost City compounds are measured but cannot be attributed. Overturned: the reading of dead radiocarbon as evidence of a non-living source at Lost City, because the dominant archaea there also carry ¹⁴C-free lipids (Lang et al. 2018); and the brief's premise that fate-of-carbon's C2–C4 claim rests on radiocarbon. The prediction failed for S08–S10 and held for the count of no records only through the eligibility rule fixed beforehand.
+
 
 - [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.

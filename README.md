@@ -19,15 +19,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- No iteration has been closed yet.
-- Under way: [I-0001](iterations/I-0001.md) Which suspects of the sibling repositories have had their own carbon measured for radiocarbon? · running · on the branch `version/0.1`
+- Last closed iteration: [I-0001](iterations/I-0001.md) Which suspects of the sibling repositories have had their own carbon measured for radiocarbon?
+  - Question: [Q-0005](questions/Q-0005.md) Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result?
+  - Decision: Records C-0001 to C-0015 (C-0012 withdrawn), sources S-0001 to S-0005, decisions D-0002 to D-0004.
+  - Direction of its changes: against
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
   - To be worked on the branch `version/0.2`
 
 ## What has been overturned
 
-Nothing has been refuted yet.
+- [C-0012](claims/C-0012.md) · withdrawn · S04 Bright structure in rewetted soil crust: the crust's organic carbon is measured, the structure is not
 
 ## What stands
 
@@ -46,15 +48,15 @@ No claim is derived yet.
 - [C-0009](claims/C-0009.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Obelisks and viroids), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
 - [C-0010](claims/C-0010.md) · observation, reported · The suspect is a laboratory population whose carbon is the supplied reagents; a radiocarbon reading would date the reagents, not a natural process.
 - [C-0011](claims/C-0011.md) · observation, reported · The suspect is a model in origins-of-organization; it has no carbon to measure.
-- [C-0012](claims/C-0012.md) · observation, reported · Dümig et al.
 - [C-0013](claims/C-0013.md) · observation, reported · Lang et al.
 - [C-0014](claims/C-0014.md) · observation, reported · Lang et al.
+- [C-0015](claims/C-0015.md) · observation, reported · No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0003 Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0005 Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result?<br>T-0002 Read the radiocarbon sources into a reviewed facts file<br>T-0003 Write one case file per suspect, with every unmeasured field as no record |
+| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0003 Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
