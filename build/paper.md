@@ -22,6 +22,7 @@ Paweł Potępa
 | [D-0002](../decisions/D-0002.md) | Record each suspect as one claim with the fields suspect and verdict | 2026-12-05 |
 | [D-0003](../decisions/D-0003.md) | Separate the measured carbon from the verdict, and allow an incomplete verdict | 2026-12-05 |
 | [D-0004](../decisions/D-0004.md) | A single dissolved compound has no biomarkers of its own: its verdict stays incomplete, with the setting's measured lipids as the control | 2026-12-05 |
+| [D-0005](../decisions/D-0005.md) | A case file reads four lines of evidence: age, pathway, handling and setting | 2026-12-05 |
 
 ## 2. Claims and their evidence
 

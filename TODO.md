@@ -10,7 +10,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Work the project can do unaided
 
-Nothing.
+- [T-0004](tasks/T-0004.md) · Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration · needs data · raised in 0.2.0
 
 ## Work that needs someone or something outside
 
