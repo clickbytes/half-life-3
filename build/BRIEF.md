@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.5.0** · a research programme, not peer reviewed
+**Version 0.6.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 30: 26 reported, 3 computed, 1 withdrawn |
-| Questions | 4 open or proposed, of 8 |
-| Decisions | 8 in force, 0 superseded |
-| Iterations | 5: 5 closed |
+| Claims | 32: 26 reported, 5 computed, 1 withdrawn |
+| Questions | 5 open or proposed, of 9 |
+| Decisions | 10 in force, 0 superseded |
+| Iterations | 6: 6 closed |
 | Sources | 30: 1 fulltext, 22 abstract, 4 extract, 3 secondary |
-| Open tasks | 4, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 5 against, 0 for, 1 neutral |
+| Open tasks | 5, of which 1 wait for a decision or for someone outside |
+| Changes, by the way each cut | 6 against, 0 for, 1 neutral |
 
 ## What has been overturned
 
@@ -51,6 +51,8 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0028](../claims/C-0028.md) · computation, computed · With house likelihoods, sensitivities, false-positive rates, rates of inconclusive outcome and costs (analysis/voi.py, data/study-ranking.csv), four of ten proposed studies are about nature. The other six cannot meet claim A of the frame: two are simulations,…
 - [C-0029](../claims/C-0029.md) · computation, computed · On a schematic atmospheric curve, with laser-ablation spots of 100 µm, an assumed precision of 0.015 F¹⁴C per spot and a free reservoir offset (analysis/bomb_profiles.py, data/bomb-profiles.csv): - flat profiles cannot be told from one another, whatever their…
 - [C-0030](../claims/C-0030.md) · computation, computed · Placed on the ladder of criteria (analysis/middle.py, data/middle.csv), the lab's cases hold no case at rungs 1 to 3 in nature without life. With the mappings used, no case could have entered that cell as measured and not met, so the count is uninformative ab…
+- [C-0031](../claims/C-0031.md) · computation, computed · The census (Q-0009; D-0009 as amended by D-0010) holds 131 classes of carbon-based structure. Of these, 97 are structures in nature: the rest are dispersed molecules, laboratory references or duplicates. Among the 97: - **six measured at the structure itself:…
+- [C-0032](../claims/C-0032.md) · computation, computed · Under D-0010 a class passes the gate for persons of interest only when three things hold together: - it is a structure; - a search for life with a quoted limit failed; - its own carbon could be older than its local source pool. Two classes pass: - **organics…
 
 ## Open questions
 
@@ -60,6 +62,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
 | [Q-0006](../questions/Q-0006.md) | Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | proposed | data | A measurement on structures of the same bulk composition with different, mapped arrangements of labelled old and new material (¹³C or ¹⁵N by nanoSIMS, ⁵⁷Fe, or ¹⁴C by laser-ablation AMS at about 100 µm), with form or fu… |
+| [Q-0009](../questions/Q-0009.md) | Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next? | open | data | A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is rec… |
 
 ## Iterations under way
 
@@ -71,6 +74,6 @@ None.
 
 ## Latest released changes
 
-**0.5.0 (2026-12-05)**
+**0.6.0 (2026-12-05)**
 
-- [against] I-0005: seven draft protocols for the hidden arrangement and for flows of organization are written. Only two studies inform models of nature at an acceptable cost: a laser-ablation radiocarbon map through a structure without life, and drive against organization across life-free settings. The other studies test methods, because their material is made in the laboratory or by life. No setting yet meets the frame's own domain rule. Overturned: the first frame's ladder (open to use as an escape hatch), its three overlapping models (replaced by four), its count of the middle (uninformative by construction), its first ranking (method studies ranked as nature studies), the first profile computation (biased, blind to a reservoir offset) and the first fresh-precipitate null. The frame (docs/FRAME.md) stays a proposal for the author.
+- [against] I-0006: a census of carbon-based structures replaces the list of suspects named by sibling repositories. Of 97 classes in nature, the radiocarbon of the structure itself is measured in six. An offset from the structure's own source pool is read in three. Two classes pass the gate for persons of interest (deep hot subseafloor sediments; serpentinite-hosted organics), and neither is measured. Overturned: the first census's 17 "measured" classes (6 hold), 60 carbon codes without a read result, "no life detected" used for combustion products, and the prediction that old carbon appears only in archives, deep fluids and space. Added: the census (`data/census.csv`), its rules (D-0009, D-0010) and its ranking in two tracks.

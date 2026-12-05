@@ -15,17 +15,17 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.5.0**, released 2026-12-05.
+**Version 0.6.0**, released 2026-12-05.
 
 ## What is happening now
 
-- Last closed iteration: [I-0005](iterations/I-0005.md) Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?
-  - Question: [Q-0006](questions/Q-0006.md) Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?
-  - Decision: No change to the formulation: the frame stays a proposal for the author (Q-0001).
+- Last closed iteration: [I-0006](iterations/I-0006.md) Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?
+  - Question: [Q-0009](questions/Q-0009.md) Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?
+  - Decision: - **Suspects.** The suspects of this repository are now the census classes, as D-0009 provides.
   - Direction of its changes: against
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.6`
+  - To be worked on the branch `version/0.7`
 
 ## What has been overturned
 
@@ -33,7 +33,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-29 claims stand: 26 reported, 3 computed.
+31 claims stand: 26 reported, 5 computed.
 
 No claim is derived yet.
 
@@ -66,23 +66,27 @@ No claim is derived yet.
 - [C-0028](claims/C-0028.md) · computation, computed · With house likelihoods, sensitivities, false-positive rates, rates of inconclusive outcome and costs (analysis/voi.py, data/study-ranking.csv), four of ten proposed studies are about nature.
 - [C-0029](claims/C-0029.md) · computation, computed · On a schematic atmospheric curve, with laser-ablation spots of 100 µm, an assumed precision of 0.015 F¹⁴C per spot and a free reservoir offset (analysis/bomb_profiles.py, data/bomb-profiles.csv): - flat profiles cannot be told from one ano…
 - [C-0030](claims/C-0030.md) · computation, computed · Placed on the ladder of criteria (analysis/middle.py, data/middle.csv), the lab's cases hold no case at rungs 1 to 3 in nature without life.
+- [C-0031](claims/C-0031.md) · computation, computed · The census (Q-0009; D-0009 as amended by D-0010) holds 131 classes of carbon-based structure.
+- [C-0032](claims/C-0032.md) · computation, computed · Under D-0010 a class passes the gate for persons of interest only when three things hold together: - it is a structure; - a search for life with a quoted limit failed; - its own carbon could be older than its local source pool.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration<br>T-0005 Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged<br>T-0006 Write the protocol and the model for multiplicative dead carbon in radiocarbon profiles (a·model + b) and for decay inside the structure |
+| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>Q-0009 Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration<br>T-0005 Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged<br>T-0006 Write the protocol and the model for multiplicative dead carbon in radiocarbon profiles (a·model + b) and for decay inside the structure<br>T-0007 Repeat the census's searches for absences in full text (Scopus or Google Scholar), class by class, with every query logged |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.6.0 | 2026-12-05 | [I-0006](iterations/I-0006.md) | Q-0009 Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next? | - **Suspects.** The suspects of this repository are now the census classes, as D-0009 provides. | no | against | [v0.6.0](https://github.com/clickbytes/half-life-3/tree/v0.6.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.6.0) |
 | 0.5.0 | 2026-12-05 | [I-0005](iterations/I-0005.md) | Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | No change to the formulation: the frame stays a proposal for the author (Q-0001). | no | against | [v0.5.0](https://github.com/clickbytes/half-life-3/tree/v0.5.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.5.0) |
 | 0.4.0 | 2026-12-05 | [I-0004](iterations/I-0004.md) | Q-0008 Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? | No new rule. | no | against | [v0.4.0](https://github.com/clickbytes/half-life-3/tree/v0.4.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.4.0) |
 | 0.3.0 | 2026-12-05 | [I-0003](iterations/I-0003.md) | Q-0007 Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply? | Claims C-0017 to C-0022 recorded; sources S-0008 to S-0020; decision D-0008 (fresh-structure null; rungs not nested). | no | against | [v0.3.0](https://github.com/clickbytes/half-life-3/tree/v0.3.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.3.0) |
 | 0.2.0 | 2026-12-05 | [I-0002](iterations/I-0002.md) | Q-0003 Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? | Records updated: C-0006, C-0013, C-0014. | no | against | [v0.2.0](https://github.com/clickbytes/half-life-3/tree/v0.2.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.2.0) |
-| 0.1.0 | 2026-12-05 | [I-0001](iterations/I-0001.md) | Q-0005 Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? | Records C-0001 to C-0015 (C-0012 withdrawn), sources S-0001 to S-0005, decisions D-0002 to D-0004. | no | against | [v0.1.0](https://github.com/clickbytes/half-life-3/tree/v0.1.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.1.0) |
+
+The 5 newest of 6. All of them: [VERSIONS.md](VERSIONS.md).
 
 ## What to read
 
