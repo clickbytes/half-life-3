@@ -114,3 +114,31 @@ Fixed 5 December 2026, before `analysis/middle.py` is run. It places every case 
 - Rung 4 is populated only by known organisms.
 
 **What would refute it.** A case at rungs 1 to 3 without life in nature that is recorded as measured and not met would make the middle measured-empty there. A case met against the null would make it populated.
+
+## Result of the count (5 December 2026)
+
+`analysis/middle.py` writes the table to `data/middle.csv`. It reads a snapshot of the sibling records at the commits it names (`data/inputs/lab-cases.csv`). One hundred cases from the siblings, plus this repository's 18 suspects and 28 exchange cases, are placed on the ladder.
+
+- **Rungs 1 to 3 in nature without life: no case at all.** None is met and none is measured and not met. The middle in nature is not shown empty; it is not even entered as a case. The prediction held, in a stronger form than written: the middle is unrecorded, not only unmeasured.
+- **Rung 1 without life is laboratory only:**
+  - 24 cases;
+  - 4 met only as accounting, with none against the fresh-structure null;
+  - 11 measured and not met;
+  - 8 unmeasured;
+  - 1 met by the record's own criterion.
+- **Rung 3 without life is laboratory only.** It holds 8 copying steps of fate-of-carbon, which is template copying, not a difference passing to separated descendants. The mapping is this script's.
+- **Rung 0 without life is populated:**
+  - 4 in nature;
+  - 17 in the laboratory;
+  - 5 in space.
+
+  The prediction held.
+- **Rung 4 holds living things only:**
+  - 15 established organisms;
+  - 2 fossils of uncertain affinity (Prototaxites; rangeomorphs).
+
+  The prediction held.
+- **The "+" column** (an origin without life, from this repository's suspects) has 16 cases in nature: 4 measured and undecided, 12 unmeasured.
+- **25 sibling cases** are not placed (`?`): their records have no stage yet.
+
+**What this means for the frame.** Stocks cannot decide here, because the place where a continuous process would show is not searched. The first studies are therefore searches with stated sensitivity, not counts.
