@@ -17,6 +17,7 @@ One table row per calculation, with these columns: the claim, the script, its in
 
 | Claim | Script | Inputs | Command | Verifies |
 | --- | --- | --- | --- | --- |
+| C-0017 to C-0022 (Q-0007) | `analysis/exchange_table.py` | `data/exchange-cases.csv` | `python analysis/exchange_table.py --check` | the saved `data/exchange.csv` matches the curated cases and the excess rule |
 | every claim with a `suspect` field (D-0002) | `analysis/suspects.py` | `claims/` | `python analysis/suspects.py --check` | the saved `data/suspects.csv` matches the claims |
 
 

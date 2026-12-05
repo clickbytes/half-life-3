@@ -8,11 +8,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 16: 15 reported, 1 withdrawn |
+| Claims | 22: 21 reported, 1 withdrawn |
 | Questions | 6 open or proposed, of 8 |
 | Decisions | 7 in force, 0 superseded |
 | Iterations | 3: 1 running, 2 closed |
-| Sources | 7: 1 fulltext, 4 abstract, 2 extract |
+| Sources | 14: 1 fulltext, 11 abstract, 2 extract |
 | Open tasks | 2, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 2 against, 0 for, 1 neutral |
 
@@ -37,6 +37,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0014](../claims/C-0014.md) · observation, reported · Lang et al. (2018, Table 1) measured formate F¹⁴C in Lost City vent fluids collected in 2003 by DSV Alvin: Marker 2, 0.09 ± 0.09 (one standard deviation; two-sigma upper bound about 0.27); Markers B and 3, 0.14 to 0.56; Marker C, too little formate. They read…
 - [C-0015](../claims/C-0015.md) · observation, reported · No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found.
 - [C-0016](../claims/C-0016.md) · observation, reported · Lang et al. (2018, Table 1) report the radiocarbon of chimney total organic carbon at Lost City as F¹⁴C 0.480 to 0.888. They report lipids from the Marker 7 chimney (sampled 2005) as F¹⁴C 0.13 ± 0.02 (C16:0 fatty acid), 0.68 ± 0.03 (C16:1 and C18:1 fatty acid…
+- [C-0017](../claims/C-0017.md) · observation, reported · X01–X06 in data/exchange.csv: for the ferrihydrite–polygalacturonic acid solids of fate-of-carbon's iron-exchange claim (ThomasArrigo et al. 2018 tables), the ferrihydrite kept exceeds the most the remaining old iron can account for by 21.6 and 26.3 points at…
+- [C-0018](../claims/C-0018.md) · observation, reported · X07–X09: for the natural floc 5S of fate-of-carbon's second iron claim, the ferrihydrite found is 34.0, 29.2 and 10.1 points below the most the old iron can account for at 0.5, 1.0 and 5.0 mmol/L, although up to a third of its iron is new.
+- [C-0019](../claims/C-0019.md) · observation, reported · X10–X14: goethite (about 90 % and near-complete exchange, form reported unchanged in words), magnetite (54 to 71 %), hematite (about 5 and 25 %) and carbonates (⁴³Ca) give no percentage of form or function after exchange in what was read.
+- [C-0020](../claims/C-0020.md) · observation, reported · X15–X16: for the Fe–Ni catalyst of Chung et al. 2020 (recurrent-abiogenesis FM-007) activity is kept with iron supply while 72.39 % of the final iron is new, but activity per old atom is unknown; the cobalt-phosphate film gives no exchanged fraction.
+- [C-0021](../claims/C-0021.md) · observation, reported · X17 and the search: the only organic non-living case is the adsorbed polystyrene layer of origins-of-organization (protonated replaced by deuterated chains), which gives amounts in plotted log units and no form or function. Searches for hydrogels, microgels a…
+- [C-0022](../claims/C-0022.md) · observation, reported · X18–X19: the Achilles tendon core is essentially not renewed after growth (bomb ¹⁴C); long-lived brain proteins are known qualitatively. Neither gives F against B_old; adipose tissue (Spalding et al. 2008) keeps cell number while cells are replaced.
 
 ## Open questions
 

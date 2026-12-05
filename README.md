@@ -34,7 +34,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-15 claims stand: 15 reported.
+21 claims stand: 21 reported.
 
 No claim is derived yet.
 
@@ -53,6 +53,12 @@ No claim is derived yet.
 - [C-0014](claims/C-0014.md) · observation, reported · Lang et al.
 - [C-0015](claims/C-0015.md) · observation, reported · No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found.
 - [C-0016](claims/C-0016.md) · observation, reported · Lang et al.
+- [C-0017](claims/C-0017.md) · observation, reported · X01–X06 in data/exchange.csv: for the ferrihydrite–polygalacturonic acid solids of fate-of-carbon's iron-exchange claim (ThomasArrigo et al.
+- [C-0018](claims/C-0018.md) · observation, reported · X07–X09: for the natural floc 5S of fate-of-carbon's second iron claim, the ferrihydrite found is 34.0, 29.2 and 10.1 points below the most the old iron can account for at 0.5, 1.0 and 5.0 mmol/L, although up to a third of its iron is new.
+- [C-0019](claims/C-0019.md) · observation, reported · X10–X14: goethite (about 90 % and near-complete exchange, form reported unchanged in words), magnetite (54 to 71 %), hematite (about 5 and 25 %) and carbonates (⁴³Ca) give no percentage of form or function after exchange in what was read.
+- [C-0020](claims/C-0020.md) · observation, reported · X15–X16: for the Fe–Ni catalyst of Chung et al.
+- [C-0021](claims/C-0021.md) · observation, reported · X17 and the search: the only organic non-living case is the adsorbed polystyrene layer of origins-of-organization (protonated replaced by deuterated chains), which gives amounts in plotted log units and no form or function.
+- [C-0022](claims/C-0022.md) · observation, reported · X18–X19: the Achilles tendon core is essentially not renewed after growth (bomb ¹⁴C); long-lived brain proteins are known qualitatively.
 
 ## What is open, and who has to move it
 

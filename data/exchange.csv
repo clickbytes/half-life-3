@@ -1,0 +1,20 @@
+case,element,class,system,new_pct,F_pct,B_old_pct,excess_points,verdict,source,reading_level
+X01,Fe,mineral template,"ferrihydrite-polygalacturonic acid Fh-PGA_1.2, 5.0 mmol/L Fe(II), 840 h",36.7,84.85,63.3,21.6,beyond the old material,fate-of-carbon C-0010 (ThomasArrigo et al. 2018 tables),fate-of-carbon record from source tables
+X02,Fe,mineral template,"ferrihydrite-polygalacturonic acid Fh-PGA_2.5, 5.0 mmol/L Fe(II), 840 h",32.6,93.68,67.4,26.3,beyond the old material,fate-of-carbon C-0010 (ThomasArrigo et al. 2018 tables),fate-of-carbon record from source tables
+X03,Fe,mineral template,"Fh-PGA_1.2, 1.0 mmol/L Fe(II), 840 h",9.9,,,4.4,beyond the old material,fate-of-carbon C-0010,fate-of-carbon record from source tables
+X04,Fe,mineral template,"Fh-PGA_2.5, 1.0 mmol/L Fe(II), 840 h",8.8,,,7.6,beyond the old material,fate-of-carbon C-0010,fate-of-carbon record from source tables
+X05,Fe,mineral template,"Fh-PGA_1.2, 0.5 mmol/L Fe(II), 840 h (within half a point)",4.9,,,0.5,within the old material,fate-of-carbon C-0010,fate-of-carbon record from source tables
+X06,Fe,mineral template,"Fh-PGA_2.5, 0.5 mmol/L Fe(II), 840 h (within half a point)",4.9,,,0.5,within the old material,fate-of-carbon C-0010,fate-of-carbon record from source tables
+X07,Fe,natural mineral-organic floc,"peatland floc 5S, 0.5 mmol/L Fe(II), 840 h",5.7,,,-34.0,within the old material,fate-of-carbon C-0012,fate-of-carbon record from source tables
+X08,Fe,natural mineral-organic floc,"peatland floc 5S, 1.0 mmol/L Fe(II), 840 h",10.9,,,-29.2,within the old material,fate-of-carbon C-0012,fate-of-carbon record from source tables
+X09,Fe,natural mineral-organic floc,"peatland floc 5S, 5.0 mmol/L Fe(II), 840 h",32.1,,,-10.1,within the old material,fate-of-carbon C-0012,fate-of-carbon record from source tables
+X10,Fe,mineral template,"goethite, aqueous 57Fe(II), pH 7.5",about 90,,,,"not computable: abstract only: phase, size, crystallinity and reactivity reported unchanged, no percentage of form",Handler et al. 2014 doi:10.1021/es503084u; fate-of-carbon C-0038,abstract
+X11,Fe,mineral template,"goethite, 57Fe(II), 30 days",near complete (unverified),,,,"not computable: abstract only: no change in phase, size or shape; exchanged percentage unverified",Handler et al. 2009 doi:10.1021/es802402m,abstract
+X12,Fe,mineral template,"magnetite, 57Fe(II)",54 to 71,,,,not computable: no form or function after exchange in the abstract,Gorski et al. 2012 doi:10.1021/es204649a,abstract
+X13,Fe,mineral template,"hematite 80 nm and 50 nm, 30 days",about 5 and about 25,,,,not computable: no form or function after exchange in the abstract,Frierdich et al. 2015 doi:10.1021/acs.est.5b01276,abstract
+X14,Ca,mineral template,"calcite and aragonite, 43Ca spike, to 3745 h",,,,,not computable: no exchanged fraction or form after exchange available,Harrison et al. 2023 doi:10.1016/j.epsl.2022.117985,secondary
+X15,Fe,catalyst film,"Fe-Ni electrode catalyst, 60 min with Fe supply (Chung et al. 2020)",72.39 of the final iron,,,,"not computable: activity per old atom unknown: old atoms may be the active sites, so a residual old core cannot be excluded (recurrent-abiogenesis FM-007)",recurrent-abiogenesis FM-007,reanalysis of the source workbook
+X16,Co and P,catalyst film,"cobalt-phosphate catalyst, 57Co and 32P",,,,,not computable: no exchanged fraction found; film-level self-healing only,Lutterman et al. 2009 doi:10.1021/ja900023k; recurrent-abiogenesis Q-032,abstract
+X17,H/D,organic non-living,"adsorbed polystyrene layer, PS-h replaced by PS-d",,,,,not computable: amounts in plotted log units; no form or function measured,origins-of-organization C-0005 and C-0011 (Frantz and Granick),extract
+X18,C (bomb 14C),living tissue,Achilles tendon core and lens nucleus,about 0 (no renewal),,,,not computable: no exchange to measure: form persists because material is not replaced; function not measured,Heinemeier et al. 2013 doi:10.1096/fj.12-225599,abstract
+X19,N (15N),living tissue,long-lived proteins of rat brain,,,,,not computable: qualitative only,Savas et al. 2012; Toyama et al. 2013,abstract
