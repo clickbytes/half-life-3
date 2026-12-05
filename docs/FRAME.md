@@ -103,3 +103,14 @@ The calculation lives in half-life-3 `analysis/voi.py`. That file is to be writt
 ## The honest limit
 
 No frame replaces measurement. This one uses what can already be measured, which is isotopes and clocks. It guards against the commonest error: "we see no intermediates, so there are none".
+
+## Prediction for the count of the middle (fixed before the count)
+
+Fixed 5 December 2026, before `analysis/middle.py` is run. It places every case the lab records on the ladder of criteria, by setting (without life, with life, not known) and by status (met, not met, unmeasured). Inputs are pinned by commit: recurrent-abiogenesis entities (stage, role), fate-of-carbon claims (step, shown), this repository's suspects and exchange table.
+
+**Prediction.**
+- Rungs 1 to 3 without life *in nature* hold no case that is met against the fresh-structure null, and no case recorded as measured and not met. In other words, the middle is unmeasured, not shown empty.
+- Rung 0 (compounds) without life is populated, mostly from laboratory and space.
+- Rung 4 is populated only by known organisms.
+
+**What would refute it.** A case at rungs 1 to 3 without life in nature that is recorded as measured and not met would make the middle measured-empty there. A case met against the null would make it populated.
