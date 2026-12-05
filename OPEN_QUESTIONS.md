@@ -34,6 +34,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is recorded as empty, with the queries run. The answer is the count of classes measured, measured only in bulk, and unmeasured, plus a ranked list of next measurements.
 
+## Q-0011 · For each census class, which component would a radiocarbon measurement read, how much carbon does one unit hold, and can that component be taken apart from its host?
+
+**Status:** proposed · **Needs:** data · [record](questions/Q-0011.md)
+
+**What would close it.** `data/components.csv` with one row per component and class, holding: - the component; - a PubChem CID where it is a defined compound; - its role; - whether its carbon is the unit's; - µg C per unit, with a source or blank; - separability, with its source and reading level. A count of how many of the 97 natural structures have a separable component with a sourced carbon mass decides it at the depth read.
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? · answered by D-0006
