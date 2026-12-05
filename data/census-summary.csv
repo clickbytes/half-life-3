@@ -1,0 +1,30 @@
+# census of carbon-based structures; 116 classes (rows 'none known' excluded)
+field,value,count,share
+c14_status,unmeasured,56,0.48
+c14_status,bulk-only,28,0.24
+c14_status,measured,17,0.15
+c14_status,not-applicable,15,0.13
+carbon_code,unmeasured,60,0.52
+carbon_code,mixed,27,0.23
+carbon_code,not-applicable,10,0.09
+carbon_code,dead,9,0.08
+carbon_code,old,8,0.07
+carbon_code,bomb,1,0.01
+carbon_code,modern,1,0.01
+group,"deep subsurface, hydrothermal and geological archives",24,0.21
+group,ocean,24,0.21
+group,atmosphere-ice,23,0.20
+group,freshwater,23,0.20
+group,space material and laboratory references,22,0.19
+organization,aggregate-particle,39,0.34
+organization,mineral-bound,22,0.19
+organization,dispersed-molecules,16,0.14
+organization,compartment,14,0.12
+organization,gel-network,14,0.12
+organization,film-layer,11,0.09
+relation_to_life,made-by-life,35,0.30
+relation_to_life,not-known,31,0.27
+relation_to_life,hosts-life,28,0.24
+relation_to_life,made-without-life,22,0.19
+persons_of_interest,"measured old or dead own carbon, no life detected",0,
+cheap_next,"unmeasured, bulk or compound-specific AMS, fewer than 10 samples",10,
