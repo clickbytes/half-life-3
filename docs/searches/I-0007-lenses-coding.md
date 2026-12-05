@@ -51,3 +51,36 @@ Methane clumped isotopes (Stolper 2014, Wang 2015, Labidi 2020); meteorite carbo
 - DS15 / distribution / Bray 1961 (10.1016/0016-7037(61)90069-2), counted=yes
 - DS05 / distribution / Ménez 2018 (10.1038/s41586-018-0684-z), counted=yes
 - SP03 / distribution / Sephton 2002 (10.1039/B103775G), counted=yes
+
+## Second pass (B → A)
+
+Date: 5 December 2026. Sources tried for each DOI, in order: Crossref `abstract` field (already empty for all 30 rows except the two Science/Nature Astronomy items below), Europe PMC REST (`query=DOI:<doi>&resultType=core`), OpenAlex abstract index, Semantic Scholar, the DOI landing page (doi.org), and, where an open-access copy is listed, that copy's abstract page. A row is upgraded only where the abstract text was read; the quote is in the row's notes. 30 B rows (24 distinct DOIs): 20 upgraded to A (one of them with a corrected result), 0 contradicted outright, 10 stay B.
+
+| DOI | Source tried | Outcome |
+|---|---|---|
+| 10.1016/j.jenvrad.2017.10.009 (Bihari 2018, FW23) | Crossref none; Europe PMC abstract | A. Row corrected: markers are 210Pbex, 137Cs and 241Am (not 239+240Pu) |
+| 10.1016/S0341-8162(78)80002-2 (Appleby 1978, FW23) | Crossref, Europe PMC (0 hits), OpenAlex, Semantic Scholar (abstract elided by publisher), doi.org | none obtainable; stays B |
+| 10.1038/nature12127 (Holland 2013, DS09) | Europe PMC | A ("minimum mean residence time ... about 1.5 billion years") |
+| 10.1038/nature18591 (Cheng 2016, FW15) | Europe PMC | A (640,000 yr U/Th-dated record) |
+| 10.1007/978-94-007-6304-3_164 (Welten 2015, SP05) | Crossref, Europe PMC (0), OpenAlex, Semantic Scholar (404), doi.org | none obtainable; stays B |
+| 10.1016/j.geomorph.2007.03.015 (Liu 2008, FW16) | Crossref, Europe PMC (0), OpenAlex, Semantic Scholar (elided), doi.org | none obtainable; stays B |
+| 10.1016/j.quageo.2007.07.001 (Penkman 2008, OC19) | Europe PMC | A (intra-crystalline fraction "approximates a closed system"); class mapping (opercula vs shell matrix) still the packet's |
+| 10.1016/0016-7037(94)90185-6 (Bada 1994, DS22) | Crossref, Europe PMC (0), OpenAlex, Semantic Scholar (elided), doi.org | none obtainable; stays B |
+| 10.1038/416522a (Sherwood Lollar 2002; DS09, DS20 x2) | Europe PMC | A for all three rows (DS20 distribution mirror stays counted=no) |
+| 10.1016/j.gca.2015.06.032 (Kele 2015, FW14) | Crossref, Europe PMC (0), Semantic Scholar (elided); abstract read in the open accepted manuscript (real.mtak.hu) | A (Delta47 temperature regression, 6-95 C) |
+| 10.1016/j.gca.2007.06.061 (McCarthy 2007; OC05, OC06) | Crossref, Europe PMC (0), OpenAlex, Semantic Scholar (elided), doi.org | none obtainable; both stay B |
+| 10.1016/j.gca.2008.08.026 (Ueno 2008, DS21) | same four | none obtainable; stays B (counted=no anyway) |
+| 10.1038/307252a0 (Yuen 1984; SP03 x2) | Europe PMC | A for both rows (distribution row stays counted=no) |
+| 10.1038/ncomms3947 (Vogel 2014, FW07) | Europe PMC | A |
+| 10.1021/es203745k (Remusat 2012, FW07) | Europe PMC | A, counted=no (method paper) |
+| 10.1104/pp.109.141499 (Clode 2009, FW18) | Europe PMC | A |
+| 10.1038/s43017-021-00162-y (Kleber 2021, FW08) | Europe PMC (0), OpenAlex none; abstract on doi.org landing page | A, counted=no (review) |
+| 10.1126/science.abn9033 (Naraoka 2023, SP11 chirality) | Crossref and Europe PMC abstract read | stays B: abstract gives no chirality or ee result, only "properties consistent with an abiotic origin" |
+| 10.1038/s41550-024-02472-9 (Glavin 2025, SP12 chirality) | Crossref and Europe PMC abstract | A, counted=yes: "All chiral non-protein amino acids were racemic or nearly so". No other counted SP12 row uses this result (pathway row is 15N enrichment; distribution row is an uncounted inventory), so counting it does not double-use a result. This applies the correction flagged in rule 5. |
+| 10.1016/j.chemgeo.2008.10.034 (Konn 2009; DS03, DS04) | Crossref, Europe PMC (0), OpenAlex, Semantic Scholar (elided); abstract read in the open publisher PDF (lirias.kuleuven.be) | A (compounds detected; delta13C "did not allow conclusive support or rejection of an abiogenic origin") |
+| 10.1023/A:1006592502746 (McCollom 1999, DS20) | Europe PMC | A, counted=no (laboratory reference) |
+| 10.1016/0016-7037(61)90069-2 (Bray 1961; DS20, DS15) | Crossref, Europe PMC (0), OpenAlex, Semantic Scholar (elided), doi.org | none obtainable; both stay B |
+| 10.1038/s41586-018-0684-z (Menez 2018, DS05) | Europe PMC | A |
+| 10.1039/B103775G (Sephton 2002, SP03) | Europe PMC | A (review of compound classes) |
+
+Effect on counts: classes with at least two counted lenses at level A rose from 2 (1 structure, 1 non-structure) to 6 (2 structure, 4 non-structure). The new ones are DS03, DS04, DS09 (non-structure) and SP12 (structure). A lens counts once per class even when two rows share a paper.
