@@ -8,21 +8,34 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 0: none |
-| Questions | 5 open or proposed, of 5 |
-| Decisions | 1 in force, 0 superseded |
-| Iterations | 0: none |
-| Sources | 0: none |
-| Open tasks | 3, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 0 against, 0 for, 1 neutral |
+| Claims | 15: 14 reported, 1 withdrawn |
+| Questions | 4 open or proposed, of 5 |
+| Decisions | 4 in force, 0 superseded |
+| Iterations | 1: 1 closed |
+| Sources | 5: 2 abstract, 2 extract, 1 not read |
+| Open tasks | 1, of which 1 wait for a decision or for someone outside |
+| Changes, by the way each cut | 1 against, 0 for, 1 neutral |
 
 ## What has been overturned
 
-Nothing yet.
+- [C-0012](../claims/C-0012.md) · withdrawn · S04 Bright structure in rewetted soil crust: the crust's organic carbon is measured, the structure is not
 
 ## What stands
 
-Nothing yet.
+- [C-0001](../claims/C-0001.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Marine microgels and gel particles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0002](../claims/C-0002.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Marine snow aggregates), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0003](../claims/C-0003.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Photogranule fragments), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0004](../claims/C-0004.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (BA3A borehole vesicles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0005](../claims/C-0005.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Nanobes), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0006](../claims/C-0006.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Lost City C2–C4 hydrocarbons), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0007](../claims/C-0007.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Lake particles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0008](../claims/C-0008.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Desulforudis audaxviator biomass), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0009](../claims/C-0009.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Obelisks and viroids), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0010](../claims/C-0010.md) · observation, reported · The suspect is a laboratory population whose carbon is the supplied reagents; a radiocarbon reading would date the reagents, not a natural process.
+- [C-0011](../claims/C-0011.md) · observation, reported · The suspect is a model in origins-of-organization; it has no carbon to measure.
+- [C-0013](../claims/C-0013.md) · observation, reported · Lang et al. (2018, Table 1) compile Lost City methane values from earlier work (their refs 13 and 21: Proskurowski et al. 2008; Kelley et al. 2005): F¹⁴C 0.002 to 0.006, δ¹³C −13.6 to −9.3 ‰, concentration 890 to 1,980 µmol/L. The authors describe it as "¹⁴C-…
+- [C-0014](../claims/C-0014.md) · observation, reported · Lang et al. (2018, Table 1) measured formate F¹⁴C in Lost City vent fluids collected in 2003 by DSV Alvin: Marker 2, 0.09 ± 0.09 (one standard deviation; two-sigma upper bound about 0.27); Markers B and 3, 0.14 to 0.56; Marker C, too little formate. They read…
+- [C-0015](../claims/C-0015.md) · observation, reported · No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found.
 
 ## Open questions
 
@@ -32,7 +45,6 @@ Nothing yet.
 | [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
 | [Q-0003](../questions/Q-0003.md) | Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? | proposed | data | Compound-specific radiocarbon and biomarker analysis of particulate or structured organic matter from a serpentinizing setting, with the limit of detection stated. Closed by such a structure being reported, or by a reco… |
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
-| [Q-0005](../questions/Q-0005.md) | Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? | proposed | data | One case file per suspect with source, sample, F¹⁴C or Δ¹⁴C, δ¹³C, biomarkers, verdict and limits, every unmeasured field written as no record, reviewed against its source. |
 
 ## Iterations under way
 
@@ -44,4 +56,7 @@ None.
 
 ## Latest released changes
 
-Nothing released yet.
+**0.1.0 (2026-12-05)**
+
+- [against] I-0001: of fourteen suspects, ten have no radiocarbon record of their own carbon, two are not applicable, and two Lost City compounds are measured but cannot be attributed. Overturned: the reading of dead radiocarbon as evidence of a non-living source at Lost City, because the dominant archaea there also carry ¹⁴C-free lipids (Lang et al. 2018); and the brief's premise that fate-of-carbon's C2–C4 claim rests on radiocarbon. The prediction failed for S08–S10 and held for the count of no records only through the eligibility rule fixed beforehand.
+- [neutral] The repository starts from the research boilerplate: records, one validator, generated views (D-0001). `main` is an index and each iteration is one branch `version/0.Y`; the README is compiled from the records and `VERSIONS.md` lists the released versions.

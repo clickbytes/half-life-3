@@ -10,8 +10,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 
 ## Work the project can do unaided
 
-- [T-0002](tasks/T-0002.md) · Read the radiocarbon sources into a reviewed facts file · needs data · raised in 0.1.0
-- [T-0003](tasks/T-0003.md) · Write one case file per suspect, with every unmeasured field as no record · needs data · raised in 0.1.0
+Nothing.
 
 ## Work that needs someone or something outside
 
@@ -23,4 +22,4 @@ Nothing.
 
 ## Closed
 
-None.
+2 done.
