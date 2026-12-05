@@ -15,11 +15,11 @@ This frame treats carbon-bearing matter on present-day Earth as moving between r
 
 It asks at what rate, and under which conditions, matter moves up and down these rungs outside known life.
 
-Four models compete, and each excludes the others:
+Four models compete, each excluding the others and together covering the domain:
 - **N0:** no flow.
 - **N1:** flows without a threshold.
 - **N2:** flows with a threshold.
-- **N3:** flows with a threshold and independent arrivals at rung 4.
+- **N3:** flows that reach rung 4 by independent arrivals, with or without a threshold.
 
 Each claim about nature has a refutation fixed in advance, with its observable, its null, its sensitivity and its decision rule. Two further claims are about method, not nature, and are kept off the ladder. Studies are ranked by the information they give about the models per person-month, with the robustness of the ranking stated.
 
@@ -44,7 +44,7 @@ To confirm, refute or direct research, the hypothesis should be held loosely. Wh
 | N0 | none | not applicable | no |
 | N1 | yes, to rungs 1–3 | no: rate rises smoothly with drive | no |
 | N2 | yes, to rungs 1–3 | yes: rate switches on past a drive | no |
-| N3 | yes | yes | yes, by independent arrivals |
+| N3 | yes | with or without | yes, by independent arrivals |
 
 A single origin of known life, with no flows today, is N0. The frame's claim about nature is that N0 is false. Its sharper claim is N2 or N3.
 
@@ -74,17 +74,17 @@ The [V] marks are kept as in the source notes. "Not checked here" means the refe
 
 ## Claims about nature, with their refutations
 
-Each claim is tested in parallel by named studies (study IDs from `data/study-ranking.csv`). None is held in reserve for when another falls.
+Each claim is tested in parallel by named studies (study IDs from `data/study-ranking.csv`; protocols in [protocols/](protocols/README.md)). None is held in reserve for when another falls.
 
 | Claim | Observable | Null | Sensitivity | Decision rule | Studies |
 |---|---|---|---|---|---|
-| **A. Flows exist** (N0 false): upward flow to rungs 1–3 in nature outside known life | label retained in structure above null, per unit time | fresh structure formed under the same conditions (D-0008); passive transfer | stated per study before it runs | flux above null at p < 0.01 in ≥ 1 life-free setting | P1, P3, P5, P6 |
-| **B. They have a threshold** (N2 or N3 over N1) | flux or stock against drive | linear model in drive | ≥ 2 decades of drive, ≥ 3 settings | breakpoint model beats linear by ΔAIC ≥ 10 | P6 (only study that separates N1 and N2) |
+| **A. Flows exist** (N0 false): upward flow to rungs 1–3 in nature outside known life | label retained in structure above null, per unit time | fresh structure formed under the same conditions (D-0008); passive transfer | stated per study before it runs | flux above null at p < 0.01/k for k settings tested, or replicated in a second setting | P6, P7, P8; P2 for lifetime |
+| **B. They have a threshold** (N2 over N1) | flux or stock against drive | the best smooth monotone model in drive (log-linear, power, saturating) | ≥ 2 decades of drive, ≥ 3 settings without detected life, each with a stated detection limit | breakpoint model beats the best smooth model by ΔAIC ≥ 10 | P6 (the only study that separates N1 and N2) |
 | **C. Independent arrivals at rung 4** (N3) | a lineage outside known life with the four lines of evidence (D-0005) | known life, descent or contamination | four lines at once in one setting | person of interest by D-0005, then the twin vector | P7, P8 |
 
-**Claim C cannot be refuted within this project.** Non-detections are recorded as upper bounds on its rate (the number of searched settings × sensitivity), with origins-of-organization's principle that refutation may take beyond a lifetime (its D-0005).
+**Claim C cannot be refuted within this project.** Non-detections are recorded as an exposure (the number of searched settings × the sensitivity of each search) and an upper bound on the rate: after no detection, 4.6 / exposure at 99%. This follows origins-of-organization's principle that refutation may take beyond a lifetime (its D-0005).
 
-**Lab results do not meet claims A to C.** Laboratory template copying already reaches rung 3 without life (fate-of-carbon's copying step, e.g. its C-0059). The claims are about nature. A study meets claim A only on material taken from nature outside known life. Run on laboratory material (P3, P5) or on material made by life (P1, microgels), it tests the rung, the null and the method; it informs claim A only when repeated on such material.
+**Lab results do not meet claims A to C.** Laboratory template copying is molecular copying without life (fate-of-carbon's copying step, e.g. its C-0059); it does not pass a difference to separated descendants, and the claims are about nature in any case. A study meets claim A only on material taken from nature outside known life. Run on laboratory material (P3, P5) or on material made by life (P1, microgels), it tests the rung, the null and the method; it informs claim A only when repeated on such material.
 
 **The rule for loosening.** A claim is given up only when its own decision rule is met, and the giving up is recorded in a decision as a change that cuts against. It is never replaced by a weaker claim to keep the frame standing. If claim A falls, the frame's claim about nature is refuted. What then remains are the method claims below, which never stood in for it.
 
@@ -109,7 +109,13 @@ They hold under every model, so they say nothing about nature. They decide only 
   It reports how often each study ranks in the top three of 4,284 cases, and which studies are on the Pareto front of bits against cost.
 - **Simulations are ranked apart.** A simulation's result follows from its assumptions, not from which world is true. It informs method and feeds named nature studies: the threshold simulation feeds P6, and twin-vector recovery feeds P2 and P3.
 
-**What the ranking says at present.** The Pareto front is P5 (fresh-precipitate null, 2 person-months), P3 (same composition, different history), P1 (¹³C nanoSIMS on microgels) and P6 (drive against organization). In the sweep the most robust are P3 (top three in 81% of cases), P5 (69%), P1 (65%) and P6 (62%). Only P6 informs the threshold question, and only P7 and P8 inform independent arrivals, both weakly. The laser-ablation ¹⁴C map (P2), expected to lead, is not on the front: its readout is shared by N1, N2 and N3.
+**What the ranking says at present** (after a second review, 5 December 2026). A study on laboratory material or on material made by life cannot meet claim A, so its outcome is not more likely under one model than another. Such studies are listed as method studies, with the nature studies they feed:
+- P1, ¹³C nanoSIMS on microgels;
+- P3, same composition, different history;
+- P4, bomb-pulse turnover from archives;
+- P5, the fresh-precipitate null.
+
+Four studies remain about nature. The Pareto front is P2 (the laser-ablation radiocarbon map through a structure without life, 9 person-months) and P6 (drive against organization across life-free settings, 30 person-months). P6 is in the top two of every sweep case, and P2 of 90%. Only P6 informs the threshold question (claim B). Only the four-line searches P7 and P8 inform independent arrivals (claim C), weakly. The first version of this file ranked the method studies first; that was a category error, found by the review.
 
 ## What changes in practice
 
@@ -149,5 +155,5 @@ What the count does show:
 
   fate-of-carbon C-0010 is the same experiment as exchange cases F16 and F18, so it is counted once.
 - **Rung 3 without life is laboratory template copying**: 8 cases from fate-of-carbon, counted at rung 3 as its nearest rung. Template copying does not pass a difference to separated descendants.
-- **The "+" column has only one setting without life: S15**, the Dallol sterile ponds, provisionally and unmeasured. Eleven suspects sit in settings with life and four in settings not known.
+- **The "+" column has no setting without life.** S15, the Dallol sterile ponds, has no stated detection limit (I-0004), so by this frame's domain rule it is "not known". Eleven suspect cases sit in settings with life. Five are "not known": S06, S07, S15, and the two S17 cases.
 - 12 records are not placed, each counted by reason in the file. 25 sibling cases have no stage yet.

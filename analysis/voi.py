@@ -1,10 +1,11 @@
 """Rank proposed studies by expected information about competing models, per person-month.
 
-Domain: carbon-bearing structures on present-day Earth. Four mutually exclusive, covering models:
+Domain: carbon-bearing structures on present-day Earth. Four mutually exclusive models that
+together cover the domain:
   N0  no upward flow of organization above rung 0 outside known life
-  N1  flows to rungs 1-3 without life, no threshold
+  N1  flows to rungs 1-3 without life, no threshold, never reaching rung 4
   N2  flows with a threshold, never reaching rung 4
-  N3  as N2, plus independent arrivals at rung 4
+  N3  flows that reach rung 4 by independent arrivals, with or without a threshold
 
 ALL NUMBERS BELOW (prior, p_effect, sensitivity, false-positive rate, inconclusive
 probability q, costs) ARE HOUSE NUMBERS, set on 5 December 2026 as rough judgements,
@@ -14,8 +15,12 @@ Each nature study has three outcomes: positive, negative, inconclusive.
   P(inconclusive | N) = q                       (study-specific, the same under every model)
   P(positive | N)     = (1-q) * [p_eff*sens + (1-p_eff)*fpr]
   P(negative | N)     = (1-q) - P(positive | N)
-Method studies (simulations) get no nature likelihoods: a simulation's result follows
-from its assumptions, not from which world is true. They are listed with what they feed.
+Method studies get no nature likelihoods and no bits. A simulation's result follows from its
+assumptions, not from which world is true. A study on laboratory material or on material made
+by life (P1, P3, P4, P5) cannot meet claim A of docs/FRAME.md, so its outcome is not more
+likely under one model than another: it tests a method, a rung or a null. Each is listed with
+the nature studies it feeds. Repeated on natural material from a setting without detected life,
+it would become a nature study and be ranked here.
 
     python analysis/voi.py           write data/study-ranking.csv
     python analysis/voi.py --check   fail if the saved table differs
@@ -35,12 +40,7 @@ STEP = 0.1
 
 # (id, name, p_effect under N0..N3, sens, fpr, q, cost in person-months, note)
 STUDIES = [
-    ("P1", "13C nanoSIMS microgels with fresh-gel null", (0.05, 0.4, 0.4, 0.45), 0.7, 0.15, 0.2, 6,
-     "microgels are made by life, so fpr is high: an effect may be life-mediated"),
     ("P2", "LA-AMS 14C map through a structure without life", (0.05, 0.35, 0.35, 0.4), 0.6, 0.1, 0.3, 9, ""),
-    ("P3", "same composition, different history", (0.3, 0.6, 0.6, 0.6), 0.8, 0.1, 0.15, 4, ""),
-    ("P4", "bomb-pulse turnover of a non-living fraction from archives", (0.2, 0.4, 0.4, 0.45), 0.7, 0.1, 0.2, 4, ""),
-    ("P5", "fresh-precipitate null for carbon-rich iron coprecipitates", (0.25, 0.5, 0.5, 0.5), 0.8, 0.1, 0.1, 2, ""),
     ("P6", "drive against organization across life-free settings", (0.02, 0.3, 0.6, 0.65), 0.6, 0.05, 0.3, 30,
      "the only study whose threshold readout separates N1 from N2"),
     ("P7", "Dallol four-line search", (0.01, 0.05, 0.1, 0.3), 0.5, 0.05, 0.4, 24, ""),
@@ -48,6 +48,10 @@ STUDIES = [
 ]
 # (id, name, cost in person-months, feeds)
 METHODS = [
+    ("P1", "13C nanoSIMS pulse-chase on microgels with a fresh-gel null (material made by life)", 6, "P6, P7, P8 (label chase above a null)"),
+    ("P3", "same composition, different history (laboratory material; method claim M-a)", 4, "P2, P6"),
+    ("P4", "bomb-pulse turnover of a fraction from archives (rarely life-free; method claim M-b)", 4, "P2"),
+    ("P5", "fresh-precipitate null for carbon-rich iron coprecipitates (laboratory solids)", 2, "P6, P7, P8 (rung 1 against the null)"),
     ("P9", "simulation of a threshold of persistence above the null", 2, "P6"),
     ("P10", "simulation of twin-vector recovery", 1, "P2, P3"),
 ]
@@ -141,12 +145,12 @@ def render():
     w = csv.writer(buf, lineterminator="\n")
     for line in [
         "HOUSE NUMBERS set 5 December 2026 for the author to change; edit analysis/voi.py. Domain: carbon-bearing structures on present-day Earth.",
-        "Models: N0 no upward flow above rung 0 outside known life; N1 flows to rungs 1-3 without life, no threshold; N2 flows with a threshold, never reaching rung 4; N3 as N2 plus independent arrivals at rung 4. House prior (0.55, 0.25, 0.15, 0.05).",
+        "Models: N0 no upward flow above rung 0 outside known life; N1 flows to rungs 1-3 without life, no threshold; N2 flows with a threshold, never reaching rung 4; N3 flows that reach rung 4 by independent arrivals, with or without a threshold. House prior (0.55, 0.25, 0.15, 0.05).",
         "Outcomes: positive, negative, inconclusive. P(inc|N)=q; P(pos|N)=(1-q)*(p_eff*sens+(1-p_eff)*fpr); P(neg|N)=(1-q)-P(pos|N).",
         "bits = mutual information between model (4 states) and outcome (3 states) at the house prior. bits_N1_N2 and bits_N2_N3 use only those two models with the prior renormalised (threshold question; independent-arrival question).",
         "pareto = yes if no other nature study has bits >= and cost <= with at least one strict (bits at house prior, cost in person-months).",
-        "Robustness: %d priors on the 4-simplex grid, step %.1f, interior points only with every component >= 0.1; cost exponent a in {0, 0.5, 1} (score = bits/cost^a); %d likelihood variants (baseline plus each study's four p_effect multiplied or divided by 2, clipped to [0.01, 0.99], one study at a time); %d cases in all. top3_share = share of cases in which the study ranks in the top 3 of the 8 nature studies (ties by id)." % (npri, STEP, nvar, cases),
-        "Rows sorted by bits per person-month (a=1). Method studies (P9, P10) are ranked separately: a simulation's result follows from its assumptions, not from which world is true, so no nature likelihoods and no bits.",
+        "Robustness: %d priors on the 4-simplex grid, step %.1f, interior points only with every component >= 0.1; cost exponent a in {0, 0.5, 1} (score = bits/cost^a); %d likelihood variants (baseline plus each study's four p_effect multiplied or divided by 2, clipped to [0.01, 0.99], one study at a time); %d cases in all. top3_share = share of cases in which the study ranks in the top 3 of the nature studies (ties by id)." % (npri, STEP, nvar, cases),
+        "Rows sorted by bits per person-month (a=1). Method studies (P1, P3, P4, P5 on laboratory material or material made by life; P9, P10 simulations) are listed apart, with no nature likelihoods and no bits: their outcome is not more likely under one model than another. Repeated on natural material from a setting without detected life, P1, P3, P4 or P5 would be ranked as a nature study.",
     ]:
         w.writerow(["# " + line])
     w.writerow(["id", "kind", "study", "p_effect_N0", "p_effect_N1", "p_effect_N2", "p_effect_N3", "sens", "fpr", "q",

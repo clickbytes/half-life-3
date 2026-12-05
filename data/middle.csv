@@ -12,9 +12,8 @@ rung,setting,met by the record's own criterion,met as accounting only,"measured,
 3,not known,0,0,0,1,0,1
 4,with life,15,0,0,0,0,15
 4,not known,0,0,0,2,0,2
-+,nature without life,0,0,0,0,1,1
 +,with life,0,0,0,3,8,11
-+,not known,0,0,0,0,4,4
++,not known,0,0,0,0,5,5
 ?,with life,0,0,0,0,3,3
 ?,not known,0,0,0,0,22,22
 

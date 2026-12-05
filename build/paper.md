@@ -60,7 +60,7 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0025](../claims/C-0025.md) | S17 Kidd Creek: small organics reported as abiotic, in fluids with a noble-gas residence time of at least 1.5 billion years; no radiocarbon | observation | reported | unknown | not compared |
 | [C-0026](../claims/C-0026.md) | S17 Radiolytic organic synthesis in uranium-rich rock: no measurement found | observation | reported | unknown | not compared |
 | [C-0027](../claims/C-0027.md) | Halite fluid inclusions about 830 million years old preserve putative cells and organic matter from a time when life existed | observation | reported | unknown | not compared |
-| [C-0028](../claims/C-0028.md) | Among eight proposed studies of nature, only drive against organization across life-free settings informs whether flows have a threshold; the laser-ablation radiocarbon map is not on the front | computation | computed | unknown | not compared |
+| [C-0028](../claims/C-0028.md) | Of the proposed studies, only two inform models of nature at an acceptable cost; the rest test methods, because their material is made in the laboratory or by life | computation | computed | unknown | not compared |
 | [C-0029](../claims/C-0029.md) | A radiocarbon profile across a structure tells layered growth from replacement only for structures about a millimetre thick and layered since before about 1990, given an independent reservoir offset | computation | computed | unknown | not compared |
 | [C-0030](../claims/C-0030.md) | The count of the lab's cases on the ladder cannot show whether the middle in nature is empty: no case could enter that cell as measured and not met | computation | computed | unknown | not compared |
 

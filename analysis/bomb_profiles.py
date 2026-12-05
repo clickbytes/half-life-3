@@ -51,6 +51,10 @@ show chi2 = 0 for them.
     python analysis/bomb_profiles.py --check         fail if stale or self-test fails
     python analysis/bomb_profiles.py --curve hua.csv use a measured curve
 No randomness is involved; standard library only.
+
+Omitted: radiocarbon decay inside the structure. Over a century it changes F14C by about 1%,
+which leaves a core-to-rim gradient of about that size in the outside-in mode. A multiplicative
+dead-carbon term (a*model + b) is not yet implemented (task T-0006).
 """
 import csv
 import hashlib
