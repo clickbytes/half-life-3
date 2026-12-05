@@ -1,4 +1,6 @@
-# The Usual Isotopes: the founding prompt
+# Half-Life 3: the founding prompt
+
+**Name:** a pun on the long-announced, never-released sequel. The origin of life has been announced since the 1920s and has never been shown. The half-life of ¹⁴C, about 5,730 years, is this repository's clock. *Half-Life* is a trademark of Valve; this research programme is unrelated to it.
 
 **Status:** the brief this repository was started from, 5 December 2026, written from the author's request and reformulated for precision. It is a brief, not a formulation: the formulation is decided under Q-0001 and adopted by a decision.
 

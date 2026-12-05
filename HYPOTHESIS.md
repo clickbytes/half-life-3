@@ -1,4 +1,4 @@
-# The Usual Isotopes: the hypothesis
+# Half-Life 3: the hypothesis
 
 **Version:** 0.1.0
 

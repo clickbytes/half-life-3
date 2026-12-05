@@ -1,4 +1,4 @@
-# The Usual Isotopes
+# Half-Life 3
 
 Paweł Potępa
 

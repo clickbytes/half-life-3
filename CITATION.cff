@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "The Usual Isotopes"
+title: "Half-Life 3"
 message: "This is an unpublished research programme that has not been peer reviewed. Cite the version you read, by tag."
 type: software
 abstract: >-
@@ -8,6 +8,6 @@ abstract: >-
   reformulated it, and the code for every number the manuscript states.
 authors:
   - name: "Paweł Potępa"
-repository-code: "https://github.com/clickbytes/usual-isotopes"
+repository-code: "https://github.com/clickbytes/half-life-3"
 license: CC-BY-4.0
 version: "0.1.0"
