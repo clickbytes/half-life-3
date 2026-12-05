@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.6.0** · a research programme, not peer reviewed
+**Version 0.7.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -79,3 +79,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
 | [Q-0006](../questions/Q-0006.md) | Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | proposed | data | A measurement on structures of the same bulk composition with different, mapped arrangements of labelled old and new material (¹³C or ¹⁵N by nanoSIMS, ⁵⁷Fe, or ¹⁴C by laser-ablation AMS at about 100 µm), with form or fu… |
 | [Q-0009](../questions/Q-0009.md) | Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next? | open | data | A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is rec… |
+| [Q-0010](../questions/Q-0010.md) | Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses? | proposed | data | A table `data/lenses.csv` keyed by census `class_id`, with sources checked in Crossref and a reading level per row. One result counts in one lens only. Classes with two independent lenses at abstract level or better are… |

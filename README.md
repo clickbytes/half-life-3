@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.6.0**, released 2026-12-05.
+**Version 0.7.0**, in progress, draft: this is not a release. The last released version is 0.6.0, on 2026-12-05.
 
 ## What is happening now
 
@@ -23,9 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0009](questions/Q-0009.md) Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?
   - Decision: - **Suspects.** The suspects of this repository are now the census classes, as D-0009 provides.
   - Direction of its changes: against
+- Under way: [I-0007](iterations/I-0007.md) Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses? · running · on the branch `version/0.7`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.7`
+  - To be worked on the branch `version/0.8`
 
 ## What has been overturned
 
@@ -73,7 +74,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>Q-0009 Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration<br>T-0005 Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged<br>T-0006 Write the protocol and the model for multiplicative dead carbon in radiocarbon profiles (a·model + b) and for decay inside the structure<br>T-0007 Repeat the census's searches for absences in full text (Scopus or Google Scholar), class by class, with every query logged |
+| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>Q-0009 Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?<br>Q-0010 Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration<br>T-0005 Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged<br>T-0006 Write the protocol and the model for multiplicative dead carbon in radiocarbon profiles (a·model + b) and for decay inside the structure<br>T-0007 Repeat the census's searches for absences in full text (Scopus or Google Scholar), class by class, with every query logged |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions

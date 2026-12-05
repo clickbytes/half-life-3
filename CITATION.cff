@@ -10,5 +10,4 @@ authors:
   - name: "Paweł Potępa"
 repository-code: "https://github.com/clickbytes/half-life-3"
 license: CC-BY-4.0
-version: "0.6.0"
-date-released: "2026-12-05"
+version: "0.7.0"
