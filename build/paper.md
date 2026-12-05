@@ -24,6 +24,7 @@ Paweł Potępa
 | [D-0004](../decisions/D-0004.md) | A single dissolved compound has no biomarkers of its own: its verdict stays incomplete, with the setting's measured lipids as the control | 2026-12-05 |
 | [D-0005](../decisions/D-0005.md) | A case file reads four lines of evidence: age, pathway, handling and setting | 2026-12-05 |
 | [D-0006](../decisions/D-0006.md) | A structure with mixed carbon and lipids present stays incomplete, with the lipids' 14C-free component as its documented living rival | 2026-12-05 |
+| [D-0007](../decisions/D-0007.md) | Read cases as element histories: a history vector, a ladder of criteria and a ladder of clocks | 2026-12-05 |
 
 ## 2. Claims and their evidence
 
