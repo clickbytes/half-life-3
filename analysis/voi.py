@@ -1,20 +1,25 @@
-"""Rank proposed studies by expected information about competing models, per unit of cost (A2).
+"""Rank proposed studies by expected information about competing models, per person-month.
 
-Models (docs/FRAME.md):
-  M1  single origin and dispersal: no upward flow today beyond known life
-  M2  continuous flows of organization with a threshold
-  M3  recurrent independent origins
+Domain: carbon-bearing structures on present-day Earth. Four mutually exclusive, covering models:
+  N0  no upward flow of organization above rung 0 outside known life
+  N1  flows to rungs 1-3 without life, no threshold
+  N2  flows with a threshold, never reaching rung 4
+  N3  as N2, plus independent arrivals at rung 4
 
-Each study has outcomes; for each outcome a likelihood under each model. THESE ARE
-HOUSE NUMBERS, set by the orchestrator on 5 December 2026 as rough judgements, labelled
-as such, for the author to change. The expected information gain (mutual information,
-in bits) between the model and the study's outcome is divided by the study's cost class
-(1 cheap computation or literature, 4 field campaign). A sweep over priors reports how
-often each study ranks in the top three, so the robustness of the ranking is visible.
+ALL NUMBERS BELOW (prior, p_effect, sensitivity, false-positive rate, inconclusive
+probability q, costs) ARE HOUSE NUMBERS, set on 5 December 2026 as rough judgements,
+for the author to change.
+
+Each nature study has three outcomes: positive, negative, inconclusive.
+  P(inconclusive | N) = q                       (study-specific, the same under every model)
+  P(positive | N)     = (1-q) * [p_eff*sens + (1-p_eff)*fpr]
+  P(negative | N)     = (1-q) - P(positive | N)
+Method studies (simulations) get no nature likelihoods: a simulation's result follows
+from its assumptions, not from which world is true. They are listed with what they feed.
 
     python analysis/voi.py           write data/study-ranking.csv
     python analysis/voi.py --check   fail if the saved table differs
-No randomness: the prior sweep is a fixed grid.
+No randomness: the sweep is a fixed grid.
 """
 import csv
 import io
@@ -24,64 +29,136 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "study-ranking.csv"
-PRIOR = (0.6, 0.3, 0.1)  # house prior over M1, M2, M3
+PRIOR = (0.55, 0.25, 0.15, 0.05)  # house prior over N0..N3
+EXPONENTS = (0, 0.5, 1)
+STEP = 0.1
 
-# (id, study, cost class, probability of the positive outcome under M1, M2, M3, note)
+# (id, name, p_effect under N0..N3, sens, fpr, q, cost in person-months, note)
 STUDIES = [
-    ("P1", "13C nanoSIMS pulse-chase on microgels with a fresh-gel null", 3, (0.05, 0.35, 0.45), ""),
-    ("P2", "laser-ablation AMS 14C map through a structure without life (crust, abiotic stromatolite, chimney wall)", 3, (0.10, 0.40, 0.40), ""),
-    ("P3", "same composition, different history, spatial readout (origins-of-organization Q-0004)", 2, (0.30, 0.60, 0.60), ""),
-    ("P4", "bomb-pulse turnover of a non-living fraction from archives", 2, (0.20, 0.40, 0.45), ""),
-    ("P5", "fresh-precipitate null for the carbon-rich iron coprecipitates", 1, (0.30, 0.50, 0.50), ""),
-    ("P6", "drive against organization across life-free settings", 4, (0.05, 0.50, 0.55), ""),
-    ("P7", "Dallol: search for an organic structure with the four lines", 4, (0.01, 0.10, 0.30), ""),
-    ("P8", "radiolysis zones: search for an organic structure with the four lines", 4, (0.01, 0.08, 0.25), ""),
-    ("P9", "simulation: threshold of persistence above the null (origins-of-organization Q-0008)", 1, (0.40, 0.70, 0.70), ""),
-    ("P10", "simulation: twin-vector recovery of known histories", 1, (0.50, 0.50, 0.50),
-     "a test of method: no information about the models, value for the minimal hypothesis"),
+    ("P1", "13C nanoSIMS microgels with fresh-gel null", (0.05, 0.4, 0.4, 0.45), 0.7, 0.15, 0.2, 6,
+     "microgels are made by life, so fpr is high: an effect may be life-mediated"),
+    ("P2", "LA-AMS 14C map through a structure without life", (0.05, 0.35, 0.35, 0.4), 0.6, 0.1, 0.3, 9, ""),
+    ("P3", "same composition, different history", (0.3, 0.6, 0.6, 0.6), 0.8, 0.1, 0.15, 4, ""),
+    ("P4", "bomb-pulse turnover of a non-living fraction from archives", (0.2, 0.4, 0.4, 0.45), 0.7, 0.1, 0.2, 4, ""),
+    ("P5", "fresh-precipitate null for carbon-rich iron coprecipitates", (0.25, 0.5, 0.5, 0.5), 0.8, 0.1, 0.1, 2, ""),
+    ("P6", "drive against organization across life-free settings", (0.02, 0.3, 0.6, 0.65), 0.6, 0.05, 0.3, 30,
+     "the only study whose threshold readout separates N1 from N2"),
+    ("P7", "Dallol four-line search", (0.01, 0.05, 0.1, 0.3), 0.5, 0.05, 0.4, 24, ""),
+    ("P8", "radiolysis-zone four-line search", (0.01, 0.05, 0.08, 0.25), 0.5, 0.05, 0.4, 24, ""),
+]
+# (id, name, cost in person-months, feeds)
+METHODS = [
+    ("P9", "simulation of a threshold of persistence above the null", 2, "P6"),
+    ("P10", "simulation of twin-vector recovery", 1, "P2, P3"),
 ]
 
 
-def entropy(ps):
-    return -sum(p * math.log2(p) for p in ps if p > 0)
+def likelihood(peff, sens, fpr, q):
+    """Rows per model: (P(pos), P(neg), P(inconclusive))."""
+    rows = []
+    for p in peff:
+        pos = (1 - q) * (p * sens + (1 - p) * fpr)
+        rows.append((pos, (1 - q) - pos, q))
+    return rows
 
 
-def gain(prior, like):
-    """Mutual information between model and a binary outcome, in bits."""
-    total = 0.0
-    for outcome in (True, False):
-        joint = [pr * (l if outcome else 1 - l) for pr, l in zip(prior, like)]
-        po = sum(joint)
-        if po > 0:
-            total += po * entropy([j / po for j in joint])
-    return entropy(prior) - total
+def mutual_info(prior, rows):
+    """Bits between model and outcome; prior and rows cover the same models."""
+    total = sum(prior)
+    pr = [p / total for p in prior]
+    mi = 0.0
+    for o in range(3):
+        po = sum(p * r[o] for p, r in zip(pr, rows))
+        for p, r in zip(pr, rows):
+            j = p * r[o]
+            if j > 0:
+                mi += j * math.log2(j / (p * po))
+    return mi
 
 
-def priors_grid(step=0.1):
-    n = round(1 / step)
-    for i in range(1, n):
-        for j in range(1, n - i):
-            k = n - i - j
-            if k >= 1:
-                yield (i * step, j * step, k * step)
+def study_rows(s, peff=None):
+    return likelihood(peff or s[2], s[3], s[4], s[5])
+
+
+def bits_pair(s, i, j, prior=PRIOR):
+    rows = study_rows(s)
+    return mutual_info([prior[i], prior[j]], [rows[i], rows[j]])
+
+
+def clip(x):
+    return min(0.99, max(0.01, x))
+
+
+def grid():
+    n = round(1 / STEP)
+    for a in range(1, n):
+        for b in range(1, n - a):
+            for c in range(1, n - a - b):
+                d = n - a - b - c
+                yield (a / n, b / n, c / n, d / n)
+
+
+def pareto(items):
+    """items: (id, bits, cost); undominated = no other has bits>= and cost<= with one strict."""
+    out = {}
+    for i, b, c in items:
+        out[i] = not any(b2 >= b and c2 <= c and (b2 > b or c2 < c) for j, b2, c2 in items if j != i)
+    return out
+
+
+def sweep():
+    priors = list(grid())
+    variants = [None]
+    for s in STUDIES:
+        for f in (2.0, 0.5):
+            variants.append((s[0], f))
+    top3 = {s[0]: 0 for s in STUDIES}
+    cases = 0
+    for v in variants:
+        rowsets = {}
+        for s in STUDIES:
+            peff = s[2]
+            if v and v[0] == s[0]:
+                peff = tuple(clip(p * v[1]) for p in peff)
+            rowsets[s[0]] = (study_rows(s, peff), s[6])
+        for pr in priors:
+            bits = {k: mutual_info(pr, r) for k, (r, _) in rowsets.items()}
+            for a in EXPONENTS:
+                score = {k: bits[k] / rowsets[k][1] ** a for k in bits}
+                for k in sorted(score, key=lambda k: (-score[k], k))[:3]:
+                    top3[k] += 1
+                cases += 1
+    return top3, cases, len(priors), len(variants)
 
 
 def render():
-    base = {s[0]: gain(PRIOR, s[3]) / s[2] for s in STUDIES}
-    grid = list(priors_grid())
-    top3 = {s[0]: 0 for s in STUDIES}
-    for pr in grid:
-        ranked = sorted(STUDIES, key=lambda s: -gain(pr, s[3]) / s[2])
-        for s in ranked[:3]:
-            top3[s[0]] += 1
+    top3, cases, npri, nvar = sweep()
+    info = {}
+    for s in STUDIES:
+        info[s[0]] = (mutual_info(PRIOR, study_rows(s)), bits_pair(s, 1, 2), bits_pair(s, 2, 3), s[6])
+    par = pareto([(k, v[0], v[3]) for k, v in info.items()])
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
-    w.writerow(["# house likelihoods and prior (0.6, 0.3, 0.1); change them in analysis/voi.py; %d priors in the sweep" % len(grid)])
-    w.writerow(["rank", "id", "study", "cost_class", "p_pos_M1", "p_pos_M2", "p_pos_M3",
-                "bits", "bits_per_cost", "share_of_priors_in_top3", "note"])
-    for rank, s in enumerate(sorted(STUDIES, key=lambda s: -base[s[0]]), 1):
-        w.writerow([rank, s[0], s[1], s[2], *s[3], "%.4f" % gain(PRIOR, s[3]), "%.4f" % base[s[0]],
-                    "%.2f" % (top3[s[0]] / len(grid)), s[4]])
+    for line in [
+        "HOUSE NUMBERS set 5 December 2026 for the author to change; edit analysis/voi.py. Domain: carbon-bearing structures on present-day Earth.",
+        "Models: N0 no upward flow above rung 0 outside known life; N1 flows to rungs 1-3 without life, no threshold; N2 flows with a threshold, never reaching rung 4; N3 as N2 plus independent arrivals at rung 4. House prior (0.55, 0.25, 0.15, 0.05).",
+        "Outcomes: positive, negative, inconclusive. P(inc|N)=q; P(pos|N)=(1-q)*(p_eff*sens+(1-p_eff)*fpr); P(neg|N)=(1-q)-P(pos|N).",
+        "bits = mutual information between model (4 states) and outcome (3 states) at the house prior. bits_N1_N2 and bits_N2_N3 use only those two models with the prior renormalised (threshold question; independent-arrival question).",
+        "pareto = yes if no other nature study has bits >= and cost <= with at least one strict (bits at house prior, cost in person-months).",
+        "Robustness: %d priors on the 4-simplex grid, step %.1f, interior points only with every component >= 0.1; cost exponent a in {0, 0.5, 1} (score = bits/cost^a); %d likelihood variants (baseline plus each study's four p_effect multiplied or divided by 2, clipped to [0.01, 0.99], one study at a time); %d cases in all. top3_share = share of cases in which the study ranks in the top 3 of the 8 nature studies (ties by id)." % (npri, STEP, nvar, cases),
+        "Rows sorted by bits per person-month (a=1). Method studies (P9, P10) are ranked separately: a simulation's result follows from its assumptions, not from which world is true, so no nature likelihoods and no bits.",
+    ]:
+        w.writerow(["# " + line])
+    w.writerow(["id", "kind", "study", "p_effect_N0", "p_effect_N1", "p_effect_N2", "p_effect_N3", "sens", "fpr", "q",
+                "cost_person_months", "bits", "bits_N1_N2", "bits_N2_N3", "bits_per_person_month", "pareto",
+                "top3_share", "note"])
+    for s in sorted(STUDIES, key=lambda s: (-info[s[0]][0] / s[6], s[0])):
+        b, b12, b23, c = info[s[0]]
+        w.writerow([s[0], "nature", s[1], *s[2], s[3], s[4], s[5], c, "%.4f" % b, "%.4f" % b12, "%.4f" % b23,
+                    "%.4f" % (b / c), "yes" if par[s[0]] else "no", "%.2f" % (top3[s[0]] / cases), s[7]])
+    for m in METHODS:
+        w.writerow([m[0], "method", m[1], "", "", "", "", "", "", "", m[2], "", "", "", "", "", "",
+                    "informs method: feeds " + m[3]])
     return buf.getvalue()
 
 

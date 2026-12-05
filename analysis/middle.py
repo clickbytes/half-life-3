@@ -15,7 +15,9 @@ itself needs only the committed files, so it runs anywhere.
 Rungs: 0 chemistry and formation; 1 form kept while material is replaced; 2 hidden
 arrangement decides form or function; 3 a difference passes to separated descendants;
 4 a lineage with variation and selection; + an origin without life (carbon and setting).
-Mappings are this script's, stated in MAP below; the records do not use the ladder.
+Mappings are this script's, stated in MAP below and in data/suspect-settings.csv; the records do not use the
+ladder. A review found that, with these mappings, no case could enter rungs 1 to 3 in nature without life
+as measured and not met: the cell is empty by construction, so the count does not put the prediction at risk.
 
     python analysis/middle.py --snapshot   refresh the snapshot from ../recurrent-abiogenesis and ../fate-of-carbon (origin/main)
     python analysis/middle.py              write data/middle.csv
@@ -83,28 +85,40 @@ def snapshot():
     print("wrote %s, %d rows" % (SNAP.relative_to(ROOT), len(rows)))
 
 
+DUPLICATES = {"C-0010"}  # fate-of-carbon C-0010 is exchange cases F16 and F18
+DROPPED = Counter()
+
+
 def cases():
+    DROPPED.clear()
     out = []
     for r in csv.DictReader(open(SNAP, encoding="utf-8")):
         if r["repo"] == "recurrent-abiogenesis":
             stage, role = r["a"], r["b"]
             if stage == "not-applicable" or role not in MAP["ra_role"]:
+                DROPPED["recurrent-abiogenesis model, context or not applicable"] += 1
                 continue
             setting = MAP["ra_role"][role]
             if stage == "unassessed":
                 out.append(("recurrent-abiogenesis", r["record"], "?", setting, "unmeasured"))
             else:
-                out.append(("recurrent-abiogenesis", r["record"], MAP["ra_stage"][stage], setting, "met as accounting only"
-                            if False else "measured, undecided" if setting == "not known" else "met by the record's own criterion"))
+                out.append(("recurrent-abiogenesis", r["record"], MAP["ra_stage"][stage], setting,
+                            "measured, undecided" if setting == "not known" else "met by the record's own criterion"))
         else:
             step, shown, status = r["a"], r["b"], r["c"]
+            if r["record"] in DUPLICATES:
+                DROPPED["already in the exchange table"] += 1
+                continue
             if shown not in MAP["foc_shown"] or step not in MAP["foc_step"] or status == "withdrawn":
+                DROPPED["fate-of-carbon claim shown only by calculation, or withdrawn"] += 1
                 continue
             out.append(("fate-of-carbon", r["record"], MAP["foc_step"][step], MAP["foc_shown"][shown], "met by the record's own criterion"))
+    settings = {r["suspect"]: r["setting"] for r in csv.DictReader(open(ROOT / "data" / "suspect-settings.csv", encoding="utf-8"))}
     for r in csv.DictReader(open(ROOT / "data" / "suspects.csv", encoding="utf-8")):
         if r["verdict"] in MAP["verdict"]:
-            out.append(("half-life-3", r["suspect"] + " " + r["claim"], "+", "nature without life"
-                        if r["verdict"] != "dead-carbon-living-hands" else "with life", MAP["verdict"][r["verdict"]]))
+            out.append(("half-life-3", r["suspect"] + " " + r["claim"], "+", settings[r["suspect"]], MAP["verdict"][r["verdict"]]))
+        else:
+            DROPPED["suspect not applicable"] += 1
     for r in csv.DictReader(open(ROOT / "data" / "exchange.csv", encoding="utf-8")):
         setting = ("with life" if r["class"] == "living tissue" else
                    "not known" if r["class"].startswith("natural") else "laboratory without life")
@@ -128,9 +142,11 @@ def render():
                 w.writerow([rung, s] + row + [sum(row)])
     middle = [c for c in cs if c[2] in ("1", "2", "3") and c[3] == "nature without life"]
     w.writerow([])
-    w.writerow(["# rungs 1 to 3 in nature without life: %d cases; met against a null: %d; measured, not met: %d"
+    w.writerow(["# rungs 1 to 3 in nature without life: %d cases; met by the record's own criterion: %d; measured, not met: %d"
                 % (len(middle), sum(c[4] == "met by the record's own criterion" for c in middle),
                    sum(c[4] == "measured, not met" for c in middle))])
+    w.writerow(["# not placed: " + "; ".join("%s %d" % (k, v) for k, v in sorted(DROPPED.items()))])
+    w.writerow(["# settings of suspects: data/suspect-settings.csv (the orchestrator's, with reasons); fate-of-carbon 'copied' (template copying) is counted at rung 3 as its nearest rung"])
     return buf.getvalue()
 
 

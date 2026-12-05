@@ -6,7 +6,24 @@ Related files: [SYNTHESIS.md](SYNTHESIS.md), [D-0005](../decisions/D-0005.md), [
 
 ## Summary
 
-This frame treats matter on Earth as moving between levels of organization. The levels run from chemistry, through structures that persist and structures that pass on composition, to unlimited heredity. The research question is not how many intermediate forms exist. It is at what rate, and under which conditions, matter moves up and down this ladder. We measure flows, not stocks, because an empty middle does not refute a continuous process. Isotopes and clocks already measure flows. A ladder of hypotheses, fixed in advance, says what would refute each claim. Studies are then ranked by how strongly they separate three competing models per unit of cost. The proposal also bears on the formulation of the origins-of-organization project (its D-0007), which stays the author's to decide.
+This frame treats carbon-bearing matter on present-day Earth as moving between rungs of organization:
+- 0: chemistry;
+- 1: form kept while material is replaced;
+- 2: hidden arrangement that decides form or function;
+- 3: a difference passed to separated descendants;
+- 4: a lineage with variation and selection.
+
+It asks at what rate, and under which conditions, matter moves up and down these rungs outside known life.
+
+Four models compete, and each excludes the others:
+- **N0:** no flow.
+- **N1:** flows without a threshold.
+- **N2:** flows with a threshold.
+- **N3:** flows with a threshold and independent arrivals at rung 4.
+
+Each claim about nature has a refutation fixed in advance, with its observable, its null, its sensitivity and its decision rule. Two further claims are about method, not nature, and are kept off the ladder. Studies are ranked by the information they give about the models per person-month, with the robustness of the ranking stated.
+
+The proposal also bears on the formulation of the origins-of-organization project (its D-0007), which stays the author's to decide. A review of the first version of this file (5 December 2026) found its ladder open to use as an escape hatch, its models overlapping, and its count uninformative. This version answers that review.
 
 ## The author's starting point (a paraphrase, not a quotation)
 
@@ -14,34 +31,32 @@ This section is a paraphrase of the author's position, not the author's words.
 
 To confirm, refute or direct research, the hypothesis should be held loosely. What we see on Earth may be a continuum that produces life, by routes we do not know. It should be read in many dimensions at once.
 
-## The statement
+## The statement and its domain
 
-Matter on Earth moves between levels of organization:
+**Domain.** Carbon-bearing structures on present-day Earth, outside known life. "Outside known life" means in a setting where a search for life with a stated detection limit failed, or in material whose living contribution is excluded by a stated test.
 
-1. chemistry;
-2. structures that persist;
-3. structures that pass on composition;
-4. unlimited heredity.
+**Statement.** Matter moves upward between rungs 0 to 4 by flows that can be measured. If these flows exist, their rates depend on drive (energy supply, cycling), density, diversity and time, and may switch on at a threshold, as phase transitions do.
 
-The question is not how many intermediate forms exist. They can be few even when the process is continuous. The question is at what rate and under which conditions matter moves up and down this ladder.
+**Models**, mutually exclusive and together covering the domain:
 
-If the transition has a threshold, as phase transitions do, then its parameters are what we look for. They are drive, density, diversity and time.
+| Model | Upward flow above rung 0 outside known life | Threshold | Rung 4 reached outside known life |
+|---|---|---|---|
+| N0 | none | not applicable | no |
+| N1 | yes, to rungs 1–3 | no: rate rises smoothly with drive | no |
+| N2 | yes, to rungs 1–3 | yes: rate switches on past a drive | no |
+| N3 | yes | yes | yes, by independent arrivals |
 
-Studies are ranked by how strongly their outcomes separate competing models per unit of cost.
+A single origin of known life, with no flows today, is N0. The frame's claim about nature is that N0 is false. Its sharper claim is N2 or N3.
 
-## Why flows and not stocks
+## Why flows, and when an empty middle counts
 
-A continuous process can leave few intermediate states when those states are unstable. Water freezing passes through states that are rarely seen. So an empty middle, with few or no intermediates, does not refute a continuous process.
+A continuous process can leave few intermediate states when they are short-lived, as in freezing water. So an empty middle refutes nothing *by itself*. It does count against N1–N3 once two flows are measured:
+- the **upward flux** into a rung, measured as a label chase above the fresh-structure null of [D-0008](../decisions/D-0008.md);
+- the **lifetime** of structures at that rung, measured with bomb-pulse ¹⁴C or another clock of [D-0007](../decisions/D-0007.md).
 
-Stocks cannot decide this. A stock is a count of intermediate objects. Flows can decide it. A flow is a rate of transition.
+The expected stock is flux × lifetime. A search at stated sensitivity that finds far fewer intermediates than this expected stock (Poisson, p < 0.01) contradicts the models with flows. So does an upward flux no larger than the fresh-structure null across at least two decades of drive in at least three life-free settings. The freezing analogy excuses only intermediates whose measured lifetime is short.
 
-Isotopes and clocks measure flows:
-
-- bomb-pulse 14C measures turnover;
-- stable labels (13C, 15N, 57Fe) measure exchange;
-- the ladder of clocks ([D-0007](../decisions/D-0007.md)) measures ages.
-
-In the lab so far, the middle is mostly unmeasured. It is not shown to be empty. The records behind this are half-life-3 I-0001 to I-0003, the recurrent-abiogenesis distribution decision D-0030, and the Project LIFE heredity tests against.
+Isotopes and clocks measure both quantities. The flux comes from labels (¹³C, ¹⁵N, ⁵⁷Fe), and the lifetime from the ladder of clocks: bomb ¹⁴C and ¹³⁷Cs, ²¹⁰Pb, ¹⁴C, U–Th, ¹⁰Be and ³⁶Cl.
 
 ## The readings the frame draws on
 
@@ -49,7 +64,7 @@ These are house summaries. The frame claims nothing beyond them.
 
 **Threshold reading.** Autocatalytic sets appear abruptly past a threshold of catalysis and diversity (Kauffman; Hordijk and Steel). The flows frame looks for such thresholds in drive, density, diversity and time.
 
-**Drive reading.** Organization may be a response to energy flow (Prigogine; England 2013, J Chem Phys, doi:10.1063/1.4818538 [V]; Perunov, Marsland and England 2016, PRX, doi:10.1103/physrevx.6.021036 [V]). This predicts that more drive gives more organization, other things equal. Radiolysis is a drive that is independent of the Sun and of life (Lin et al. 2006, Science, doi:10.1126/science.1127376 [V]).
+**Drive reading.** Organization may be a response to energy flow (Prigogine; England 2013, J Chem Phys, doi:10.1063/1.4818538 [V]; Perunov, Marsland and England 2016, PRX, doi:10.1103/physrevx.6.021036 [V]). This predicts that more drive gives more organization, other things equal. Radiolysis and hydration of rock make H₂ without the Sun (Sherwood Lollar et al. 2014, Nature, doi:10.1038/nature14017 [V]), and a community at 2.8 km lives on geologically produced H₂ and sulfate (Lin et al. 2006, Science, doi:10.1126/science.1127376 [V]).
 
 **Heredity axis.** Limited heredity is set against unlimited heredity (Maynard Smith and Szathmáry, *The Major Transitions in Evolution*, 1995 [not checked here]). Recurrent-abiogenesis Line 11 already holds that most beginnings cannot evolve without limit.
 
@@ -57,52 +72,55 @@ These are house summaries. The frame claims nothing beyond them.
 
 The [V] marks are kept as in the source notes. "Not checked here" means the reference has not been checked in this project.
 
-## The ladder of hypotheses
+## Claims about nature, with their refutations
 
-The ladder is fixed in advance. It is loosened only by the rule below the table.
+Each claim is tested in parallel by named studies (study IDs from `data/study-ranking.csv`). None is held in reserve for when another falls.
 
-| Level | Hypothesis | Refuted by |
-|---|---|---|
-| strong | An upward flow to unlimited heredity happens today outside known life. | No such flow in life-free niches at a measured sensitivity, with a refutation route beyond a lifetime (origins-of-organization [D-0005](../decisions/D-0005.md)). |
-| medium | Upward flows to rungs 1–3 happen today without life, and they have thresholds. | Flows indistinguishable from passive transfer, or no threshold across a wide change of drive. |
-| weak | The history of matter predicts its form and function. | Same composition, different history, same outcome (half-life-3 [Q-0006](../questions/Q-0006.md); origins-of-organization Q-0004). |
-| minimal | Such flows are measurable with isotopes and clocks. | Clocks and labels fail to recover known flows in control cases. |
+| Claim | Observable | Null | Sensitivity | Decision rule | Studies |
+|---|---|---|---|---|---|
+| **A. Flows exist** (N0 false): upward flow to rungs 1–3 in nature outside known life | label retained in structure above null, per unit time | fresh structure formed under the same conditions (D-0008); passive transfer | stated per study before it runs | flux above null at p < 0.01 in ≥ 1 life-free setting | P1, P3, P5, P6 |
+| **B. They have a threshold** (N2 or N3 over N1) | flux or stock against drive | linear model in drive | ≥ 2 decades of drive, ≥ 3 settings | breakpoint model beats linear by ΔAIC ≥ 10 | P6 (only study that separates N1 and N2) |
+| **C. Independent arrivals at rung 4** (N3) | a lineage outside known life with the four lines of evidence (D-0005) | known life, descent or contamination | four lines at once in one setting | person of interest by D-0005, then the twin vector | P7, P8 |
 
-**The rule.** A weaker level is taken up only by this rule. The rule is fixed before results. It is never used to rescue a stronger level. Each fall is recorded as a change that cuts against the frame.
+**Claim C cannot be refuted within this project.** Non-detections are recorded as upper bounds on its rate (the number of searched settings × sensitivity), with origins-of-organization's principle that refutation may take beyond a lifetime (its D-0005).
+
+**Lab results do not meet claims A to C.** Laboratory template copying already reaches rung 3 without life (fate-of-carbon's copying step, e.g. its C-0059). The claims are about nature.
+
+**The rule for loosening.** A claim is given up only when its own decision rule is met, and the giving up is recorded in a decision as a change that cuts against. It is never replaced by a weaker claim to keep the frame standing. If claim A falls, the frame's claim about nature is refuted. What then remains are the method claims below, which never stood in for it.
+
+## Claims about method (not on the ladder)
+
+They hold under every model, so they say nothing about nature. They decide only whether the studies above can be read.
+
+- **M-a. History is readable.** Same composition, different history, different outcome is shown for many materials ([SYNTHESIS.md](SYNTHESIS.md), section 5: preparation pathways, memory in matter). The test is P3 on the structures studied here.
+- **M-b. Flows are measurable.** Bomb-pulse turnover works in soils (Torn et al. 2013, Biogeosciences, doi:10.5194/bg-10-8067-2013, two pools, abstract read; [searches/I-0005-flows-literature.md](searches/I-0005-flows-literature.md)). The test is whether the clocks and labels recover known flows in control cases at the spatial scale needed. The laser-ablation map, for example, has about 10 spots per millimetre (`data/bomb-profiles.csv`).
 
 ## Value of information
 
-Three models compete.
+`analysis/voi.py` computes the ranking, and `data/study-ranking.csv` holds it. All likelihoods, sensitivities, false-positive rates, rates of inconclusive outcome, costs and the prior are **house numbers** of 5 December 2026, for the author to change.
 
-- **M1:** a single origin and dispersal. There are no flows upward today beyond known life.
-- **M2:** continuous flows with a threshold.
-- **M3:** recurrent independent origins.
+- Each study has three outcomes (positive, negative, inconclusive). Its likelihood under each model combines the chance of the effect, the study's sensitivity and its false-positive rate.
+- **Bits** are the mutual information between model and outcome at the house prior (0.55, 0.25, 0.15, 0.05 for N0 to N3). Two further columns give the bits for N1 against N2 (the threshold question) and for N2 against N3 (independent arrivals).
+- Cost is in person-months. The robustness sweep varies:
+  - the prior (84 points);
+  - the cost exponent (0, 0.5, 1);
+  - each study's likelihoods (×2 or ÷2).
 
-Each study in the registry carries two things. The first is a set of outcome likelihoods, one per model. These are house numbers and are labelled as such. The author may change them. The second is a cost class.
+  It reports how often each study ranks in the top three of 4,284 cases, and which studies are on the Pareto front of bits against cost.
+- **Simulations are ranked apart.** A simulation's result follows from its assumptions, not from which world is true. It informs method and feeds named nature studies: the threshold simulation feeds P6, and twin-vector recovery feeds P2 and P3.
 
-The ranking works in three steps:
-
-1. For each study, take the likelihood of each outcome under M1, M2 and M3.
-2. Compute the expected information gain: how much the outcome is expected to separate the models.
-3. Divide by the cost class, and rank studies by the result.
-
-A sensitivity sweep over priors shows whether the ranking holds when the starting beliefs about M1–M3 change.
-
-The calculation lives in half-life-3 `analysis/voi.py`. That file is to be written. It does not exist yet, so no ranking has been computed.
+**What the ranking says at present.** The Pareto front is P5 (fresh-precipitate null, 2 person-months), P3 (same composition, different history), P1 (¹³C nanoSIMS on microgels) and P6 (drive against organization). In the sweep the most robust are P3 (top three in 81% of cases), P5 (69%), P1 (65%) and P6 (62%). Only P6 informs the threshold question, and only P7 and P8 inform independent arrivals, both weakly. The laser-ablation ¹⁴C map (P2), expected to lead, is not on the front: its readout is shared by N1, N2 and N3.
 
 ## What changes in practice
 
-1. **Isotopes become flow meters.** Half-life-3's isotopes measure turnover, exchange and age. They are no longer used only as alibis.
-2. **The registry is ordered by value of information.** First come the studies that best separate M1–M3. The expected leaders are:
-   - a 14C map through a structure, to tell replacement from layering;
-   - 13C nanoSIMS on microgels, with a fresh-gel null;
-   - drive against organization in life-free niches.
-3. **The empty-middle test stays as a secondary test.** It carries the stated caveat that emptiness does not refute a continuous process.
-4. **The heredity axis enters the history vector.** Limited versus unlimited heredity becomes an outcome dimension.
+1. **Isotopes become flow meters**, not only alibis: of turnover, exchange and age.
+2. **The registry is ordered by the ranking above**, with its robustness shown, not by the first list's expectation.
+3. **The empty-middle test is kept only with its two flows.** Until flux and lifetime are measured, a count of the middle informs nothing, as the count below shows.
+4. **The heredity axis enters the history vector.** Limited against unlimited heredity becomes an outcome dimension.
 
 ## The honest limit
 
-No frame replaces measurement. This one uses what can already be measured, which is isotopes and clocks. It guards against the commonest error: "we see no intermediates, so there are none".
+No frame replaces measurement. This one uses what can already be measured, which is isotopes and clocks. It guards against the commonest error, "we see no intermediates, so there are none", and against its mirror image, "intermediates must be there, only unseen". That second error is guarded by the stock = flux × lifetime rule.
 
 ## Prediction for the count of the middle (fixed before the count)
 
@@ -115,30 +133,21 @@ Fixed 5 December 2026, before `analysis/middle.py` is run. It places every case 
 
 **What would refute it.** A case at rungs 1 to 3 without life in nature that is recorded as measured and not met would make the middle measured-empty there. A case met against the null would make it populated.
 
-## Result of the count (5 December 2026)
+## Result of the count (5 December 2026, revised after review)
 
-`analysis/middle.py` writes the table to `data/middle.csv`. It reads a snapshot of the sibling records at the commits it names (`data/inputs/lab-cases.csv`). One hundred cases from the siblings, plus this repository's 18 suspects and 28 exchange cases, are placed on the ladder.
+`analysis/middle.py` writes the table to `data/middle.csv`. It reads a snapshot of the sibling records at the commits it names (`data/inputs/lab-cases.csv`), this repository's suspects, the settings assigned to them with reasons (`data/suspect-settings.csv`), and the exchange table.
 
-- **Rungs 1 to 3 in nature without life: no case at all.** None is met and none is measured and not met. The middle in nature is not shown empty; it is not even entered as a case. The prediction held, in a stronger form than written: the middle is unrecorded, not only unmeasured.
+**Rungs 1 to 3 in nature without life hold no case.** A review showed this cell to be empty by construction. With these mappings, no case could enter it as measured and not met. Sibling roles map only to "with life" or "not known". The exchange experiments are laboratory work. The natural iron–organic floc (F05, F11, F17; measured, not met) carries natural organic matter and is counted as "not known". **So the count did not put the prediction at risk, and it is uninformative.** The first version's "held in a stronger form" is withdrawn.
+
+What the count does show:
 - **Rung 1 without life is laboratory only:**
   - 24 cases;
-  - 4 met only as accounting, with none against the fresh-structure null;
+  - 4 met only as accounting, none against the fresh-structure null;
   - 11 measured and not met;
   - 8 unmeasured;
-  - 1 met by the record's own criterion.
-- **Rung 3 without life is laboratory only.** It holds 8 copying steps of fate-of-carbon, which is template copying, not a difference passing to separated descendants. The mapping is this script's.
-- **Rung 0 without life is populated:**
-  - 4 in nature;
-  - 17 in the laboratory;
-  - 5 in space.
+  - 1 met by its record's own criterion.
 
-  The prediction held.
-- **Rung 4 holds living things only:**
-  - 15 established organisms;
-  - 2 fossils of uncertain affinity (Prototaxites; rangeomorphs).
-
-  The prediction held.
-- **The "+" column** (an origin without life, from this repository's suspects) has 16 cases in nature: 4 measured and undecided, 12 unmeasured.
-- **25 sibling cases** are not placed (`?`): their records have no stage yet.
-
-**What this means for the frame.** Stocks cannot decide here, because the place where a continuous process would show is not searched. The first studies are therefore searches with stated sensitivity, not counts.
+  fate-of-carbon C-0010 is the same experiment as exchange cases F16 and F18, so it is counted once.
+- **Rung 3 without life is laboratory template copying**: 8 cases from fate-of-carbon, counted at rung 3 as its nearest rung. Template copying does not pass a difference to separated descendants.
+- **The "+" column has only one setting without life: S15**, the Dallol sterile ponds, provisionally and unmeasured. Eleven suspects sit in settings with life and four in settings not known.
+- 12 records are not placed, each counted by reason in the file. 25 sibling cases have no stage yet.
