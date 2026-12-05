@@ -1,30 +1,48 @@
-# census of carbon-based structures; 116 classes (rows 'none known' excluded)
-field,value,count,share
-c14_status,unmeasured,56,0.48
-c14_status,bulk-only,28,0.24
-c14_status,measured,17,0.15
-c14_status,not-applicable,15,0.13
-carbon_code,unmeasured,60,0.52
-carbon_code,mixed,27,0.23
-carbon_code,not-applicable,10,0.09
-carbon_code,dead,9,0.08
-carbon_code,old,8,0.07
-carbon_code,bomb,1,0.01
-carbon_code,modern,1,0.01
-group,"deep subsurface, hydrothermal and geological archives",24,0.21
-group,ocean,24,0.21
-group,atmosphere-ice,23,0.20
-group,freshwater,23,0.20
-group,space material and laboratory references,22,0.19
-organization,aggregate-particle,39,0.34
-organization,mineral-bound,22,0.19
-organization,dispersed-molecules,16,0.14
-organization,compartment,14,0.12
-organization,gel-network,14,0.12
-organization,film-layer,11,0.09
-relation_to_life,made-by-life,35,0.30
-relation_to_life,not-known,31,0.27
-relation_to_life,hosts-life,28,0.24
-relation_to_life,made-without-life,22,0.19
-persons_of_interest,"measured old or dead own carbon, no life detected",0,
-cheap_next,"unmeasured, bulk or compound-specific AMS, fewer than 10 samples",10,
+"# census: 131 classes after review, 116 before (rows 'none known' excluded); D-0009, D-0010"
+field,value,after,before
+c14_status,unmeasured,65,56
+c14_status,bulk-only,38,28
+c14_status,not-applicable,17,15
+c14_status,measured,6,17
+c14_status,compound,5,
+carbon_code,not-read,96,
+carbon_code,not-applicable,17,10
+carbon_code,mixed,13,27
+carbon_code,old,4,8
+carbon_code,dead,1,9
+carbon_code,bomb,0,1
+carbon_code,modern,0,1
+carbon_code,unmeasured,0,60
+offset_code,not-read,116,
+offset_code,not-applicable,12,
+offset_code,older,2,
+offset_code,younger,1,
+offset_code,(blank),0,116
+relation_to_life,made-by-life,45,35
+relation_to_life,hosts-life,33,28
+relation_to_life,made-without-life,31,22
+relation_to_life,not-known,16,31
+relation_to_life,mixed-sources,4,
+relation_to_life,no-life-detected,2,
+component_kind,mixed,61,
+component_kind,mineral-organic,21,
+component_kind,aromatic-humic,18,
+component_kind,polysaccharide-polymer,13,
+component_kind,lipid,8,
+component_kind,peptide-protein,8,
+component_kind,nucleic-acid,2,
+component_kind,(blank),0,116
+organization,aggregate-particle,41,39
+organization,mineral-bound,27,22
+organization,gel-network,18,14
+organization,compartment,16,14
+organization,dispersed-molecules,16,16
+organization,film-layer,13,11
+is_structure,yes,101,
+is_structure,no,30,
+is_structure,(blank),0,116
+poi_gate,no,129,
+poi_gate,yes,2,
+poi_gate,(blank),0,116
+structures_in_nature,"is_structure yes, not a duplicate",97,
+structure_level_measured,c14_status measured among structures in nature,6,

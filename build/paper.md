@@ -27,6 +27,7 @@ Paweł Potępa
 | [D-0007](../decisions/D-0007.md) | Read cases as element histories: a history vector, a ladder of criteria and a ladder of clocks | 2026-12-05 |
 | [D-0008](../decisions/D-0008.md) | Rung 1 is read against a fresh structure formed under the same conditions, and the rungs are not nested | 2026-12-05 |
 | [D-0009](../decisions/D-0009.md) | Suspects come from a census along fixed axes, not only from what sibling repositories name | 2026-12-05 |
+| [D-0010](../decisions/D-0010.md) | Census coding after review: structure-level measurement, offsets from the source pool, unread values, and a separate track for persons of interest | 2026-12-05 |
 
 ## 2. Claims and their evidence
 
@@ -64,6 +65,8 @@ Every claim of this paper is listed here with its type, its status, whether it w
 | [C-0028](../claims/C-0028.md) | Of the proposed studies, only two inform models of nature at an acceptable cost; the rest test methods, because their material is made in the laboratory or by life | computation | computed | unknown | not compared |
 | [C-0029](../claims/C-0029.md) | A radiocarbon profile across a structure tells layered growth from replacement only for structures about a millimetre thick and layered since before about 1990, given an independent reservoir offset | computation | computed | unknown | not compared |
 | [C-0030](../claims/C-0030.md) | The count of the lab's cases on the ladder cannot show whether the middle in nature is empty: no case could enter that cell as measured and not met | computation | computed | unknown | not compared |
+| [C-0031](../claims/C-0031.md) | Of 97 classes of natural carbon-based structures, the radiocarbon of the structure itself is measured in six, and an offset from the structure's own source pool is read in three | computation | computed | unknown | not compared |
+| [C-0032](../claims/C-0032.md) | Two classes pass the gate for persons of interest, deep hot subseafloor sediments and serpentinite-hosted organic matter, and neither has its own carbon measured for radiocarbon | computation | computed | unknown | not compared |
 
 ## 3. What is open
 
@@ -75,4 +78,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
 | [Q-0006](../questions/Q-0006.md) | Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | proposed | data | A measurement on structures of the same bulk composition with different, mapped arrangements of labelled old and new material (¹³C or ¹⁵N by nanoSIMS, ⁵⁷Fe, or ¹⁴C by laser-ablation AMS at about 100 µm), with form or fu… |
-| [Q-0009](../questions/Q-0009.md) | Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next? | proposed | data | A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is rec… |
+| [Q-0009](../questions/Q-0009.md) | Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next? | open | data | A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is rec… |

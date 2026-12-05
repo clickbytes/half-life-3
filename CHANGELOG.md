@@ -6,6 +6,10 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.6.0 (2026-12-05)
+
+- [against] I-0006: a census of carbon-based structures replaces the list of suspects named by sibling repositories. Of 97 classes in nature, the radiocarbon of the structure itself is measured in six. An offset from the structure's own source pool is read in three. Two classes pass the gate for persons of interest (deep hot subseafloor sediments; serpentinite-hosted organics), and neither is measured. Overturned: the first census's 17 "measured" classes (6 hold), 60 carbon codes without a read result, "no life detected" used for combustion products, and the prediction that old carbon appears only in archives, deep fluids and space. Added: the census (`data/census.csv`), its rules (D-0009, D-0010) and its ranking in two tracks.
+
 ## 0.5.0 (2026-12-05)
 
 - [against] I-0005: seven draft protocols for the hidden arrangement and for flows of organization are written. Only two studies inform models of nature at an acceptable cost: a laser-ablation radiocarbon map through a structure without life, and drive against organization across life-free settings. The other studies test methods, because their material is made in the laboratory or by life. No setting yet meets the frame's own domain rule. Overturned: the first frame's ladder (open to use as an escape hatch), its three overlapping models (replaced by four), its count of the middle (uninformative by construction), its first ranking (method studies ranked as nature studies), the first profile computation (biased, blind to a reservoir offset) and the first fresh-precipitate null. The frame (docs/FRAME.md) stays a proposal for the author.

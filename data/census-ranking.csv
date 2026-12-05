@@ -1,86 +1,86 @@
-# HOUSE RULE: priority = verdict_gain * axis_weight / indicative cost (x1000); see analysis/census.py
-rank,class_id,structure,relation_to_life,c14_status,next_measurement,method,samples_needed,cost_indicative_gbp,priority
-1,DS09,"Deep fracture-fluid DOC and small organic acids (Kidd Creek, Precambrian shield)",not-known,unmeasured,14C of fracture-fluid acetate or DOC,compound-specific AMS,"3-4 boreholes, >=1 L each",1600,1.250
-2,AT13,cloud and fog water organic matter (dissolved/colloidal),not-known,unmeasured,14C of fog water DOC (Fresno-type events),bulk AMS,"mL-L of fog water, 100s ug C",2000,1.000
-3,AT23,dust-borne organics (mineral-bound aeolian organic matter),not-known,unmeasured,"14C of dust organic fraction (Saharan, Asian, loess)",bulk AMS,mg dust,2000,1.000
-4,DS14,Fluid-inclusion hydrocarbons in quartz and crystalline rock,not-known,unmeasured,14C of inclusion gases from young crust,bulk AMS,few,2000,1.000
-5,OC14,Fe-organic colloids and organic-Fe complexes (ocean water column),not-known,unmeasured,Collect colloidal Fe fraction by ultrafiltration; extract organic carbon and measure Delta14C,bulk AMS,ca. 4-6; very low carbon mass,2000,1.000
-6,SP04,amphiphile-rich Murchison extract that forms vesicles,not-known,unmeasured,"14C of the extract vs the Murchison fall bulk, with a lab-made fatty-acid control",bulk AMS,~0.1-1 mg extract,2000,1.000
-7,FW18,root exudate mucilage gels,made-by-life,unmeasured,"Mucilage collected from hydroponic roots, D14C at year of collection",bulk AMS,3,1200,0.833
-8,DS04,Lost City C2-C4 hydrocarbons,not-known,unmeasured,14C of C2-C3 by preparative GC trapping,compound-specific AMS,several litres of fluid for ug-C,3200,0.625
-9,DS11,"Subseafloor sediment organics in zones without detected life (Nankai C0023, IODP 370)",not-known,unmeasured,bulk and compound 14C of TOC and acetate in undetectable intervals,bulk AMS,5-8 core intervals,3200,0.625
-10,FW12,stromatolites and microbialites (organic matrix),made-by-life,unmeasured,Decalcified matrix D14C vs carbonate 14C vs surface mat,bulk AMS,4 per lamina,1600,0.625
-11,FW19,fungal and bacterial EPS and biofilms in soil and streams,made-by-life,unmeasured,Isolated EPS vs cells D14C from stream biofilm,bulk AMS,4,1600,0.625
-12,AT03,water-soluble organic carbon (WSOC) and HULIS fraction of aerosol,not-known,bulk-only,HULIS isolated by SPE then 14C,bulk AMS,filters with 100s ug C of HULIS,2000,0.600
-13,AT04,water-insoluble organic carbon (WIOC) of aerosol,not-known,bulk-only,14C of WIOC split by thermal steps and size on single-site filters,bulk AMS,1-2 ug-mg C per step,2000,0.600
-14,AT08,"primary biological aerosol particles: whole cells, spores, pollen, plant debris",made-by-life,unmeasured,14C of bioaerosol sorted by flow cytometry or size-cut filter,bulk AMS,ug-mg C of sorted particles,2000,0.500
-15,AT09,pollen fragments and subpollen particles,made-by-life,unmeasured,14C on collected SPP; expected modern,bulk AMS,ug C,2000,0.500
-16,AT12,"marine gels and microgels aerosolised (bubble-burst fragments, CCN)",made-by-life,unmeasured,14C of gel-rich aerosol or fragments collected with bubble-burst tank,bulk AMS,ug-mg C,2000,0.500
-17,AT16,"snow surface organics (algae, dust, impurities, DOC)",hosts-life,unmeasured,14C of algal biomass vs. mineral-bound organics in impurities,bulk AMS,~10-100 mg impurity fractions,2000,0.500
-18,AT17,"cryoconite (granules of organic matter, dust, soot, microbes)",hosts-life,unmeasured,14C of cryoconite bulk then BC-separated fractions,bulk AMS,few mg samples,2000,0.500
-19,DS05,"Serpentinite-hosted organic matter (Atlantis Massif, Lost City serpentinites, ophiolites)",not-known,unmeasured,LA-AMS or micro-extracted 14C of amino acid fraction in serpentinite from recently exposed rock,compound-specific AMS,5-10 cores,4000,0.500
-20,DS12,Sediment necromass: dead microbial cell remains in deep sediment,made-by-life,unmeasured,14C of D-amino acid fraction,compound-specific AMS,3-5,2000,0.500
-21,DS18,BA3A borehole vesicles and active cells (Oman serpentinite aquifer),hosts-life,unmeasured,14C of borehole particulate or DIC/DOC,bulk AMS,3-5 filters,2000,0.500
-22,FW05,humic and fulvic colloids,made-by-life,bulk-only,"Paired HA, FA, humin D14C from one soil and its stream",bulk AMS,3 fractions x 2 sites,1200,0.500
-23,FW06,soil macroaggregates (>250 um),hosts-life,bulk-only,Crushed-aggregate sequential fractions D14C,bulk AMS,3 sizes x 3 depths,1200,0.500
-24,OC01,"marine microgels and gel particles (polymer gels, nanogels to microgels)",made-by-life,unmeasured,Sort gels (e.g. by size/stain or ultrafiltration of DOC-derived gels) and measure bulk 14C of gel carbon; compare with HMW-DOC and ambient DOC,bulk AMS,ca. 5-10 (>=30 ug C each); needs 100s of L seawater or lab-assembled gels from collected DOC,2000,0.500
-25,OC02,transparent exopolymer particles (TEP),made-by-life,unmeasured,Collect TEP on filters from surface and deep water and measure bulk Delta14C; test ascending TEP in deep water (Azetsu-Scott 2004 10.4319/lo.2004.49.3.0741),bulk AMS,ca. 6 TEP-rich filters (large volumes; carbon on filter often <100 ug),2000,0.500
-26,OC03,Coomassie stainable particles (CSP),made-by-life,unmeasured,Isolate CSP-rich particles and measure bulk Delta14C against TEP and POC from same casts,bulk AMS,ca. 4-6 paired with OC02,2000,0.500
-27,OC08,sea-surface microlayer films and gels,hosts-life,unmeasured,Collect microlayer by glass plate or screen and measure Delta14C vs subsurface DOC/POC,bulk AMS,ca. 6 plus subsurface comparators,2000,0.500
-28,OC09,sea foam,made-by-life,unmeasured,Collect shore foam and microlayer same day; bulk Delta14C,bulk AMS,ca. 4,2000,0.500
-29,OC11,zooplankton fecal pellets,made-by-life,unmeasured,Collect pellets from traps or incubations; bulk Delta14C against co-collected POC,bulk AMS,"ca. 5 (picked pellets, 30+ ug C each)",2000,0.500
-30,OC12,"mucilage and marine 'snot' aggregates (Adriatic mucilage, gelatinous webs, giant larvacean houses)",made-by-life,unmeasured,Bulk Delta14C of mucilage macroaggregates alongside seawater DOC and POC,bulk AMS,ca. 3-5,2000,0.500
-31,OC13,biofilms and EPS on submerged surfaces (marine biofilm matrix),hosts-life,unmeasured,Isolate EPS from cells (extraction) and measure Delta14C; compare to cell fraction,bulk AMS,ca. 6,2000,0.500
-32,OC17,microplastic-hosted biofilms (plastisphere),hosts-life,unmeasured,"Separate biofilm from polymer, measure Delta14C of each",bulk AMS,ca. 6 (3 pairs),2000,0.500
-33,OC18,coral skeletal organic matrix,made-by-life,unmeasured,Extract matrix from skeleton and measure Delta14C vs carbonate in same slice,bulk AMS,ca. 4 (mass-limited),2000,0.500
-34,OC19,mollusc shell organic matrix,made-by-life,unmeasured,Matrix extraction and AMS vs shell carbonate,bulk AMS,ca. 4,2000,0.500
-35,OC22,marine viral particles (reference unit),made-by-life,unmeasured,Reference only; bulk Delta14C of concentrated virus fraction would equal host carbon,bulk AMS,ca. 3,2000,0.500
-36,OC23,deep-sea polymetallic nodule and Fe-Mn crust organics,hosts-life,unmeasured,"Layer-resolved organic carbon from nodules, bulk AMS, against seawater DOC and sediment",bulk AMS,ca. 6 (layers of 2-3 nodules),2000,0.500
-37,OC24,spontaneously assembled DOM gels (in vitro from seawater DOM),made-without-life,unmeasured,Assemble gels from deep (old) DOM and measure Delta14C of gel vs source,bulk AMS,ca. 4,2000,0.500
-38,SP01,chondritic insoluble organic matter (IOM),made-without-life,unmeasured,14C of IOM from a fall recovered quickly or on ice (e.g. Tagish Lake) vs an Antarctic or hot-desert find of the same group,"bulk AMS (micro-scale graphite, ~100 ug C)","~1-5 mg IOM, from ~1 g meteorite",2000,0.500
-39,SP10,"returned asteroid sample, Ryugu: macromolecular organic matter and organic nanoglobules",made-without-life,unmeasured,14C of Ryugu IOM would be purely cosmogenic: a contamination-free test of the IOM clock; a modern value would show lab contamination,bulk AMS micro-scale,~100 ug C (a few mg of sample),2000,0.500
-40,SP12,"returned asteroid sample, Bennu: soluble organics and ammonia-rich salts",made-without-life,unmeasured,"bulk 14C of Bennu IOM, with a witness-plate blank for the curation environment",bulk AMS micro-scale,~100 ug C,2000,0.500
-41,FW02,lake aggregates (lake snow) and freshwater TEP/microgels,made-by-life,unmeasured,TEP stained and filtered from lake water; D14C of TEP vs DOC vs POC,bulk AMS,3-6 per lake,2400,0.417
-42,FW10,biological soil crusts and rewetted crust structures,hosts-life,unmeasured,Crust bulk and EPS-extract D14C vs underlying soil,bulk AMS,6 crusts x 2 fractions,2400,0.417
-43,FW20,cryoconite granules,hosts-life,unmeasured,"Granule organic C, BC-corrected D14C",bulk AMS,6,2400,0.417
-44,FW04,"iron flocs and Fe-organic coprecipitates (streams, wetlands, redox interfaces)",hosts-life,bulk-only,Dithionite-citrate extract D14C of stream floc vs bulk and DOC,bulk AMS,4 sites x 3 fractions,1600,0.375
-45,FW07,soil microaggregates and organo-mineral composite units (inner vs outer),hosts-life,bulk-only,Microaggregate interior (after aggregate breakup) D14C vs exterior,bulk AMS,4 per soil,1600,0.375
-46,OC07,carboxyl-rich alicyclic molecules / refractory DOM (reference),not-known,bulk-only,Reference only; CRAM-specific compound-class 14C would be new,compound-specific AMS,not planned (reference),3200,0.375
-47,OC21,extracellular vesicles of marine bacteria and cyanobacteria,made-by-life,unmeasured,Isolate vesicles from culture and water by ultracentrifugation; Delta14C vs source cells; nanoSIMS label (13C/15N) for fate in culture,13C/15N nanoSIMS label,ca. 3 cultures + 3 field,2850,0.351
-48,AT10,"ice-nucleating macromolecules (pollen, fungal, bacterial, lichen)",made-by-life,unmeasured,14C of isolated INP macromolecules (soil or pollen) to test life-derived source,compound-specific AMS,ug C of purified fraction,3200,0.312
-49,SP03,"soluble organics of carbonaceous chondrites (amino acids, carboxylic acids, nucleobases, polar and aromatic compounds)",made-without-life,unmeasured,"compound-specific 14C of an abundant amino acid or monocarboxylic acid from a CM fall, with a procedural blank",compound-specific AMS,~10-50 ug C of one compound from ~10-100 g meteorite,3200,0.312
-50,SP11,"returned asteroid sample, Ryugu: soluble organic molecules",made-without-life,unmeasured,compound-specific 14C of one amino acid vs blank,compound-specific AMS,~10-50 ug C per compound,3200,0.312
-51,AT01,"primary organic aerosol, combustion-emitted (fossil and biomass OC)",made-without-life,bulk-only,"separate primary OC from secondary OC by compound-specific 14C (levoglucosan, hopanes) on large-volume filters",compound-specific AMS,"1-5 composite filters per site, ug-mg C",2000,0.300
-52,AT07,soot / elemental carbon (EC) and black carbon (BC),made-without-life,bulk-only,none urgent; bulk well covered,bulk AMS,already extensive,2000,0.300
-53,AT11,"sea-spray organic aerosol, primary marine",made-by-life,bulk-only,14C of sea-spray OC enriched in aged DOC (HMW fraction) in remote ocean; compare with DOC 14C,bulk AMS,"several filters, 100s ug C",2000,0.300
-54,DS06,Hydrothermal vent dissolved organic matter (diffuse and ridge-flank),hosts-life,bulk-only,read McCarthy 2011 tables; add colloid and particulate fractions,bulk AMS,existing archive,2000,0.300
-55,OC10,sea-spray organic aerosol (origin side: film/gel material transferred to aerosol),made-by-life,bulk-only,Generate sea spray from collected seawater in a bubble tank and measure Delta14C of aerosol carbon vs source DOC/microlayer,bulk AMS,ca. 4,2000,0.300
-56,OC15,hydrothermal plume particles and plume organic carbon,hosts-life,bulk-only,Collect plume particles by in-situ pump filtration; bulk Delta14C and 13C against ambient deep DOC and POC,bulk AMS,ca. 6,2000,0.300
-57,OC20,marine sediment organo-mineral associations (sorbed OM on clay/Fe oxides),made-by-life,bulk-only,"Density/size fractions of continental-margin sediment, paired with Fe-bound OC extraction (CBD), bulk AMS",bulk AMS,ca. 10,2000,0.300
-58,SP05,meteorite whole-rock carbon for terrestrial-age dating,made-without-life,bulk-only,"stepped combustion separating organic, carbonate and mineral carbon of one carbonaceous find",bulk AMS,~10-100 mg of rock per step,2000,0.300
-59,AT14,gels and polymer networks in cloud/fog water,not-known,unmeasured,nanoSIMS/STXM of cloud-water filtered particles then picked-particle AMS,LA-AMS,tens of cloud water filters,8000,0.250
-60,DS07,Hydrothermal plume and vent particulate organics,hosts-life,unmeasured,filter plume POC and acidify; AMS on 100 ug C filters,bulk AMS / compound-specific AMS,6-10 filters,4000,0.250
-61,DS13,Fluid-inclusion organics in halite,not-known,unmeasured,"14C of inclusion organics from Holocene halite (Dead Sea, Searles)",LA-AMS or bulk AMS of inclusion organics,young halite only,8000,0.250
-62,DS19,Nanobes and nanobacteria-like structures in rock,not-known,unmeasured,14C of nano-structure fraction from young sediment,other (LA-AMS impractical at ng scale),unknown,8000,0.250
-63,FW11,microbial mats,made-by-life,bulk-only,"Mat layers vs DIC vs sediment, per lamina",bulk AMS,6 laminae,2400,0.250
-64,FW22,permafrost organic matter and thaw-released particles,hosts-life,bulk-only,Thaw-derived particle fractions (not only DOC) D14C,bulk AMS,6,2400,0.250
-65,FW03,lake sinking particles and sediment-trap material,hosts-life,unmeasured,"Trap POC D14C by season vs. DIC, DOC",bulk AMS,8-12 trap samples per lake,4800,0.208
-66,AT15,"organic films on aerosol particles, droplets and snow",not-known,unmeasured,14C of film material from large-particle surfaces; very hard,other,very large collection,10000,0.200
-67,AT02,secondary organic aerosol (biogenic and anthropogenic precursors),made-without-life,bulk-only,"14C of SOA tracer compounds (e.g. pinic acid, 2-methyltetrols) isolated from filters",compound-specific AMS,several mg-scale filter composites per compound class,3200,0.188
-68,AT05,brown carbon (light-absorbing organic aerosol),made-without-life,bulk-only,14C of BrC chromophore-enriched fraction (HPLC cut),compound-specific AMS,ug-mg C,3200,0.188
-69,AT18,"glacier dissolved organic carbon (surface, subglacial, meltwater)",hosts-life,bulk-only,"14C of glacier DOC by compound class (HMW, low-MW)",compound-specific AMS,several L meltwater per sample,3200,0.188
-70,DS10,"Desulforudis-type deep biomass and lipids in fracture water (Witwatersrand, Mponeng)",made-by-life,bulk-only,extract D14C table from Simkus supplementary; 14C of Desulforudis single-species lipid,compound-specific AMS,existing data,3200,0.188
-71,FW16,rock (desert) varnish,hosts-life,bulk-only,Compound-specific or micro-picked D14C from a single layer,LA-AMS or compound-specific AMS,4 layers x 2 sites,3200,0.188
-72,OC05,"suspended (non-sinking) particulate organic carbon, small particles",hosts-life,bulk-only,Size-fractionated or compound-class 14C of deep suspended POC,compound-specific AMS,ca. 8,3200,0.188
-73,OC06,"high-molecular-weight DOC and colloids (ultrafiltered DOM, >1 kDa)",made-by-life,bulk-only,Colloid classes by cross-flow ultrafiltration and compound-class AMS; link to gel fraction,compound-specific AMS,ca. 10,3200,0.188
-74,DS24,"Deep groundwater DOC, humic substances and colloids",hosts-life,bulk-only,14C of isolated colloids by tangential-flow ultrafiltration,bulk AMS,5-10,4000,0.150
-75,FW01,lake and river suspended particles and flocs,hosts-life,bulk-only,Floc-size-resolved POC D14C with floc EPS extracted by size/density separation,bulk AMS,6-10 (size classes x 2 seasons),4000,0.150
-76,AT06,tar balls,made-without-life,unmeasured,LA-AMS or individual-particle collection by impactor; very small mass,LA-AMS,1-10 ug C of picked particles,8000,0.125
-77,SP02,"organic nanoglobules in chondrites, IDPs and returned samples",made-without-life,unmeasured,LA-AMS or micro-AMS on globule-rich IOM separates; otherwise treat via SP01,LA-AMS,bulk IOM separate containing globules (~ug C),8000,0.125
-78,SP07,ultracarbonaceous Antarctic micrometeorites (UCAMMs),made-without-life,unmeasured,LA-AMS or micro-AMS on a single particle; compare with a meteoritic Antarctic stone,LA-AMS,one particle (~ug C),8000,0.125
-79,SP08,interplanetary dust particles (stratospheric collection; cometary and asteroidal),made-without-life,unmeasured,LA-AMS of a large IDP cluster particle,LA-AMS,one particle,8000,0.125
-80,SP09,cometary dust organics returned by Stardust (comet 81P/Wild 2),made-without-life,unmeasured,none practical: aerogel carbon blank and ug masses,LA-AMS,a track extract,8000,0.125
-81,SP13,organic-mineral assemblages in returned asteroid samples (organics bound to phyllosilicates and carbonates),made-without-life,unmeasured,none separate from SP10 and SP12; separation by density or by LA-AMS,LA-AMS,one polished section,8000,0.125
-82,DS20,"Abiotic and oil-field hydrocarbons (FTT, mantle methane, shield gases)",not-known,bulk-only,none,other,n/a,10000,0.120
-83,OC04,marine snow and sinking aggregates (sediment-trap material),hosts-life,bulk-only,Individual aggregates picked by in-situ camera/gel traps then bulk or LA-AMS; pair with TEP-poor vs TEP-rich aggregates,LA-AMS,ca. 6-10 aggregates (picked),8000,0.075
-84,AT22,"accretion ice organics, Lake Vostok (reference)",hosts-life,unmeasured,"14C of Vostok accretion ice DOC and POC, if samples accessible",bulk AMS,100s g ice (very restricted samples),40000,0.025
+# HOUSE RULE (D-0010): priority = verdict_gain * prior_change * axis_weight / (cost * access) x1000
+rank,class_id,structure,relation_to_life,c14_status,prior_change,access,next_measurement,method,cost_indicative_gbp,priority
+1,FW07,soil microaggregates and organo-mineral composite units (inner vs outer),hosts-life,bulk-only,0.5,1,Microaggregate interior (after aggregate breakup) D14C vs exterior,bulk AMS,1600,0.188
+2,OC18,coral skeletal organic matrix,made-by-life,unmeasured,0.5,3,Extract matrix from skeleton and measure Delta14C vs carbonate in same slice,bulk AMS,1600,0.104
+3,OC19,mollusc shell organic matrix,made-by-life,unmeasured,0.5,3,Matrix extraction and AMS vs shell carbonate,bulk AMS,1600,0.104
+4,GP11,glomalin and arbuscular-mycorrhizal hyphal networks in soil,made-by-life,bulk-only,0.5,1,D14C of hyphae (picked) vs glomalin vs bulk SOM; extraction purity check,bulk AMS micro-scale,3200,0.094
+5,FW18,root exudate mucilage gels,made-by-life,unmeasured,0.1,1,"Mucilage collected from hydroponic roots, D14C at year of collection",bulk AMS,1200,0.083
+6,AT12,"marine gels and microgels aerosolised (bubble-burst fragments, CCN)",made-by-life,unmeasured,0.5,3,14C of gel-rich aerosol or fragments collected with bubble-burst tank,bulk AMS,2000,0.083
+7,AT16,"snow surface organics (algae, dust, impurities, DOC)",hosts-life,unmeasured,0.5,3,14C of algal biomass vs. mineral-bound organics in impurities,bulk AMS,2000,0.083
+8,AT17,"cryoconite (granules of organic matter, dust, soot, microbes)",hosts-life,unmeasured,0.5,3,14C of cryoconite bulk then BC-separated fractions,bulk AMS,2000,0.083
+9,AT23,dust-borne organics (mineral-bound aeolian organic matter),mixed-sources,unmeasured,0.5,3,"14C of dust organic fraction (Saharan, Asian, loess)",bulk AMS,2000,0.083
+10,FW09,particulate organic matter (POM) fractions,made-by-life,bulk-only,0.1,1,Free vs occluded POM D14C after BC removal,bulk AMS,800,0.075
+11,GP01,phytolith-occluded (and diatom-frustule-occluded) organic carbon,made-by-life,bulk-only,0.5,1,"Pretreatment series (wet oxidation, density, HF-free cleaning) with SEM/EDS purity check on each phytolith concentrate; pair with leaf and soil C of the same plant",bulk AMS micro-scale,4000,0.075
+12,GP08,moonmilk (cave carbonate-organic paste),hosts-life,unmeasured,0.5,3,D14C of acid-insoluble organic fraction vs carbonate of the same moonmilk; compare with Blyth 2017 sinter OM approach,bulk AMS,2400,0.069
+13,GP10,sea-ice brine-channel gels (exopolymer-lined pores),made-by-life,unmeasured,0.5,3,D14C of EPS/DOC extracted from melted ice vs under-ice seawater DOC,bulk AMS,2400,0.069
+14,OC02,transparent exopolymer particles (TEP),made-by-life,unmeasured,0.5,3,Collect TEP on filters from surface and deep water and measure bulk Delta14C; test ascending TEP in deep water (Azetsu-Scott 2004 10.4319/lo.2004.49.3.0741),bulk AMS,2400,0.069
+15,OC03,Coomassie stainable particles (CSP),made-by-life,unmeasured,0.5,3,Isolate CSP-rich particles and measure bulk Delta14C against TEP and POC from same casts,bulk AMS,2400,0.069
+16,OC08,sea-surface microlayer films and gels,hosts-life,unmeasured,0.5,3,Collect microlayer by glass plate or screen and measure Delta14C vs subsurface DOC/POC,bulk AMS,2400,0.069
+17,OC14,Fe-organic colloids and organic-Fe complexes (ocean water column),not-known,unmeasured,0.5,3,Collect colloidal Fe fraction by ultrafiltration; extract organic carbon and measure Delta14C,bulk AMS,2400,0.069
+18,OC17,microplastic-hosted biofilms (plastisphere),hosts-life,unmeasured,0.5,3,"Separate biofilm from polymer, measure Delta14C of each",bulk AMS,2400,0.069
+19,FW04,"iron flocs and Fe-organic coprecipitates (streams, wetlands, redox interfaces)",hosts-life,bulk-only,0.5,3,Dithionite-citrate extract D14C of stream floc vs bulk and DOC,bulk AMS,1600,0.062
+20,FW12,stromatolites and microbialites (organic matrix),made-by-life,bulk-only,0.5,3,Decalcified matrix D14C vs carbonate 14C vs surface mat,bulk AMS,1600,0.062
+21,OC09,sea foam,made-by-life,unmeasured,0.1,1,Collect shore foam and microlayer same day; bulk Delta14C,bulk AMS,1600,0.062
+22,FW05,humic and fulvic colloids,made-by-life,bulk-only,0.1,1,"Paired HA, FA, humin D14C from one soil and its stream",bulk AMS,1200,0.050
+23,FW06,soil macroaggregates (>250 um),hosts-life,bulk-only,0.1,1,Crushed-aggregate sequential fractions D14C,bulk AMS,1200,0.050
+24,FW08,mineral-associated organic matter (MAOM),made-by-life,bulk-only,0.1,1,Sequential MAOM extraction (hydroxylamine/dithionite) D14C,bulk AMS,1200,0.050
+25,FW15,speleothem (stalagmite) organic matter,not-known,bulk-only,0.5,3,Isolated organic fraction D14C vs the calcite D14C,bulk AMS,2000,0.050
+26,FW23,lake sediment organo-mineral layers and varves,made-by-life,bulk-only,0.5,3,Lamina-specific D14C against macrofossil in the same layer,bulk AMS,2000,0.050
+27,FW10,biological soil crusts and rewetted crust structures,hosts-life,unmeasured,0.1,1,Crust bulk and EPS-extract D14C vs underlying soil,bulk AMS,2400,0.042
+28,GP13,curli / functional-amyloid biofilm networks,made-by-life,unmeasured,0.1,1,D14C of matrix protein fraction vs bulk biofilm vs feed water DOC,bulk AMS micro-scale,2400,0.042
+29,FW11,microbial mats,made-by-life,bulk-only,0.5,3,"Mat layers vs DIC vs sediment, per lamina",bulk AMS,2400,0.042
+30,GP07,cave chemoautotrophic biofilms: snottites (Frasassi) and Movile Cave mats,hosts-life,unmeasured,0.5,3,"D14C of snottite/mat biomass vs cave DIC (carbonate-derived, dead) and CO2 of cave air",bulk AMS,4000,0.042
+31,FW03,lake sinking particles and sediment-trap material,hosts-life,unmeasured,0.5,3,"Trap POC D14C by season vs. DIC, DOC",bulk AMS,4800,0.035
+32,OC01,"marine microgels and gel particles (polymer gels, nanogels to microgels)",made-by-life,unmeasured,0.5,3,Sort gels (e.g. by size/stain or ultrafiltration of DOC-derived gels) and measure bulk 14C of gel carbon; compare with HMW-DOC and ambient DOC,bulk AMS,4800,0.035
+33,DS11,"Subseafloor sediment organics in zones without detected life (Nankai C0023, IODP 370)",no-life-detected,unmeasured,0.5,10,bulk and compound 14C of TOC and acetate in undetectable intervals,bulk AMS,3200,0.031
+34,FW16,rock (desert) varnish,hosts-life,bulk-only,0.5,3,Compound-specific or micro-picked D14C from a single layer,LA-AMS or compound-specific AMS,3200,0.031
+35,AT04,water-insoluble organic carbon (WIOC) of aerosol,mixed-sources,bulk-only,0.1,1,14C of WIOC split by thermal steps and size on single-site filters,bulk AMS,2000,0.030
+36,GP12,extracellular DNA-mineral complexes in sediments,made-by-life,unmeasured,1,3,"Isolate eDNA (phosphate extraction, column) and measure D14C vs bulk OC of the same sediment layer",compound-specific AMS,12000,0.028
+37,OC22,marine viral particles (reference unit),made-by-life,unmeasured,0.1,3,Reference only; bulk Delta14C of concentrated virus fraction would equal host carbon,bulk AMS,1200,0.028
+38,DS18,BA3A borehole vesicles and active cells (Oman serpentinite aquifer),hosts-life,unmeasured,0.5,10,14C of borehole particulate or DIC/DOC,bulk AMS,2000,0.025
+39,SP10,"returned asteroid sample, Ryugu: macromolecular organic matter and organic nanoglobules",made-without-life,unmeasured,0.5,10,14C of Ryugu IOM would be purely cosmogenic: a contamination-free test of the IOM clock; a modern value would show lab contamination,bulk AMS micro-scale,2000,0.025
+40,SP12,"returned asteroid sample, Bennu: soluble organics and ammonia-rich salts",made-without-life,unmeasured,0.5,10,"bulk 14C of Bennu IOM, with a witness-plate blank for the curation environment",bulk AMS micro-scale,2000,0.025
+41,FW01,lake and river suspended particles and flocs,hosts-life,bulk-only,0.5,3,Floc-size-resolved POC D14C with floc EPS extracted by size/density separation,bulk AMS,4000,0.025
+42,OC20,marine sediment organo-mineral associations (sorbed OM on clay/Fe oxides),made-by-life,bulk-only,0.5,3,"Density/size fractions of continental-margin sediment, paired with Fe-bound OC extraction (CBD), bulk AMS",bulk AMS,4000,0.025
+43,FW19,fungal and bacterial EPS and biofilms in soil and streams,made-by-life,unmeasured,0.1,3,Isolated EPS vs cells D14C from stream biofilm,bulk AMS,1600,0.021
+44,AT06,tar balls,made-without-life,unmeasured,0.5,3,LA-AMS or individual-particle collection by impactor; very small mass,LA-AMS,8000,0.021
+45,DS19,Nanobes and nanobacteria-like structures in rock,not-known,unmeasured,0.5,3,14C of nano-structure fraction from young sediment,other (LA-AMS impractical at ng scale),8000,0.021
+46,GP14,organic films and bound lipids in ooids,hosts-life,unmeasured,0.5,3,"Dissolve ooids in acid, collect fatty acids/hydrocarbons, compound-specific D14C vs ooid carbonate age",compound-specific AMS,8000,0.021
+47,OC23,deep-sea polymetallic nodule and Fe-Mn crust organics,hosts-life,unmeasured,0.5,10,"Layer-resolved organic carbon from nodules, bulk AMS, against seawater DOC and sediment",bulk AMS,2400,0.021
+48,AT08,"primary biological aerosol particles: whole cells, spores, pollen, plant debris",made-by-life,unmeasured,0.1,3,14C of bioaerosol sorted by flow cytometry or size-cut filter,bulk AMS,2000,0.017
+49,AT09,pollen fragments and subpollen particles,made-by-life,unmeasured,0.1,3,14C on collected SPP; expected modern,bulk AMS,2000,0.017
+50,FW13,"peat and its fractions (humin, humic, DOC, pore-water)",made-by-life,bulk-only,0.1,3,Humin vs humic vs pore-water DOC D14C at depth,bulk AMS,1200,0.017
+51,FW17,"char, black carbon and pyrogenic carbon in soils",made-without-life,unmeasured,0.1,1,BPCA-specific 14C (benzenepolycarboxylic acids) vs bulk,compound-specific AMS,6000,0.017
+52,OC12,"mucilage and marine 'snot' aggregates (Adriatic mucilage, gelatinous webs, giant larvacean houses)",made-by-life,unmeasured,0.1,3,Bulk Delta14C of mucilage macroaggregates alongside seawater DOC and POC,bulk AMS,2000,0.017
+53,FW02,lake aggregates (lake snow) and freshwater TEP/microgels,made-by-life,unmeasured,0.1,3,TEP stained and filtered from lake water; D14C of TEP vs DOC vs POC,bulk AMS,2400,0.014
+54,OC13,biofilms and EPS on submerged surfaces (marine biofilm matrix),hosts-life,unmeasured,0.1,3,Isolate EPS from cells (extraction) and measure Delta14C; compare to cell fraction,bulk AMS,2400,0.014
+55,OC04,marine snow and sinking aggregates (sediment-trap material),hosts-life,bulk-only,0.5,3,Individual aggregates picked by in-situ camera/gel traps then bulk or LA-AMS; pair with TEP-poor vs TEP-rich aggregates,LA-AMS,8000,0.012
+56,OC11,zooplankton fecal pellets,made-by-life,unmeasured,0.1,3,Collect pellets from traps or incubations; bulk Delta14C against co-collected POC,bulk AMS,2800,0.012
+57,OC21,extracellular vesicles of marine bacteria and cyanobacteria,made-by-life,unmeasured,0.1,3,Isolate vesicles from culture and water by ultracentrifugation; Delta14C vs source cells; nanoSIMS label (13C/15N) for fate in culture,13C/15N nanoSIMS label,2850,0.012
+58,AT15,"organic films on aerosol particles, droplets and snow",not-known,unmeasured,1,10,14C of film material from large-particle surfaces; very hard,other,10000,0.010
+59,AT11,"sea-spray organic aerosol, primary marine",made-by-life,bulk-only,0.1,3,14C of sea-spray OC enriched in aged DOC (HMW fraction) in remote ocean; compare with DOC 14C,bulk AMS,2000,0.010
+60,FW22,permafrost organic matter and thaw-released particles,hosts-life,bulk-only,0.1,3,Thaw-derived particle fractions (not only DOC) D14C,bulk AMS,2400,0.008
+61,DS13,Fluid-inclusion organics in halite,not-known,unmeasured,0.5,10,"14C of inclusion organics from Holocene halite (Dead Sea, Searles)",LA-AMS or bulk AMS of inclusion organics,8000,0.006
+62,SP08,interplanetary dust particles (stratospheric collection; cometary and asteroidal),made-without-life,unmeasured,0.5,10,LA-AMS of a large IDP cluster particle,LA-AMS,8000,0.006
+63,SP09,cometary dust organics returned by Stardust (comet 81P/Wild 2),made-without-life,unmeasured,0.5,10,none practical: aerogel carbon blank and ug masses,LA-AMS,8000,0.006
+64,SP13,organic-mineral assemblages in returned asteroid samples (organics bound to phyllosilicates and carbonates),made-without-life,unmeasured,0.5,10,none separate from SP10 and SP12; separation by density or by LA-AMS,LA-AMS,8000,0.006
+65,OC05,"suspended (non-sinking) particulate organic carbon, small particles",hosts-life,bulk-only,0.5,3,Size-fractionated or compound-class 14C of deep suspended POC,compound-specific AMS,16000,0.006
+66,AT01,"primary organic aerosol, combustion-emitted (fossil and biomass OC)",made-without-life,bulk-only,0.1,1,"separate primary OC from secondary OC by compound-specific 14C (levoglucosan, hopanes) on large-volume filters",compound-specific AMS,10000,0.006
+67,SP02,"organic nanoglobules in chondrites, IDPs and returned samples",made-without-life,unmeasured,0.5,10,LA-AMS or micro-AMS on globule-rich IOM separates; otherwise treat via SP01,LA-AMS,9600,0.005
+68,SP07,ultracarbonaceous Antarctic micrometeorites (UCAMMs),made-without-life,unmeasured,0.5,10,LA-AMS or micro-AMS on a single particle; compare with a meteoritic Antarctic stone,LA-AMS,9600,0.005
+69,DS05,"Serpentinite-hosted organic matter (Atlantis Massif, Lost City serpentinites, ophiolites)",no-life-detected,unmeasured,0.5,10,LA-AMS or micro-extracted 14C of amino acid fraction in serpentinite from recently exposed rock,compound-specific AMS,20000,0.005
+70,DS12,Sediment necromass: dead microbial cell remains in deep sediment,made-by-life,unmeasured,0.5,10,14C of D-amino acid fraction,compound-specific AMS,10000,0.005
+71,DS14,Fluid-inclusion hydrocarbons in quartz and crystalline rock,not-known,unmeasured,0.1,10,14C of inclusion gases from young crust,bulk AMS,2000,0.005
+72,SP01,chondritic insoluble organic matter (IOM),made-without-life,unmeasured,0.1,10,14C of IOM from a fall recovered quickly or on ice (e.g. Tagish Lake) vs an Antarctic or hot-desert find of the same group,"bulk AMS (micro-scale graphite, ~100 ug C)",2000,0.005
+73,DS24,"Deep groundwater DOC, humic substances and colloids",hosts-life,bulk-only,0.1,3,14C of isolated colloids by tangential-flow ultrafiltration,bulk AMS,4000,0.005
+74,GP05,water microdroplets in natural asphalt (Pitch Lake),hosts-life,unmeasured,0.5,10,D14C of droplet-derived biomass lipids / CH4 / CO2 against the oil and the droplet water (oil is radiocarbon-dead by age),compound-specific AMS,12000,0.004
+75,GP06,methane-seep ANME-SRB consortia (aggregates),hosts-life,unmeasured,0.5,10,D14C of ANME archaeol and SRB fatty acids vs DIC and CH4 of the seep (seep methane is 14C-dead),compound-specific AMS,12000,0.004
+76,AT02,secondary organic aerosol (biogenic and anthropogenic precursors),made-without-life,bulk-only,0.1,1,"14C of SOA tracer compounds (e.g. pinic acid, 2-methyltetrols) isolated from filters",compound-specific AMS,16000,0.004
+77,AT05,brown carbon (light-absorbing organic aerosol),made-without-life,bulk-only,0.1,1,14C of BrC chromophore-enriched fraction (HPLC cut),compound-specific AMS,16000,0.004
+78,AT20,"ice-core aerosol organic carbon, OC and EC fractions",not-known,bulk-only,0.1,10,extend to other cores,bulk AMS,2000,0.003
+79,DS08,Hydrothermal petroleum and bitumen (Guaymas Basin),hosts-life,bulk-only,0.1,10,14C of asphaltene/bitumen separated from mat,bulk AMS,2000,0.003
+80,SP06,organic fraction of martian meteorites (low-temperature combustion fractions),made-without-life,bulk-only,0.1,10,none needed for the verdict; re-test with new finds and finer steps,bulk AMS,2000,0.003
+81,DS07,Hydrothermal plume and vent particulate organics,hosts-life,unmeasured,0.5,10,filter plume POC and acidify; AMS on 100 ug C filters,bulk AMS / compound-specific AMS,20000,0.003
+82,DS01,Lost City chimney organic matter (bulk TOC and lipids),hosts-life,bulk-only,0.5,10,AMS of lipid-free residue (kerogen-like or insoluble fraction) of a chimney with Soxhlet/acid blank,compound-specific AMS / bulk AMS on separated fractions,12000,0.002
+83,AT22,"accretion ice organics, Lake Vostok (reference)",hosts-life,unmeasured,0.5,10,"14C of Vostok accretion ice DOC and POC, if samples accessible",bulk AMS,40000,0.001
+84,DS10,"Desulforudis-type deep biomass and lipids in fracture water (Witwatersrand, Mponeng)",made-by-life,compound,0.1,10,extract D14C table from Simkus supplementary; 14C of Desulforudis single-species lipid,compound-specific AMS,16000,0.000

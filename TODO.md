@@ -13,6 +13,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0004](tasks/T-0004.md) · Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration · needs data · raised in 0.2.0
 - [T-0005](tasks/T-0005.md) · Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged · needs data · raised in 0.4.0
 - [T-0006](tasks/T-0006.md) · Write the protocol and the model for multiplicative dead carbon in radiocarbon profiles (a·model + b) and for decay inside the structure · needs data · raised in 0.5.0
+- [T-0007](tasks/T-0007.md) · Repeat the census's searches for absences in full text (Scopus or Google Scholar), class by class, with every query logged · needs data · raised in 0.6.0
 
 ## Work that needs someone or something outside
 

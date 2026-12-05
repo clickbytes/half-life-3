@@ -30,7 +30,7 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 ## Q-0009 · Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?
 
-**Status:** proposed · **Needs:** data · [record](questions/Q-0009.md)
+**Status:** open · **Needs:** data · [record](questions/Q-0009.md)
 
 **What would close it.** A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is recorded as empty, with the queries run. The answer is the count of classes measured, measured only in bulk, and unmeasured, plus a ranked list of next measurements.
 
