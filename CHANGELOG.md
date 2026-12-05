@@ -6,6 +6,8 @@ Version numbers: `0.Y.Z`, where `Y` is the iteration and `Z` an erratum to it. W
 
 ## Unreleased
 
+## 0.2.0 (2026-12-05)
+
 - [against] I-0002: at Lost City the pathway line (clumped isotopologues) points away from methanogens but does not decide the methane. C2–C4 have no radiocarbon. Formate stays unattributed. The chimney organic matter is mixed carbon whose lipids carry a large ¹⁴C-free component. Overturned: the prediction that the methane would reach a verdict through its pathway, and our own first verdict for the chimney organic matter (D-0006). Added: four lines of evidence for a case file (D-0005), Dallol as a suspect setting, and experiment C moved to ¹³C with nanoSIMS.
 
 ## 0.1.0 (2026-12-05)
