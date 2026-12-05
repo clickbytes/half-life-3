@@ -84,7 +84,7 @@ Each claim is tested in parallel by named studies (study IDs from `data/study-ra
 
 **Claim C cannot be refuted within this project.** Non-detections are recorded as upper bounds on its rate (the number of searched settings × sensitivity), with origins-of-organization's principle that refutation may take beyond a lifetime (its D-0005).
 
-**Lab results do not meet claims A to C.** Laboratory template copying already reaches rung 3 without life (fate-of-carbon's copying step, e.g. its C-0059). The claims are about nature.
+**Lab results do not meet claims A to C.** Laboratory template copying already reaches rung 3 without life (fate-of-carbon's copying step, e.g. its C-0059). The claims are about nature. A study meets claim A only on material taken from nature outside known life. Run on laboratory material (P3, P5) or on material made by life (P1, microgels), it tests the rung, the null and the method; it informs claim A only when repeated on such material.
 
 **The rule for loosening.** A claim is given up only when its own decision rule is met, and the giving up is recorded in a decision as a change that cuts against. It is never replaced by a weaker claim to keep the frame standing. If claim A falls, the frame's claim about nature is refuted. What then remains are the method claims below, which never stood in for it.
 
