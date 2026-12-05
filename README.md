@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.7.0**, released 2026-12-05.
+**Version 0.8.0**, in progress, draft: this is not a release. The last released version is 0.7.0, on 2026-12-05.
 
 ## What is happening now
 
@@ -23,9 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0010](questions/Q-0010.md) Which census classes have been read through lenses other than radiocarbon (other clocks, pathway isotopes, labels, chirality, distribution of compounds), at what reading level, and how many have two independent lenses?
   - Decision: Lenses are lab data keyed by census class; the public site reads them at this version (half-life-3-demo issue 26).
   - Direction of its changes: against
+- Under way: [I-0008](iterations/I-0008.md) For each census class, which component would a radiocarbon measurement read, how much carbon does one unit hold, and can that component be taken apart from its host? · running · on the branch `version/0.8`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.8`
+  - To be worked on the branch `version/0.9`
 
 ## What has been overturned
 
