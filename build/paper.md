@@ -4,7 +4,7 @@
 
 Paweł Potępa
 
-**Version 0.5.0** · a research programme, not peer reviewed
+**Version 0.6.0** · a research programme, not peer reviewed
 
 ## Abstract
 
@@ -26,6 +26,7 @@ Paweł Potępa
 | [D-0006](../decisions/D-0006.md) | A structure with mixed carbon and lipids present stays incomplete, with the lipids' 14C-free component as its documented living rival | 2026-12-05 |
 | [D-0007](../decisions/D-0007.md) | Read cases as element histories: a history vector, a ladder of criteria and a ladder of clocks | 2026-12-05 |
 | [D-0008](../decisions/D-0008.md) | Rung 1 is read against a fresh structure formed under the same conditions, and the rungs are not nested | 2026-12-05 |
+| [D-0009](../decisions/D-0009.md) | Suspects come from a census along fixed axes, not only from what sibling repositories name | 2026-12-05 |
 
 ## 2. Claims and their evidence
 
@@ -74,3 +75,4 @@ The questions this work has not settled, each with what would close it and what 
 | [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
 | [Q-0006](../questions/Q-0006.md) | Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | proposed | data | A measurement on structures of the same bulk composition with different, mapped arrangements of labelled old and new material (¹³C or ¹⁵N by nanoSIMS, ⁵⁷Fe, or ¹⁴C by laser-ablation AMS at about 100 µm), with form or fu… |
+| [Q-0009](../questions/Q-0009.md) | Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next? | proposed | data | A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is rec… |

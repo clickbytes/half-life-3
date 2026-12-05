@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.5.0**, released 2026-12-05.
+**Version 0.6.0**, in progress, draft: this is not a release. The last released version is 0.5.0, on 2026-12-05.
 
 ## What is happening now
 
@@ -23,9 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0006](questions/Q-0006.md) Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?
   - Decision: No change to the formulation: the frame stays a proposal for the author (Q-0001).
   - Direction of its changes: against
+- Under way: [I-0006](iterations/I-0006.md) Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next? · running · on the branch `version/0.6`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.6`
+  - To be worked on the branch `version/0.7`
 
 ## What has been overturned
 
@@ -71,7 +72,7 @@ No claim is derived yet.
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration<br>T-0005 Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged<br>T-0006 Write the protocol and the model for multiplicative dead carbon in radiocarbon profiles (a·model + b) and for decay inside the structure |
+| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>Q-0009 Across all classes of carbon-based structures of A + ... + N components found in nature today, which have had the radiocarbon of their own carbon measured, at what unit, and which could be measured next?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration<br>T-0005 Repeat the searches behind the absences of I-0004 (Dallol organic carbon; radiolytic organic synthesis) with every query string logged<br>T-0006 Write the protocol and the model for multiplicative dead carbon in radiocarbon profiles (a·model + b) and for decay inside the structure |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions
