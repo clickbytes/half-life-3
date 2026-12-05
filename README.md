@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.3.0**, released 2026-12-05.
+**Version 0.4.0**, in progress, draft: this is not a release. The last released version is 0.3.0, on 2026-12-05.
 
 ## What is happening now
 
@@ -23,9 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0007](questions/Q-0007.md) Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply?
   - Decision: Claims C-0017 to C-0022 recorded; sources S-0008 to S-0020; decision D-0008 (fresh-structure null; rungs not nested).
   - Direction of its changes: against
+- Under way: [I-0004](iterations/I-0004.md) Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? · running · on the branch `version/0.4`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.4`
+  - To be worked on the branch `version/0.5`
 
 ## What has been overturned
 

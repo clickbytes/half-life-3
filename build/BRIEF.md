@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.3.0** · a research programme, not peer reviewed
+**Version 0.4.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 22: 21 reported, 1 withdrawn |
 | Questions | 5 open or proposed, of 8 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 3: 3 closed |
+| Iterations | 4: 1 running, 3 closed |
 | Sources | 20: 1 fulltext, 14 abstract, 4 extract, 1 secondary |
 | Open tasks | 2, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 3 against, 0 for, 1 neutral |
@@ -56,7 +56,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0004](../iterations/I-0004.md) · running · Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? · on Q-0008
 
 ## What waits for a decision or for someone outside
 
