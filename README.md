@@ -31,7 +31,24 @@ Nothing has been refuted yet.
 
 ## What stands
 
-No claim is recorded yet.
+14 claims stand: 14 reported.
+
+No claim is derived yet.
+
+- [C-0001](claims/C-0001.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Marine microgels and gel particles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
+- [C-0002](claims/C-0002.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Marine snow aggregates), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
+- [C-0003](claims/C-0003.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Photogranule fragments), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
+- [C-0004](claims/C-0004.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (BA3A borehole vesicles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
+- [C-0005](claims/C-0005.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Nanobes), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
+- [C-0006](claims/C-0006.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Lost City C2–C4 hydrocarbons), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
+- [C-0007](claims/C-0007.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Lake particles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
+- [C-0008](claims/C-0008.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Desulforudis audaxviator biomass), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
+- [C-0009](claims/C-0009.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Obelisks and viroids), at the unit named in docs/SUSPECTS.md, was found in the search recorded below.
+- [C-0010](claims/C-0010.md) · observation, reported · The suspect is a laboratory population whose carbon is the supplied reagents; a radiocarbon reading would date the reagents, not a natural process.
+- [C-0011](claims/C-0011.md) · observation, reported · The suspect is a model in origins-of-organization; it has no carbon to measure.
+- [C-0012](claims/C-0012.md) · observation, reported · Dümig et al.
+- [C-0013](claims/C-0013.md) · observation, reported · Lang et al.
+- [C-0014](claims/C-0014.md) · observation, reported · Lang et al.
 
 ## What is open, and who has to move it
 

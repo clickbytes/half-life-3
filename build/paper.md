@@ -20,6 +20,7 @@ Paweł Potępa
 | --- | --- | --- |
 | [D-0001](../decisions/D-0001.md) | The project is kept as a research compendium of records, with one validator and generated views | 2026-12-03 |
 | [D-0002](../decisions/D-0002.md) | Record each suspect as one claim with the fields suspect and verdict | 2026-12-05 |
+| [D-0003](../decisions/D-0003.md) | Separate the measured carbon from the verdict, and allow an incomplete verdict | 2026-12-05 |
 
 ## 2. Claims and their evidence
 
@@ -27,7 +28,20 @@ Every claim of this paper is listed here with its type, its status, whether it w
 
 | Id | Claim | Type | Status | Novelty | Against its source |
 | --- | --- | --- | --- | --- | --- |
-| | No claim is recorded yet. | | | | |
+| [C-0001](../claims/C-0001.md) | S01 Marine microgels and gel particles: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0002](../claims/C-0002.md) | S02 Marine snow aggregates: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0003](../claims/C-0003.md) | S05 Photogranule fragments: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0004](../claims/C-0004.md) | S06 BA3A borehole vesicles: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0005](../claims/C-0005.md) | S07 Nanobes: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0006](../claims/C-0006.md) | S09 Lost City C2–C4 hydrocarbons: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0007](../claims/C-0007.md) | S11 Lake particles: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0008](../claims/C-0008.md) | S13 Desulforudis audaxviator biomass: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0009](../claims/C-0009.md) | S14 Obelisks and viroids: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0010](../claims/C-0010.md) | S03 Vesicle populations that grow and divide: radiocarbon does not apply | observation | reported | unknown | not compared |
+| [C-0011](../claims/C-0011.md) | S12 Compartments of H1 and H2: radiocarbon does not apply | observation | reported | unknown | not compared |
+| [C-0012](../claims/C-0012.md) | S04 Bright structure in rewetted soil crust: the crust's organic carbon is measured, the structure is not | observation | reported | unknown | not compared |
+| [C-0013](../claims/C-0013.md) | S08 Lost City methane: its carbon is radiocarbon-dead | observation | reported | unknown | not compared |
+| [C-0014](../claims/C-0014.md) | S10 Lost City formate: its carbon is dead where least mixed with seawater | observation | reported | unknown | not compared |
 
 ## 3. What is open
 

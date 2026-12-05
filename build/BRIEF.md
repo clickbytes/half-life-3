@@ -8,9 +8,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 0: none |
+| Claims | 14: 14 reported |
 | Questions | 5 open or proposed, of 5 |
-| Decisions | 2 in force, 0 superseded |
+| Decisions | 3 in force, 0 superseded |
 | Iterations | 1: 1 running |
 | Sources | 0: none |
 | Open tasks | 3, of which 1 wait for a decision or for someone outside |
@@ -22,7 +22,20 @@ Nothing yet.
 
 ## What stands
 
-Nothing yet.
+- [C-0001](../claims/C-0001.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Marine microgels and gel particles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0002](../claims/C-0002.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Marine snow aggregates), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0003](../claims/C-0003.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Photogranule fragments), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0004](../claims/C-0004.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (BA3A borehole vesicles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0005](../claims/C-0005.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Nanobes), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0006](../claims/C-0006.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Lost City C2–C4 hydrocarbons), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0007](../claims/C-0007.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Lake particles), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0008](../claims/C-0008.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Desulforudis audaxviator biomass), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0009](../claims/C-0009.md) · observation, reported · No measurement of the radiocarbon content of the suspect's own carbon (Obelisks and viroids), at the unit named in docs/SUSPECTS.md, was found in the search recorded below. Measurements of surrounding pools are comparators and are not counted.
+- [C-0010](../claims/C-0010.md) · observation, reported · The suspect is a laboratory population whose carbon is the supplied reagents; a radiocarbon reading would date the reagents, not a natural process.
+- [C-0011](../claims/C-0011.md) · observation, reported · The suspect is a model in origins-of-organization; it has no carbon to measure.
+- [C-0012](../claims/C-0012.md) · observation, reported · Dümig et al. 2014 measured the radiocarbon of the organic carbon of biological soil crusts (algae- and moss-dominated) on a natural and an experimental dune in NE Germany (location from a search summary). The preprint abstract reports two organic carbon pools…
+- [C-0013](../claims/C-0013.md) · observation, reported · Lang et al. 2018 compiles Lost City methane values from earlier work: F14C 0.002 to 0.006 ("14C-free methane"), δ13C -13.6 to -9.3 per mil, and concentration 890-1980 µmol/L. These values are secondhand; the earlier work is cited to Proskurowski et al. 2008 i…
+- [C-0014](../claims/C-0014.md) · observation, reported · Lang et al. 2018 measured the radiocarbon of formate in six fluids from four Lost City chimney sites (Markers 2, C, B and 3), as F14C: Marker 2 0.09 ± 0.09; Markers B and 3 0.14 to 0.56; Marker C had too little formate for a 14C measurement. Collection years…
 
 ## Open questions
 
