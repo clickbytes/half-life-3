@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.1.0** · a research programme, not peer reviewed
+**Version 0.2.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 15: 14 reported, 1 withdrawn |
 | Questions | 4 open or proposed, of 5 |
 | Decisions | 4 in force, 0 superseded |
-| Iterations | 1: 1 closed |
+| Iterations | 2: 1 running, 1 closed |
 | Sources | 5: 2 abstract, 2 extract, 1 not read |
 | Open tasks | 1, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 1 against, 0 for, 1 neutral |
@@ -48,7 +48,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0002](../iterations/I-0002.md) · running · Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? · on Q-0003
 
 ## What waits for a decision or for someone outside
 
