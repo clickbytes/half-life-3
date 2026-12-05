@@ -1,0 +1,22 @@
+rung,setting,met by the record's own criterion,met as accounting only,"measured, not met","measured, undecided",unmeasured,total
+0,nature without life,4,0,0,0,0,4
+0,laboratory without life,17,0,0,0,0,17
+0,space,5,0,0,0,0,5
+0,with life,3,0,0,0,0,3
+0,not known,0,0,0,5,0,5
+1,laboratory without life,1,4,11,0,8,24
+1,with life,2,0,0,0,2,4
+1,not known,0,0,3,0,0,3
+3,laboratory without life,8,0,0,0,0,8
+3,with life,3,0,0,0,0,3
+3,not known,0,0,0,1,0,1
+4,with life,15,0,0,0,0,15
+4,not known,0,0,0,2,0,2
++,with life,0,0,0,3,8,11
++,not known,0,0,0,0,5,5
+?,with life,0,0,0,0,3,3
+?,not known,0,0,0,0,22,22
+
+"# rungs 1 to 3 in nature without life: 0 cases; met by the record's own criterion: 0; measured, not met: 0"
+"# not placed: already in the exchange table 1; fate-of-carbon claim shown only by calculation, or withdrawn 3; recurrent-abiogenesis model, context or not applicable 5; suspect not applicable 3"
+"# settings of suspects: data/suspect-settings.csv (the orchestrator's, with reasons); fate-of-carbon 'copied' (template copying) is counted at rung 3 as its nearest rung"

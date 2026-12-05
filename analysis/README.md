@@ -17,6 +17,9 @@ One table row per calculation, with these columns: the claim, the script, its in
 
 | Claim | Script | Inputs | Command | Verifies |
 | --- | --- | --- | --- | --- |
+| docs/FRAME.md ranking (proposal) | `analysis/voi.py` | house likelihoods in the script | `python analysis/voi.py --check` | `data/study-ranking.csv` matches; house numbers labelled |
+| docs/FRAME.md count of the middle | `analysis/middle.py` | snapshot `data/inputs/lab-cases.csv` (`--snapshot` refreshes it), `data/suspect-settings.csv` | `python analysis/middle.py --check` | `data/middle.csv` matches |
+| B3 profiles (Q-0006, protocols) | `analysis/bomb_profiles.py` | schematic curve or `--curve FILE` | `python analysis/bomb_profiles.py --check` | `data/bomb-profiles.csv` matches; schematic labelled illustrative |
 | C-0017 to C-0022 (Q-0007) | `analysis/exchange_table.py` | `data/exchange-cases.csv` | `python analysis/exchange_table.py --check` | the saved `data/exchange.csv` matches the curated cases and the excess rule |
 | every claim with a `suspect` field (D-0002) | `analysis/suspects.py` | `claims/` | `python analysis/suspects.py --check` | the saved `data/suspects.csv` matches the claims |
 

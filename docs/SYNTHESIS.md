@@ -145,7 +145,15 @@ Isotope composition records processing. Carbon records source, age and pathway. 
 3. **The Project LIFE rule.** It scores 12/12 in one model and 0/28 in the gel network.
 4. **Iron-exchange cases.** The fate-of-carbon cases are not linked to recurrent-abiogenesis Q-032 and FM-007.
 
+**Where the four stand, 5 December 2026:**
+- **Lost City: narrowed.** fate-of-carbon now records the living rival on dead carbon and the absence of radiocarbon for C2–C4 (its C-0079, with dated lines on C-0044 and C-0045). Under its own rule the step stands. What remains is a difference of criterion: fate-of-carbon counts an isotope trend as showing a step, while this repository reads the radiocarbon line as incomplete (C-0013).
+- **History against state: open by design.** origins-of-organization C-0015 states the alternative and what would end it. The measurement is P3 ([protocols](protocols/P3.md)), which tests method until it is run on natural material from a setting without detected life.
+- **12 of 12 against 0 of 28: settled in Project LIFE.** Its chamber README now says the 12 of 12 is a property of the scalar chamber, which rests on two assumptions the gel network does not share.
+- **Iron cases: linked both ways.** fate-of-carbon C-0010 links to recurrent-abiogenesis Q-032 and FM-007, and they link back. Against the fresh-structure null, rung 1 is not shown (D-0008).
+
 ## 8. A registry of eight studies, cheapest first
+
+**Superseded in order, 5 December 2026:** the registry is now ranked by value of information, nature studies apart from method studies, in [protocols/README.md](protocols/README.md) (I-0005). The list below is kept as written.
 
 | # | Study | What it decides |
 |---|---|---|

@@ -2,19 +2,19 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
 | | |
 | --- | --- |
-| Claims | 27: 26 reported, 1 withdrawn |
+| Claims | 30: 26 reported, 3 computed, 1 withdrawn |
 | Questions | 4 open or proposed, of 8 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 4: 4 closed |
+| Iterations | 5: 5 closed |
 | Sources | 30: 1 fulltext, 22 abstract, 4 extract, 3 secondary |
-| Open tasks | 3, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 4 against, 0 for, 1 neutral |
+| Open tasks | 4, of which 1 wait for a decision or for someone outside |
+| Changes, by the way each cut | 5 against, 0 for, 1 neutral |
 
 ## What has been overturned
 
@@ -48,6 +48,9 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0025](../claims/C-0025.md) · observation, reported · Fluids in a deep mine at Timmins, Ontario (identified as Kidd Creek from outside the abstract) have a minimum mean residence time of about 1.5 billion years from noble gases (Holland et al. 2013). The age is that of the fluid's noble gases, not of its carbon;…
 - [C-0026](../claims/C-0026.md) · observation, reported · No measurement of radiolytic organic synthesis in uranium-rich rock was found. At the Oklo natural reactors, organic matter (bitumen) is associated with the reactors (Nagy et al. 1991, secondary); its origin and isotopes are not used here.
 - [C-0027](../claims/C-0027.md) · observation, reported · Primary halite fluid inclusions about 830 million years old hold putative cells and organic matter, seen by optical petrography (Schreder-Gomes et al. 2022); no carbon data are given. They record a time when life already existed and are an archive, not a sett…
+- [C-0028](../claims/C-0028.md) · computation, computed · With house likelihoods, sensitivities, false-positive rates, rates of inconclusive outcome and costs (analysis/voi.py, data/study-ranking.csv), four of ten proposed studies are about nature. The other six cannot meet claim A of the frame: two are simulations,…
+- [C-0029](../claims/C-0029.md) · computation, computed · On a schematic atmospheric curve, with laser-ablation spots of 100 µm, an assumed precision of 0.015 F¹⁴C per spot and a free reservoir offset (analysis/bomb_profiles.py, data/bomb-profiles.csv): - flat profiles cannot be told from one another, whatever their…
+- [C-0030](../claims/C-0030.md) · computation, computed · Placed on the ladder of criteria (analysis/middle.py, data/middle.csv), the lab's cases hold no case at rungs 1 to 3 in nature without life. With the mappings used, no case could have entered that cell as measured and not met, so the count is uninformative ab…
 
 ## Open questions
 
@@ -68,6 +71,6 @@ None.
 
 ## Latest released changes
 
-**0.4.0 (2026-12-05)**
+**0.5.0 (2026-12-05)**
 
-- [against] I-0004: in settings without detectable life or with a drive of their own (Dallol, radiolysis zones), no organic structure is reported, no organic carbon or radiocarbon is measured where no life was detected, and no setting combines old carbon, a measured drive and no detected life. Overturned: the prediction that at least one setting gives three of the four lines, and our own first verdict for Kidd Creek (dead carbon, incomplete), since its age is that of noble gases and no ¹⁴C was measured. Added: S17 radiolysis zones, five cases, and the four-line search in one life-free setting as the study the settings call for.
+- [against] I-0005: seven draft protocols for the hidden arrangement and for flows of organization are written. Only two studies inform models of nature at an acceptable cost: a laser-ablation radiocarbon map through a structure without life, and drive against organization across life-free settings. The other studies test methods, because their material is made in the laboratory or by life. No setting yet meets the frame's own domain rule. Overturned: the first frame's ladder (open to use as an escape hatch), its three overlapping models (replaced by four), its count of the middle (uninformative by construction), its first ranking (method studies ranked as nature studies), the first profile computation (biased, blind to a reservoir offset) and the first fresh-precipitate null. The frame (docs/FRAME.md) stays a proposal for the author.
