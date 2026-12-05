@@ -1,0 +1,23 @@
+# schematic atmospheric curve (illustrative); sampled 2026; AMS precision 0.005 F14C
+kind,scenario_a,scenario_b,r,r=0.0,r=0.1,r=0.2,r=0.3,r=0.4,r=0.5,r=0.6,r=0.7,r=0.8,r=0.9,r=1.0
+profile,"layered, 1990 to 2026",,,1.1772,1.1415,1.1130,1.0902,1.0721,1.0575,1.0459,1.0367,1.0293,1.0234,1.0187
+profile,"layered, 1950 to 2026",,,0.9975,1.2600,1.8350,1.5193,1.3229,1.2008,1.1249,1.0777,1.0483,1.0300,1.0187
+profile,"replacement, turnover 5 years",,,1.0019,1.0019,1.0019,1.0019,1.0019,1.0019,1.0019,1.0019,1.0019,1.0019,1.0019
+profile,"replacement, turnover 30 years",,,1.1187,1.1187,1.1187,1.1187,1.1187,1.1187,1.1187,1.1187,1.1187,1.1187,1.1187
+profile,"inherited dead core, rim since 1990",,,0.0000,0.0000,0.0000,0.0000,0.0000,1.1772,1.1130,1.0721,1.0459,1.0293,1.0187
+profile,"passive, pool F 0.60",,,0.6000,0.6000,0.6000,0.6000,0.6000,0.6000,0.6000,0.6000,0.6000,0.6000,0.6000
+pair,"layered, 1990 to 2026","layered, 1950 to 2026",0.2,0.7220,distinguishable
+pair,"layered, 1990 to 2026","replacement, turnover 5 years",0.0,0.1753,distinguishable
+pair,"layered, 1990 to 2026","replacement, turnover 30 years",1.0,0.1000,distinguishable
+pair,"layered, 1990 to 2026","inherited dead core, rim since 1990",0.0,1.1772,distinguishable
+pair,"layered, 1990 to 2026","passive, pool F 0.60",0.0,0.5772,distinguishable
+pair,"layered, 1950 to 2026","replacement, turnover 5 years",0.2,0.8331,distinguishable
+pair,"layered, 1950 to 2026","replacement, turnover 30 years",0.2,0.7163,distinguishable
+pair,"layered, 1950 to 2026","inherited dead core, rim since 1990",0.2,1.8350,distinguishable
+pair,"layered, 1950 to 2026","passive, pool F 0.60",0.2,1.2350,distinguishable
+pair,"replacement, turnover 5 years","replacement, turnover 30 years",0.0,0.1168,distinguishable
+pair,"replacement, turnover 5 years","inherited dead core, rim since 1990",0.0,1.0019,distinguishable
+pair,"replacement, turnover 5 years","passive, pool F 0.60",0.0,0.4019,distinguishable
+pair,"replacement, turnover 30 years","inherited dead core, rim since 1990",0.0,1.1187,distinguishable
+pair,"replacement, turnover 30 years","passive, pool F 0.60",0.0,0.5187,distinguishable
+pair,"inherited dead core, rim since 1990","passive, pool F 0.60",0.0,0.6000,distinguishable
