@@ -9,12 +9,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | | |
 | --- | --- |
 | Claims | 22: 21 reported, 1 withdrawn |
-| Questions | 6 open or proposed, of 8 |
-| Decisions | 7 in force, 0 superseded |
-| Iterations | 3: 1 running, 2 closed |
-| Sources | 14: 1 fulltext, 11 abstract, 2 extract |
+| Questions | 5 open or proposed, of 8 |
+| Decisions | 8 in force, 0 superseded |
+| Iterations | 3: 3 closed |
+| Sources | 20: 1 fulltext, 14 abstract, 4 extract, 1 secondary |
 | Open tasks | 2, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 2 against, 0 for, 1 neutral |
+| Changes, by the way each cut | 3 against, 0 for, 1 neutral |
 
 ## What has been overturned
 
@@ -37,12 +37,12 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0014](../claims/C-0014.md) · observation, reported · Lang et al. (2018, Table 1) measured formate F¹⁴C in Lost City vent fluids collected in 2003 by DSV Alvin: Marker 2, 0.09 ± 0.09 (one standard deviation; two-sigma upper bound about 0.27); Markers B and 3, 0.14 to 0.56; Marker C, too little formate. They read…
 - [C-0015](../claims/C-0015.md) · observation, reported · No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found.
 - [C-0016](../claims/C-0016.md) · observation, reported · Lang et al. (2018, Table 1) report the radiocarbon of chimney total organic carbon at Lost City as F¹⁴C 0.480 to 0.888. They report lipids from the Marker 7 chimney (sampled 2005) as F¹⁴C 0.13 ± 0.02 (C16:0 fatty acid), 0.68 ± 0.03 (C16:1 and C18:1 fatty acid…
-- [C-0017](../claims/C-0017.md) · observation, reported · X01–X06 in data/exchange.csv: for the ferrihydrite–polygalacturonic acid solids of fate-of-carbon's iron-exchange claim (ThomasArrigo et al. 2018 tables), the ferrihydrite kept exceeds the most the remaining old iron can account for by 21.6 and 26.3 points at…
-- [C-0018](../claims/C-0018.md) · observation, reported · X07–X09: for the natural floc 5S of fate-of-carbon's second iron claim, the ferrihydrite found is 34.0, 29.2 and 10.1 points below the most the old iron can account for at 0.5, 1.0 and 5.0 mmol/L, although up to a third of its iron is new.
+- [C-0017](../claims/C-0017.md) · observation, reported · Of the eighteen solid-dose pairs of fate-of-carbon's iron-exchange experiment (ThomasArrigo et al. 2018 tables), four keep more ferrihydrite than the most their remaining old iron can account for. They are the two richest in carbon (Fh-PGA_1.2 and Fh-PGA_2.5)…
+- [C-0018](../claims/C-0018.md) · observation, reported · For the natural peatland floc 5S of the same experiment, the ferrihydrite found is 60.27, 59.83 and 57.73 % at 0.5, 1.0 and 5.0 mmol/L. The most its old iron can account for is 94.3, 89.1 and 67.9 %, so it stays 34.0, 29.2 and 10.1 points within the old mater…
 - [C-0019](../claims/C-0019.md) · observation, reported · X10–X14: goethite (about 90 % and near-complete exchange, form reported unchanged in words), magnetite (54 to 71 %), hematite (about 5 and 25 %) and carbonates (⁴³Ca) give no percentage of form or function after exchange in what was read.
-- [C-0020](../claims/C-0020.md) · observation, reported · X15–X16: for the Fe–Ni catalyst of Chung et al. 2020 (recurrent-abiogenesis FM-007) activity is kept with iron supply while 72.39 % of the final iron is new, but activity per old atom is unknown; the cobalt-phosphate film gives no exchanged fraction.
-- [C-0021](../claims/C-0021.md) · observation, reported · X17 and the search: the only organic non-living case is the adsorbed polystyrene layer of origins-of-organization (protonated replaced by deuterated chains), which gives amounts in plotted log units and no form or function. Searches for hydrogels, microgels a…
-- [C-0022](../claims/C-0022.md) · observation, reported · X18–X19: the Achilles tendon core is essentially not renewed after growth (bomb ¹⁴C); long-lived brain proteins are known qualitatively. Neither gives F against B_old; adipose tissue (Spalding et al. 2008) keeps cell number while cells are replaced.
+- [C-0020](../claims/C-0020.md) · observation, reported · For the Fe–Ni catalyst of Chung et al. 2020 (reanalysed in recurrent-abiogenesis FM-007), activity is 102.74 % with iron supply, with 72.39 % of the final iron new. It falls to 13.73 % without supply, with an old-iron signal of 26.90 %. Activity per old atom…
+- [C-0021](../claims/C-0021.md) · observation, reported · The only non-living organic case found is the adsorbed polystyrene layer of origins-of-organization (its claim five and source thirteen: protonated chains replaced by deuterated ones; Frantz and Granick). It gives amounts in plotted log units and no form or f…
+- [C-0022](../claims/C-0022.md) · observation, reported · The Achilles tendon core (Heinemeier et al. 2013) and the lens nucleus (Lynnerup et al. 2008) are essentially not renewed after growth (bomb radiocarbon). Adipose tissue keeps its cell number while about a tenth of its cells are replaced each year (Spalding e…
 
 ## Open questions
 
@@ -52,12 +52,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | [Q-0002](../questions/Q-0002.md) | Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water? | proposed | data | Radiocarbon (F¹⁴C or Δ¹⁴C with uncertainty) of a microgel or gel-particle fraction, of dissolved organic carbon and of fresh exudates from the same water and date, read from a source or measured. Closed by a stated diff… |
 | [Q-0004](../questions/Q-0004.md) | When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay? | proposed | data | A measurement plan, then a series: label fraction (¹³C, or ¹⁴C where licensed) and the property measured at each transfer, with the dilution factor, blanks and a no-structure control. The prediction is fixed before the… |
 | [Q-0006](../questions/Q-0006.md) | Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? | proposed | data | A measurement on structures of the same bulk composition with different, mapped arrangements of labelled old and new material (¹³C or ¹⁵N by nanoSIMS, ⁵⁷Fe, or ¹⁴C by laser-ablation AMS at about 100 µm), with form or fu… |
-| [Q-0007](../questions/Q-0007.md) | Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply? | proposed | data | A table, generated by a script from cases with an isotope label, a measured form or function and a quantified old fraction, giving F_min against B_old or the reason it cannot be computed. Closed when the eligible cases… |
 | [Q-0008](../questions/Q-0008.md) | Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence? | proposed | data | Case files under D-0005 for organic structures in such settings: age, pathway, handling and setting, each from a source or written as no record. Closed by a person of interest or by a recorded finding that none is repor… |
 
 ## Iterations under way
 
-- [I-0003](../iterations/I-0003.md) · running · Across elements, does form or function persist beyond what the remaining old material could supply? · on Q-0007
+None.
 
 ## What waits for a decision or for someone outside
 

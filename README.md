@@ -19,11 +19,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What is happening now
 
-- Last closed iteration: [I-0002](iterations/I-0002.md) Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection?
-  - Question: [Q-0003](questions/Q-0003.md) Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection?
-  - Decision: Records updated: C-0006, C-0013, C-0014.
+- Last closed iteration: [I-0003](iterations/I-0003.md) Across elements, does form or function persist beyond what the remaining old material could supply?
+  - Question: [Q-0007](questions/Q-0007.md) Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply?
+  - Decision: Claims C-0017 to C-0022 recorded; sources S-0008 to S-0020; decision D-0008 (fresh-structure null; rungs not nested).
   - Direction of its changes: against
-- Under way: [I-0003](iterations/I-0003.md) Across elements, does form or function persist beyond what the remaining old material could supply? · running · on the branch `version/0.3`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
   - To be worked on the branch `version/0.4`
@@ -53,18 +52,18 @@ No claim is derived yet.
 - [C-0014](claims/C-0014.md) · observation, reported · Lang et al.
 - [C-0015](claims/C-0015.md) · observation, reported · No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found.
 - [C-0016](claims/C-0016.md) · observation, reported · Lang et al.
-- [C-0017](claims/C-0017.md) · observation, reported · X01–X06 in data/exchange.csv: for the ferrihydrite–polygalacturonic acid solids of fate-of-carbon's iron-exchange claim (ThomasArrigo et al.
-- [C-0018](claims/C-0018.md) · observation, reported · X07–X09: for the natural floc 5S of fate-of-carbon's second iron claim, the ferrihydrite found is 34.0, 29.2 and 10.1 points below the most the old iron can account for at 0.5, 1.0 and 5.0 mmol/L, although up to a third of its iron is new.
+- [C-0017](claims/C-0017.md) · observation, reported · Of the eighteen solid-dose pairs of fate-of-carbon's iron-exchange experiment (ThomasArrigo et al.
+- [C-0018](claims/C-0018.md) · observation, reported · For the natural peatland floc 5S of the same experiment, the ferrihydrite found is 60.27, 59.83 and 57.73 % at 0.5, 1.0 and 5.0 mmol/L.
 - [C-0019](claims/C-0019.md) · observation, reported · X10–X14: goethite (about 90 % and near-complete exchange, form reported unchanged in words), magnetite (54 to 71 %), hematite (about 5 and 25 %) and carbonates (⁴³Ca) give no percentage of form or function after exchange in what was read.
-- [C-0020](claims/C-0020.md) · observation, reported · X15–X16: for the Fe–Ni catalyst of Chung et al.
-- [C-0021](claims/C-0021.md) · observation, reported · X17 and the search: the only organic non-living case is the adsorbed polystyrene layer of origins-of-organization (protonated replaced by deuterated chains), which gives amounts in plotted log units and no form or function.
-- [C-0022](claims/C-0022.md) · observation, reported · X18–X19: the Achilles tendon core is essentially not renewed after growth (bomb ¹⁴C); long-lived brain proteins are known qualitatively.
+- [C-0020](claims/C-0020.md) · observation, reported · For the Fe–Ni catalyst of Chung et al.
+- [C-0021](claims/C-0021.md) · observation, reported · The only non-living organic case found is the adsorbed polystyrene layer of origins-of-organization (its claim five and source thirteen: protonated chains replaced by deuterated ones; Frantz and Granick).
+- [C-0022](claims/C-0022.md) · observation, reported · The Achilles tendon core (Heinemeier et al.
 
 ## What is open, and who has to move it
 
 | Needs | Open |
 | --- | --- |
-| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>Q-0007 Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply?<br>Q-0008 Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration |
+| data (the project can do these unaided) | Q-0002 Are natural microgels made of old, long-cycled carbon or of carbon fixed today, compared with dissolved organic carbon and fresh exudates in the same water?<br>Q-0004 When the carbon of a microgel or vesicle is replaced by serial transfer into unlabelled feed, does its property fall with the label or stay?<br>Q-0006 Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function?<br>Q-0008 Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence?<br>T-0004 Raise the findings of I-0001 in fate-of-carbon, origins-of-organization and recurrent-abiogenesis at their next iteration |
 | author | Q-0001 What is the hypothesis, stated so that an observation could refute it?<br>T-0001 Write the first formulation of the hypothesis and choose the question of the first iteration |
 
 ## Recent versions

@@ -22,9 +22,9 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0014](../claims/C-0014.md) | S10 Lost City formate and dissolved organic carbon: formate carbon is dead where least mixed, the DOC has no record | observation | reported | unknown | found |
 | [C-0015](../claims/C-0015.md) | S04 Bright structure in rewetted soil crust: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
 | [C-0016](../claims/C-0016.md) | S16 Lost City chimney organic matter: its carbon is mixed, and its lipids carry a large 14C-free component | observation | reported | unknown | found |
-| [C-0017](../claims/C-0017.md) | Iron-oxide solids keep ferrihydrite beyond what their remaining old iron can account for at the two higher doses | observation | reported | unknown | not compared |
+| [C-0017](../claims/C-0017.md) | In 4 of 18 solid-dose pairs, two carbon-rich ferrihydrite coprecipitates keep more ferrihydrite than their remaining old iron can account for | observation | reported | unknown | not compared |
 | [C-0018](../claims/C-0018.md) | A natural peatland floc keeps its ferrihydrite within what its remaining old iron can account for | observation | reported | unknown | not compared |
 | [C-0019](../claims/C-0019.md) | Other mineral exchange cases do not give form after exchange in a computable form | observation | reported | unknown | not compared |
 | [C-0020](../claims/C-0020.md) | Catalyst films with isotope-traced renewal do not separate kept function from a residual old core | observation | reported | unknown | not compared |
 | [C-0021](../claims/C-0021.md) | No non-living organic structure with isotope-traced exchange and a measured form or function was found | observation | reported | unknown | not compared |
-| [C-0022](../claims/C-0022.md) | Living tissues show form persisting either without renewal or by renewal carried by information | observation | reported | unknown | not compared |
+| [C-0022](../claims/C-0022.md) | Living tissues read here keep form either without renewing their material or while renewing it | observation | reported | unknown | not compared |

@@ -15,7 +15,7 @@ Levels used throughout: **[V]** the DOI was verified in Crossref and the content
 | Sense | What happens | Evidence | Verdict |
 |---|---|---|---|
 | A1. Transmutation in a molecule | Decay changes the element in place (14C to 14N, 32P to 32S, 3H to 3He, 40K to 40Ca or 40Ar), usually breaking the bond. | Phage with 32P in DNA are killed by their own decays (Stent 1956, Virology) [V]. For carbon, the orchestrator's arithmetic (not published): 1 µg C is about 5×10^16 atoms, about 6×10^4 of them 14C at modern abundance, about 7 decays per year. | Noise. Not a source of new capabilities. |
-| A2. Decay of other elements as a drive | U, Th and 40K in rock split water by radiolysis. This gives H2, oxidants and sulfate, and from these simple organics. | A whole community at Mponeng (South Africa) lives on radiolytic H2 and sulfate without sunlight (Lin et al. 2006, Science) [V]. Its dominant member is Desulforudis (suspect S13). Old continental crust makes H2 by radiolysis and serpentinization at rates comparable with the ocean floor (Sherwood Lollar et al. 2014, Nature) [V]. In the lab, fate-of-carbon C-0072 bounds acetate residence at Kidd Creek by an isotope clock [R]. | Strong and unused. A drive independent of the Sun and of existing life, for isolated dark niches (where H3 was narrowed). These niches also hold old, dead carbon. |
+| A2. Decay of other elements as a drive | U, Th and 40K in rock split water by radiolysis. This gives H2, oxidants and sulfate, and possibly, from these, simple organics [S]. | A whole community at Mponeng (South Africa) lives on radiolytic H2 and sulfate without sunlight (Lin et al. 2006, Science) [V]. Its dominant member is Desulforudis (suspect S13). Old continental crust makes H2 by radiolysis and serpentinization at rates comparable with the ocean floor (Sherwood Lollar et al. 2014, Nature) [V]. In the lab, fate-of-carbon C-0072 bounds acetate residence at Kidd Creek by an isotope clock [R]. | Strong and unused. A drive independent of the Sun and of existing life, for isolated dark niches (where H3 was narrowed). These niches also hold old, dead carbon. |
 | A3. Isotope composition as a record | Fractionation accumulates and records processing. | See the ladder of clocks in section 6. | Yes, as recorders. |
 | A4. Isotopes that change function | Only H/D (mass ratio 2) does. | D2O raises protein stability (Makhatadze, Clore, Gronenborn 1995, Nat Struct Biol) [V]. A small isotopic difference phase-separates high-molecular-weight polymer blends (Bates, Wignall, Koehler 1985, PRL) [V]. 13C and 14C kinetic isotope effects are a few percent (Stern & Vogel 1971, J Chem Phys) [V], at 14C abundance of about 10^-12. | Negligible for structure, except H/D. |
 
@@ -48,7 +48,13 @@ The vocabulary of likeness has six causes and nine dimensions. "Unresolved" is t
 
 ### Established on real data
 
-1. **Form persists while material is replaced, without life** [R]. Ferrihydrite-polymer solids replace 33 to 37 % of their iron and stay 85 to 94 % ferrihydrite. That is 22 to 26 points more than the old iron explains (fate-of-carbon C-0010). Goethite exchanges about 90 % of its iron and keeps its form (fate-of-carbon C-0037 and C-0038, abstract). A third to a half of the new iron sits where diffraction barely sees it (fate-of-carbon C-0011). So the criterion alone does not indicate life.
+1. **Form persists while material is replaced, without life** [R]. Ferrihydrite-polymer solids replace 33 to 37 % of their iron and stay 85 to 94 % ferrihydrite. That is 22 to 26 points more than the old iron explains (fate-of-carbon C-0010), but with conditions:
+- it holds for the two solids richest in carbon, at the higher doses, in 4 of 18 solid-dose pairs;
+- it reads diffraction percentages as shares of the iron;
+- the carbon-free ferrihydrite loses its form;
+- a third to a half of the new iron sits where diffraction barely sees it, which weakens the excess (fate-of-carbon C-0011).
+
+So the form follows the polymer that slows crystallization. Against a fresh precipitate under the same conditions, the null this repository adopts for rung 1 (D-0008), no case has been read. Goethite exchanges about 90 % of its iron and keeps its form (fate-of-carbon C-0037 and C-0038, abstract). A third to a half of the new iron sits where diffraction barely sees it (fate-of-carbon C-0011). So the criterion alone does not indicate life.
 2. **Heredity tests in Project LIFE came out against** [R]. The tests were well carry-over and descendant trait.
 3. **Almost nobody measured the suspects' own carbon** [R]. Ten of 14 were not measured (half-life-3 0.1).
 4. **Lost City** [R]. The compounds are probably abiotic. Every organized organic fraction carries traces of life. Archaea live on the same dead carbon (half-life-3 0.2).
@@ -75,7 +81,7 @@ Each rung asks for more than the one below it.
 | 3 | A difference passes to separated descendants. | None in nature. Tests against. |
 | 4 | A lineage with variation and selection. | None. The nearest laboratory case is Matange et al. 2025, Nat Chem (abstract) [V]. |
 | "+" | Origin without life. | Compounds yes, structures no. |
-| Drive | A drive independent of the Sun and of life. | Radiolysis, measured at Mponeng. |
+| Drive (not a rung) | A drive independent of the Sun and of life. | Radiolysis, measured at Mponeng. |
 
 ## 5. The history vector of a portion of matter resolves a fork
 
@@ -96,9 +102,9 @@ The thesis to test: the same composition (3), with a different arrangement and h
 
 ### The fork
 
-origins-of-organization C-0015 assumes that "history is more than the state". Its own models, origins-of-organization C-0007 and C-0012, and recurrent-abiogenesis FM-001 say that "history acts only through the state". Both hold if the state includes the hidden arrangement (item 7). This resolves the fork conceptually. Only measurement can decide it.
+origins-of-organization C-0015 assumes that "history is more than the state". Its own models, origins-of-organization C-0007 and C-0012, and recurrent-abiogenesis FM-001 say that "history acts only through the state". Both hold if the state includes the hidden arrangement (item 7). This reconciles the two by definition, by widening "state"; it gains content only if Q-0006 measures the arrangement.
 
-The literature supports the idea in three places.
+Related work shows that history matters, though not a hidden arrangement of old and new at the same composition:
 
 - The same monomer gives different structures by preparation pathway (Korevaar et al. 2012, Nature) [V].
 - Memory can form in matter (Keim et al. 2019, Rev Mod Phys) [V].
@@ -141,18 +147,18 @@ Isotope composition records processing. Carbon records source, age and pathway. 
 
 ## 8. A registry of eight studies, cheapest first
 
-| # | Study | Cost class | What it decides |
-|---|---|---|---|
-| 1 | Table "form vs exchange" across elements with F_min > B_old (literature and script) | Rank 1 (cheapest) | Whether rung 1 holds beyond iron minerals. |
-| 2 | 13C nanoSIMS on microgels | Rank 2 | Rung 2: whether a hidden arrangement exists. |
-| 3 | 14C map by laser-ablation AMS through a mat, stromatolite, chimney wall or crust (growth pattern) | Rank 3 | The growth pattern of a structure in time and space. |
-| 4 | Dallol structures, with carbon, biomorph and airborne controls | Rank 4 | Whether the structures carry traces of life. |
-| 5 | Radiolysis zones (Mponeng, Kidd Creek, uranium-rich rock): organics and compartments without traces of life | Rank 5 | The "+" step, in a setting with its own drive. |
-| 6 | Same composition, different history, with spatial readout (origins-of-organization Q-0004) | Rank 6 | The thesis of the history vector. |
-| 7 | Bomb-pulse turnover from archives (sediment traps, collections) | Rank 7 | Turnover of mats, crusts and aggregates. |
-| 8 | Simulation Q-0008, calibrated on Matange 2025 | Rank 8 | Rung 4 in a model. |
+| # | Study | What it decides |
+|---|---|---|
+| 1 | Table "form vs exchange" across elements with F_min > B_old (literature and script) | Whether rung 1 holds beyond iron minerals. |
+| 2 | 13C nanoSIMS on microgels | Rung 2: whether a hidden arrangement exists. |
+| 3 | 14C map by laser-ablation AMS through a mat, stromatolite, chimney wall or crust (growth pattern) | The growth pattern of a structure in time and space. |
+| 4 | Dallol structures, with carbon, biomorph and airborne controls | Whether the structures carry traces of life. |
+| 5 | Radiolysis zones (Mponeng, Kidd Creek, uranium-rich rock): organics and compartments without traces of life | The "+" step, in a setting with its own drive. |
+| 6 | Same composition, different history, with spatial readout (origins-of-organization Q-0004) | The thesis of the history vector. |
+| 7 | Bomb-pulse turnover from archives (sediment traps, collections) | Turnover of mats, crusts and aggregates. |
+| 8 | Simulation Q-0008, calibrated on Matange 2025 | Rung 4 in a model. |
 
-The notes give only the order, cheapest first. They give no cost class for each study, so the column states the rank in that order.
+The studies are listed cheapest first.
 
 ## 9. An honest balance
 
