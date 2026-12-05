@@ -34,7 +34,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-21 claims stand: 21 reported.
+26 claims stand: 26 reported.
 
 No claim is derived yet.
 
@@ -59,6 +59,11 @@ No claim is derived yet.
 - [C-0020](claims/C-0020.md) · observation, reported · For the Fe–Ni catalyst of Chung et al.
 - [C-0021](claims/C-0021.md) · observation, reported · The only non-living organic case found is the adsorbed polystyrene layer of origins-of-organization (its claim five and source thirteen: protonated chains replaced by deuterated ones; Frantz and Granick).
 - [C-0022](claims/C-0022.md) · observation, reported · The Achilles tendon core (Heinemeier et al.
+- [C-0023](claims/C-0023.md) · observation, reported · In the hyperacidic, salt-saturated ponds and the Mg/Ca chaotropic brines of Dallol, no life was detected by several methods (Belilla et al.
+- [C-0024](claims/C-0024.md) · observation, reported · At Mponeng a microbial community lives on radiolytic H₂ and sulfate without sunlight (Lin et al.
+- [C-0025](claims/C-0025.md) · observation, reported · Fluids at Kidd Creek have a residence time of at least about 1.5 billion years (Holland et al.
+- [C-0026](claims/C-0026.md) · observation, reported · No measurement of radiolytic organic synthesis in uranium-rich rock was found.
+- [C-0027](claims/C-0027.md) · observation, reported · Primary halite fluid inclusions about 830 million years old hold putative cells and organic matter, seen by optical petrography (Schreder-Gomes et al.
 
 ## What is open, and who has to move it
 
