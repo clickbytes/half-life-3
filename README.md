@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.4.0**, released 2026-12-05.
+**Version 0.5.0**, in progress, draft: this is not a release. The last released version is 0.4.0, on 2026-12-05.
 
 ## What is happening now
 
@@ -23,9 +23,10 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
   - Question: [Q-0008](questions/Q-0008.md) Are there settings without detectable life and with their own drive (radiolysis, serpentinization) where organic structures form, and what are their four lines of evidence?
   - Decision: No new rule.
   - Direction of its changes: against
+- Under way: [I-0005](iterations/I-0005.md) Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? · running · on the branch `version/0.5`
 - Recommended next: [Q-0001](questions/Q-0001.md) What is the hypothesis, stated so that an observation could refute it?
   - Needs: author
-  - To be worked on the branch `version/0.5`
+  - To be worked on the branch `version/0.6`
 
 ## What has been overturned
 

@@ -11,4 +11,4 @@ One row per released version, newest first. Computed from `CHANGELOG.md`, the it
 | 0.2.0 | 2026-12-05 | [I-0002](iterations/I-0002.md) | Q-0003 Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? | Records updated: C-0006, C-0013, C-0014. | no | against | [v0.2.0](https://github.com/clickbytes/half-life-3/tree/v0.2.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-05 | [I-0001](iterations/I-0001.md) | Q-0005 Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? | Records C-0001 to C-0015 (C-0012 withdrawn), sources S-0001 to S-0005, decisions D-0002 to D-0004. | no | against | [v0.1.0](https://github.com/clickbytes/half-life-3/tree/v0.1.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.1.0) |
 
-No version is in progress.
+In progress: version 0.5.0, on the branch `version/0.5`; not released.

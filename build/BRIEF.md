@@ -2,7 +2,7 @@
 
 # Brief
 
-**Version 0.4.0** · a research programme, not peer reviewed
+**Version 0.5.0** · a research programme, not peer reviewed
 
 The state of the project in computed numbers, for a reviewer or an agent that starts cold. Nothing here is typed by hand.
 
@@ -11,7 +11,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 27: 26 reported, 1 withdrawn |
 | Questions | 4 open or proposed, of 8 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 4: 4 closed |
+| Iterations | 5: 1 running, 4 closed |
 | Sources | 30: 1 fulltext, 22 abstract, 4 extract, 3 secondary |
 | Open tasks | 3, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 4 against, 0 for, 1 neutral |
@@ -60,7 +60,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-None.
+- [I-0005](../iterations/I-0005.md) · running · Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? · on Q-0006
 
 ## What waits for a decision or for someone outside
 
