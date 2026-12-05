@@ -28,3 +28,8 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0020](../claims/C-0020.md) | Catalyst films with isotope-traced renewal do not separate kept function from a residual old core | observation | reported | unknown | not compared |
 | [C-0021](../claims/C-0021.md) | No non-living organic structure with isotope-traced exchange and a measured form or function was found | observation | reported | unknown | not compared |
 | [C-0022](../claims/C-0022.md) | Living tissues read here keep form either without renewing their material or while renewing it | observation | reported | unknown | not compared |
+| [C-0023](../claims/C-0023.md) | S15 Dallol sterile brines: no organic structure and no carbon measurement are reported | observation | reported | unknown | not compared |
+| [C-0024](../claims/C-0024.md) | S17 Mponeng: the radiolytic drive is measured, and life lives on it | observation | reported | unknown | not compared |
+| [C-0025](../claims/C-0025.md) | S17 Kidd Creek: abiotic small organics in fluids at least 1.5 billion years old, with life likely present at low biomass | observation | reported | unknown | not compared |
+| [C-0026](../claims/C-0026.md) | S17 Radiolytic organic synthesis in uranium-rich rock: no measurement found | observation | reported | unknown | not compared |
+| [C-0027](../claims/C-0027.md) | Halite fluid inclusions about 830 million years old preserve putative cells and organic matter from a time when life existed | observation | reported | unknown | not compared |
