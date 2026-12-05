@@ -8,11 +8,11 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 | | |
 | --- | --- |
-| Claims | 15: 14 reported, 1 withdrawn |
+| Claims | 16: 15 reported, 1 withdrawn |
 | Questions | 4 open or proposed, of 5 |
 | Decisions | 5 in force, 0 superseded |
 | Iterations | 2: 1 running, 1 closed |
-| Sources | 5: 2 abstract, 2 extract, 1 not read |
+| Sources | 7: 1 fulltext, 3 abstract, 2 extract, 1 not read |
 | Open tasks | 2, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 1 against, 0 for, 1 neutral |
 
@@ -36,6 +36,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 - [C-0013](../claims/C-0013.md) · observation, reported · Lang et al. (2018, Table 1) compile Lost City methane values from earlier work (their refs 13 and 21: Proskurowski et al. 2008; Kelley et al. 2005): F¹⁴C 0.002 to 0.006, δ¹³C −13.6 to −9.3 ‰, concentration 890 to 1,980 µmol/L. The authors describe it as "¹⁴C-…
 - [C-0014](../claims/C-0014.md) · observation, reported · Lang et al. (2018, Table 1) measured formate F¹⁴C in Lost City vent fluids collected in 2003 by DSV Alvin: Marker 2, 0.09 ± 0.09 (one standard deviation; two-sigma upper bound about 0.27); Markers B and 3, 0.14 to 0.56; Marker C, too little formate. They read…
 - [C-0015](../claims/C-0015.md) · observation, reported · No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found.
+- [C-0016](../claims/C-0016.md) · observation, reported · Lang et al. (2018, Table 1) report the radiocarbon of chimney organic carbon at Lost City as F¹⁴C 0.480 to 0.888, and of lipids from the Marker 7 chimney (sampled 2005) as F¹⁴C 0.13 ± 0.02 (C16:0 fatty acid), 0.17 ± 0.02 (squalene), 0.22 ± 0.02 (phytanic acid…
 
 ## Open questions
 

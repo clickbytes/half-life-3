@@ -21,3 +21,4 @@ One file per claim. A claim changes status, never statement; a wrong claim stays
 | [C-0013](../claims/C-0013.md) | S08 Lost City methane: its carbon is radiocarbon-dead | observation | reported | unknown | not compared |
 | [C-0014](../claims/C-0014.md) | S10 Lost City formate and dissolved organic carbon: formate carbon is dead where least mixed, the DOC has no record | observation | reported | unknown | not compared |
 | [C-0015](../claims/C-0015.md) | S04 Bright structure in rewetted soil crust: no radiocarbon measurement of its own carbon was found | observation | reported | unknown | not compared |
+| [C-0016](../claims/C-0016.md) | S16 Lost City chimney organic matter: its carbon is mixed, and its lipids carry dead carbon | observation | reported | unknown | not compared |

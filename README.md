@@ -34,7 +34,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## What stands
 
-14 claims stand: 14 reported.
+15 claims stand: 15 reported.
 
 No claim is derived yet.
 
@@ -52,6 +52,7 @@ No claim is derived yet.
 - [C-0013](claims/C-0013.md) · observation, reported · Lang et al.
 - [C-0014](claims/C-0014.md) · observation, reported · Lang et al.
 - [C-0015](claims/C-0015.md) · observation, reported · No radiocarbon measurement of the bright structure of Project LIFE card OC-0001, or of the organic fraction of that crust, was found.
+- [C-0016](claims/C-0016.md) · observation, reported · Lang et al.
 
 ## What is open, and who has to move it
 
