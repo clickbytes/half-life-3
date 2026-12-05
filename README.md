@@ -15,7 +15,7 @@ The full formulation, with what is assumed and what would refute it, is in [`HYP
 
 ## State
 
-**Version 0.3.0**, in progress, draft: this is not a release. The last released version is 0.2.0, on 2026-12-05.
+**Version 0.3.0**, released 2026-12-05.
 
 ## What is happening now
 
@@ -70,6 +70,7 @@ No claim is derived yet.
 
 | Version | Released | Iteration | Question | Decision | Formulation changed | Cut | Tag | Release |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.3.0 | 2026-12-05 | [I-0003](iterations/I-0003.md) | Q-0007 Across elements, where a structure's material is replaced under an isotope label, does its form or function exceed what the remaining old material could supply? | Claims C-0017 to C-0022 recorded; sources S-0008 to S-0020; decision D-0008 (fresh-structure null; rungs not nested). | no | against | [v0.3.0](https://github.com/clickbytes/half-life-3/tree/v0.3.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.3.0) |
 | 0.2.0 | 2026-12-05 | [I-0002](iterations/I-0002.md) | Q-0003 Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? | Records updated: C-0006, C-0013, C-0014. | no | against | [v0.2.0](https://github.com/clickbytes/half-life-3/tree/v0.2.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.2.0) |
 | 0.1.0 | 2026-12-05 | [I-0001](iterations/I-0001.md) | Q-0005 Which suspects of the sibling repositories have had their own carbon measured for radiocarbon, and with what result? | Records C-0001 to C-0015 (C-0012 withdrawn), sources S-0001 to S-0005, decisions D-0002 to D-0004. | no | against | [v0.1.0](https://github.com/clickbytes/half-life-3/tree/v0.1.0) | [notes](https://github.com/clickbytes/half-life-3/releases/tag/v0.1.0) |
 
