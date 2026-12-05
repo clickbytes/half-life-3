@@ -1,37 +1,35 @@
 # Draft protocols from the flows frame (revised)
 
-All six are draft protocols, not run. Numbers not in the inputs are marked "to be set". Likelihoods, sensitivities, false-positive rates, rates of inconclusive outcome and costs are house numbers of 5 December 2026 from data/study-ranking.csv, with the house prior (0.55, 0.25, 0.15, 0.05) for N0 to N3; the author may change them. Each protocol states its claim (A, B, C or method M-a, M-b) and a decision rule in the form of docs/FRAME.md.
+All are draft protocols, not run. Numbers not in the inputs are marked "to be set". Likelihoods, sensitivities, false-positive rates, rates of inconclusive outcome and costs are house numbers of 5 December 2026 from data/study-ranking.csv, with the house prior (0.55, 0.25, 0.15, 0.05) for N0 to N3; the author may change them. Each protocol states a decision rule in the form of docs/FRAME.md.
 
 ## File to ranking ID
 
-The file names P1 to P6 are kept. They map to ranking IDs as follows.
+File names now equal ranking IDs: P1 to P7. P8 has no file of its own; it has the same design as P7 (radiolysis zones in place of Dallol).
 
-| File | Ranking ID | Study |
-|---|---|---|
-| P1 | P1 | 13C nanoSIMS on microgels with fresh-gel null |
-| P2 | P2 | LA-AMS 14C map through a life-free structure |
-| P3 | P3 | same composition, different history |
-| P4 | P4 | bomb-pulse turnover of a non-living fraction |
-| P5 | P5 | fresh-precipitate null, iron coprecipitates |
-| P6 | P7 | Dallol four-line search (one life-free setting) |
+## Nature studies
 
-Ranking P6 (drive against organization across life-free settings) has no file of its own. File P6 is its first stage, as I-0004 restates it.
+Bits are mutual information at the house prior; cost is in person-months; top-3 share is the share of sweep cases in which the study ranks in the top three of the nature studies. Order: Pareto front first, then the rest by bits per person-month.
 
-## Order: Pareto front, then robustness
+| Order | File | Study | Claim | Cost | Bits | Pareto | Top-3 share |
+|---|---|---|---|---|---|---|---|
+| 1 | [P2](P2.md) | LA-AMS 14C map through a structure without life | A (lifetime), M-b | 9 | 0.0188 | yes | 0.90 |
+| 2 | [P6](P6.md) | drive against organization across life-free settings | B (the only study that separates N1 from N2) | 30 | 0.0580 | yes | 1.00 |
+| 3 | [P7](P7.md) | Dallol four-line search | C | 24 | 0.0046 | no | 0.79 |
+| 4 | P8 (no file; same design as P7) | radiolysis-zone four-line search | C | 24 | 0.0033 | no | 0.31 |
 
-Bits are mutual information at the house prior; cost in person-months; top-3 share is the share of 4,284 sweep cases in which the study ranks in the top three.
+## Method studies
 
-| Order | File | Claim | Cost | Bits | Pareto | Top-3 share |
-|---|---|---|---|---|---|---|
-| 1 | [P5](P5.md) | A (rung 1, laboratory solids) | 2 | 0.0215 | yes | 0.69 |
-| 2 | [P3](P3.md) | M-a, and A | 4 | 0.0279 | yes | 0.81 |
-| 3 | [P1](P1.md) | A | 6 | 0.0281 | yes | 0.65 |
-| 4 | [P6](P6.md) | C, and first stage of B | 24 (ranking P7); 30 for ranking P6 | 0.0046 (P7); 0.0580 (P6) | P6 yes, P7 no | 0.06 (P7); 0.62 (P6) |
-| 5 | [P4](P4.md) | A (lifetime), M-b | 4 | 0.0110 | no | 0.09 |
-| 6 | [P2](P2.md) | A (lifetime), M-b | 9 | 0.0188 | no | 0.06 |
+These run on laboratory material or material made by life. Their outcome is not more likely under one model than another, so they have no bits. Each would be ranked as a nature study if repeated on natural material from a setting without detected life.
 
-P5 is first as the cheapest on the front; P3 is the most robust (0.81). File P6 sits fourth because ranking P6, which it opens, is on the front and the only study that separates N1 from N2 (claim B). File P6 itself is not on the front. P2 is not expected to lead, as its readout is shared by N1, N2 and N3, and its profile results (flat modes indistinguishable under a free offset) require thick, old structures and an independent offset.
+| File | Study | Cost | Feeds |
+|---|---|---|---|
+| [P5](P5.md) | fresh-precipitate null for carbon-rich iron coprecipitates, with a natural-floc arm | 2 | P6, P7, P8 (rung 1 against the null) |
+| [P3](P3.md) | same composition, different history (M-a) | 4 | P2, P6 |
+| [P1](P1.md) | 13C nanoSIMS pulse-chase on microgels, fresh-gel null, killed or filtered arm | 6 | P6, P7, P8 (label chase above a null) |
+| [P4](P4.md) | bomb-pulse turnover of a fraction from archives (M-b) | 4 | P2 |
+
+Method studies are listed by cost, cheapest first. Simulations P9 and P10 have no protocol file.
 
 ## Caution
 
-Only ranking P6 informs the threshold question, and only ranking P7 and P8 inform independent arrivals, both weakly. P5 and P3 are laboratory studies, and FRAME.md says laboratory results do not meet claims A to C; their passes move the likelihoods and settle method questions only.
+Only P6 informs the threshold question, and only P7 and P8 inform independent arrivals, both weakly. P6 has no setting yet: I-0004 found none that combines old carbon, a measured drive and no detected life, so the searches P7 and P8 come first. P2 shares its readout across N1, N2 and N3 and needs an independent source-pool offset and an independent date of the form. FRAME.md says laboratory results do not meet claims A to C; the passes of the method studies settle method only.

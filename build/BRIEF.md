@@ -11,10 +11,10 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Claims | 30: 26 reported, 3 computed, 1 withdrawn |
 | Questions | 4 open or proposed, of 8 |
 | Decisions | 8 in force, 0 superseded |
-| Iterations | 5: 1 running, 4 closed |
+| Iterations | 5: 5 closed |
 | Sources | 30: 1 fulltext, 22 abstract, 4 extract, 3 secondary |
 | Open tasks | 4, of which 1 wait for a decision or for someone outside |
-| Changes, by the way each cut | 4 against, 0 for, 1 neutral |
+| Changes, by the way each cut | 5 against, 0 for, 1 neutral |
 
 ## What has been overturned
 
@@ -63,7 +63,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Iterations under way
 
-- [I-0005](../iterations/I-0005.md) · running · Does the hidden arrangement of old and new material inside a structure, at the same bulk composition, change its form or function? · on Q-0006
+None.
 
 ## What waits for a decision or for someone outside
 
@@ -71,6 +71,6 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 
 ## Latest released changes
 
-**0.4.0 (2026-12-05)**
+**0.5.0 (2026-12-05)**
 
-- [against] I-0004: in settings without detectable life or with a drive of their own (Dallol, radiolysis zones), no organic structure is reported, no organic carbon or radiocarbon is measured where no life was detected, and no setting combines old carbon, a measured drive and no detected life. Overturned: the prediction that at least one setting gives three of the four lines, and our own first verdict for Kidd Creek (dead carbon, incomplete), since its age is that of noble gases and no ¹⁴C was measured. Added: S17 radiolysis zones, five cases, and the four-line search in one life-free setting as the study the settings call for.
+- [against] I-0005: seven draft protocols for the hidden arrangement and for flows of organization are written. Only two studies inform models of nature at an acceptable cost: a laser-ablation radiocarbon map through a structure without life, and drive against organization across life-free settings. The other studies test methods, because their material is made in the laboratory or by life. No setting yet meets the frame's own domain rule. Overturned: the first frame's ladder (open to use as an escape hatch), its three overlapping models (replaced by four), its count of the middle (uninformative by construction), its first ranking (method studies ranked as nature studies), the first profile computation (biased, blind to a reservoir offset) and the first fresh-precipitate null. The frame (docs/FRAME.md) stays a proposal for the author.
