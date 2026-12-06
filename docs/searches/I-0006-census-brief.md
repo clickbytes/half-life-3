@@ -1,6 +1,6 @@
 # Census brief (shared by all five passes)
 
-Repository context: /home/ppotepa/git/lab/half-life-3 (branch version/0.6). Read first: decisions/D-0009.md (the census rule and axes), decisions/D-0002.md to D-0005.md (verdicts, carbon codes, four lines), docs/SUSPECTS.md (the 17 suspects so far), data/suspects.csv. The axis of this repository is the RADIOCARBON OF A STRUCTURE'S OWN CARBON, whatever made the structure.
+Repository context: /home/ppotepa/git/lab/projects/earth-science/half-life-3 (branch version/0.6). Read first: decisions/D-0009.md (the census rule and axes), decisions/D-0002.md to D-0005.md (verdicts, carbon codes, four lines), docs/SUSPECTS.md (the 17 suspects so far), data/suspects.csv. The axis of this repository is the RADIOCARBON OF A STRUCTURE'S OWN CARBON, whatever made the structure.
 
 Your output: ONE CSV file and ONE notes file in /tmp/claude-1000/s/626556963098/census/, named by your group (e.g. ocean.csv and ocean-notes.md). Edit nothing else; no git.
 
