@@ -34,6 +34,12 @@ Generated from the question records in `questions/`: where the thinking forks, w
 
 **What would close it.** A census table, `data/census.csv`, covering every cell of the axes in D-0009 that holds a known structure. Each row carries its sources, checked in Crossref, and a reading level. Each cell with no known structure is recorded as empty, with the queries run. The answer is the count of classes measured, measured only in bulk, and unmeasured, plus a ranked list of next measurements.
 
+## Q-0012 · Does a built compartment belong in the census as a laboratory reference row, given that adding one withdraws the class count C-0031 quotes?
+
+**Status:** open · **Needs:** author · [record](questions/Q-0012.md)
+
+**What would close it.** A decision, by the author, either way, and the work that follows it. If a built compartment belongs in the census: add the row in the laboratory-reference group with its feedstocks named separately (bacterial culture, lipid lot, synthesised nucleotides), regenerate the census tables, withdraw C-0031 and record a new claim carrying the new class count, and re-pin the demo so the row renders outside the spine with its reason. The gain is that the group then holds one case where provenance is known before measurement, which is what the notes on SP17 and SP18 ask for. If it does not: record that the laboratory-reference group is closed to built cells and say what distinguishes them from the vesicles and droplets already in it, so the next such source is dealt with in one line instead of a question. Either way, nothing is measured: the source dates no feedstock and gives no lot number.
+
 ## Settled
 
 - [Q-0003](questions/Q-0003.md) · Is there an organic structure in a serpentinizing setting with dead carbon and no biomarker lipids at a stated limit of detection? · answered by D-0006
